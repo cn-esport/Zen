@@ -1,99 +1,123 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zenspiris — Nukemairi Scene 9: Someone Goes First (4.5s + Foley SFX)</title>
+<title>Zenspiris — Knocker-Uppers Scene 1: Before Dawn (6.8s + Foley SFX)</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:#040406;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
-.stage-wrapper{position:relative;width:100vw;max-width:355px;aspect-ratio:9/16;background:#070911;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.95)}
+body{margin:0;background:#141824;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;overflow:hidden;font-family:system-ui,sans-serif}
+.stage-wrapper{position:relative;width:min(92vw,360px);aspect-ratio:9/16;background:#070911;overflow:hidden;outline:1px solid rgba(250,204,21,.35);box-shadow:0 24px 70px rgba(0,0,0,.95)}
 svg.scene-svg{width:100%;height:100%;display:block;shape-rendering:geometricPrecision}
-.vignette{position:absolute;inset:0;z-index:10;pointer-events:none;background:radial-gradient(circle at 50% 48%,transparent 36%,rgba(3,4,8,.92) 100%)}
-.letterbox{position:absolute;left:0;right:0;height:2px;background:transparent;z-index:12;pointer-events:none}
-.letterbox.top{top:0;border-bottom:1.5px solid rgba(252,211,77,.48)}
-.letterbox.bottom{bottom:0;border-top:1.5px solid rgba(252,211,77,.48)}
-.controls{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;justify-content:center}
-.controls button{background:#16161f;color:#e6e2d6;border:1px solid #2a2a38;border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer}
-.controls button.primary{background:#1e3a5f;border-color:#2f5688}
+.vignette{position:absolute;inset:0;pointer-events:none;z-index:10;background:radial-gradient(circle at 50% 48%,transparent 36%,rgba(3,4,8,.92) 100%)}
+.crop-guide-top,.crop-guide-bottom{position:absolute;left:0;right:0;height:2px;background:#facc15;z-index:20;pointer-events:none;box-shadow:0 0 6px rgba(250,204,21,.65)}
+.crop-guide-top{top:0}
+.crop-guide-bottom{bottom:0}
+.controls{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.controls button{background:#16161f;color:#d8d8e4;border:1px solid #2a2a3a;border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer}
+.controls button.primary{background:#1e3a5f;border-color:#2c5282}
 </style></head><body>
-<div class="stage-wrapper"><div class="letterbox top"></div><div class="letterbox bottom"></div><div class="vignette"></div>
+<div class="stage-wrapper"><div class="crop-guide-top"></div><div class="crop-guide-bottom"></div><div class="vignette"></div>
 <svg class="scene-svg" viewBox="0 0 540 960" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
- <defs>
-  <linearGradient id="s1Sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04060c"/><stop offset=".55" stop-color="#0b101d"/><stop offset="1" stop-color="#131b2e"/></linearGradient>
-  <radialGradient id="s1Dawn" cx="100%" cy="0%" r="95%"><stop offset="0" stop-color="#60a5fa" stop-opacity=".42"/><stop offset=".35" stop-color="#38bdf8" stop-opacity=".14"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
-  <radialGradient id="s1Win" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fef08a" stop-opacity=".6"/><stop offset=".3" stop-color="#fcd34d" stop-opacity=".25"/><stop offset="1" stop-color="#d97706" stop-opacity="0"/></radialGradient>
-  <linearGradient id="s1Gap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a4a" stop-opacity="0"/><stop offset="1" stop-color="#22345a" stop-opacity=".9"/></linearGradient>
-  <linearGradient id="s1Mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#131b2e" stop-opacity="0"/><stop offset="1" stop-color="#131b2e" stop-opacity=".35"/></linearGradient>
- </defs>
- <g id="s1Camera">
-  <rect x="-120" y="-140" width="780" height="1260" fill="url(#s1Sky)"/>
-  <rect x="-120" y="-140" width="780" height="1260" fill="url(#s1Dawn)"/>
-  <g id="s1Stars" fill="#cfe0ff"></g>
-  <path d="M -120 700 Q 60 640 170 676 T 330 660 T 470 640 T 660 690 L 660 1080 L -120 1080 Z" fill="#0a0f1a"/>
-  <!-- servant quarters, engawa, warm window -->
-  <rect x="-20" y="560" width="310" height="186" fill="#0b0e17"/>
-  <rect x="-30" y="538" width="350" height="30" fill="#06080f"/><path d="M -30 538 H 320" stroke="#60a5fa" stroke-opacity=".18" stroke-width="2"/>
-  <g fill="#101626" stroke="#1b2438" stroke-width="1.5"><rect x="8" y="625" width="56" height="112"/><rect x="72" y="625" width="56" height="112"/><rect x="136" y="625" width="56" height="112"/></g>
-  <g stroke="#1b2438" stroke-width="1"><path d="M 36 625 V 737 M 100 625 V 737 M 164 625 V 737 M 8 681 H 192"/></g>
-  <ellipse id="s1WinGlow" cx="236" cy="668" rx="190" ry="150" fill="url(#s1Win)"/>
-  <rect x="206" y="625" width="60" height="82" fill="#f59e0b" opacity=".38"/><rect x="210" y="629" width="52" height="74" fill="#fcd34d" opacity=".5"/>
-  <path d="M 226 629 V 703 M 246 629 V 703 M 210 666 H 262" stroke="#0b0e17" stroke-width="3"/>
-  <rect x="-20" y="745" width="300" height="14" fill="#3b2a1d"/><rect x="-20" y="759" width="300" height="6" fill="#241a12"/>
-  <rect x="150" y="745" width="120" height="3" fill="#fcd34d" opacity=".3"/>
-  <g fill="#1a130d"><rect x="10" y="765" width="9" height="25"/><rect x="110" y="765" width="9" height="25"/><rect x="215" y="765" width="9" height="25"/></g>
-  <rect x="270" y="772" width="40" height="18" rx="3" fill="#1d2230"/><path d="M 270 772 H 310" stroke="#60a5fa" stroke-opacity=".15" stroke-width="1.5"/>
-  <!-- ground: packed dirt (extended cleanly to bottom edge) -->
-  <path d="M -120 782 Q 270 770 660 784 L 660 1080 L -120 1080 Z" fill="#10131c"/>
-  <ellipse cx="270" cy="796" rx="150" ry="10" fill="#fcd34d" opacity=".07"/>
-  <g stroke="#1b2030" stroke-width="1.5" fill="none" opacity=".9">
-   <path d="M 250 806 Q 300 812 350 806"/>
-   <path d="M 230 818 Q 290 826 360 818"/>
-   <path d="M 280 830 Q 340 838 400 828"/>
-   <path d="M 120 812 Q 170 818 215 812"/>
-   <path d="M 90 858 Q 165 866 245 856"/>
-   <path d="M 260 874 Q 340 882 430 870"/>
-   <path d="M 150 905 Q 240 914 335 902"/>
-   <path d="M 60 932 Q 180 942 290 930"/>
-   <path d="M 310 946 Q 410 954 495 944"/>
+<defs>
+ <linearGradient id="s1Sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04060c"/><stop offset="1" stop-color="#131b2e"/></linearGradient>
+ <radialGradient id="s1MoonHalo"><stop offset="0" stop-color="#bae6fd" stop-opacity=".55"/><stop offset=".35" stop-color="#60a5fa" stop-opacity=".22"/><stop offset=".7" stop-color="#60a5fa" stop-opacity=".06"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient>
+ <radialGradient id="s1LampG"><stop offset="0" stop-color="#fef08a" stop-opacity=".62"/><stop offset=".3" stop-color="#fcd34d" stop-opacity=".26"/><stop offset=".65" stop-color="#f59e0b" stop-opacity=".07"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+ <radialGradient id="s1WinCool" cx=".6" cy=".35" r=".8"><stop offset="0" stop-color="#60a5fa" stop-opacity=".3"/><stop offset=".6" stop-color="#60a5fa" stop-opacity=".08"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient>
+ <linearGradient id="s1Wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1b2030" stop-opacity=".0"/><stop offset="1" stop-color="#04060c" stop-opacity=".45"/></linearGradient>
+ <pattern id="s1Brick" width="28" height="14" patternUnits="userSpaceOnUse"><rect width="28" height="14" fill="#10151f"/><path d="M0 .5H28M0 7.5H28M14 .5V7.5M0 7.5V14M28 7.5V14" stroke="#06080f" stroke-width="1" opacity=".75" fill="none"/></pattern>
+ <pattern id="s1Cobble" width="30" height="16" patternUnits="userSpaceOnUse"><rect width="30" height="16" fill="#0a0d16"/><path d="M0 .5H30M0 8.5H30M15 .5V8.5M0 8.5V16M30 8.5V16" stroke="#04060c" stroke-width="1.2" fill="none" opacity=".8"/></pattern>
+ <clipPath id="s1WinClip"><rect x="286" y="354" width="138" height="142"/></clipPath>
+</defs>
+<g id="s1Camera">
+ <!-- sky + moon (extended smoothly into upper 9:16 space without scaling main scene) -->
+ <rect x="-120" y="-420" width="780" height="660" fill="url(#s1Sky)"/>
+ <circle id="s1MoonHaloC" cx="455" cy="150" r="70" fill="url(#s1MoonHalo)"/>
+ <circle cx="455" cy="150" r="13" fill="#e0ecf8"/><circle cx="450" cy="146" r="13" fill="#04060c" opacity=".0"/>
+ <!-- roof + chimneys (raised by 52px for caption space) -->
+ <g transform="translate(0,-52)">
+  <polygon points="-20,262 30,196 510,196 560,262" fill="#0b0f1b"/>
+  <rect x="85" y="150" width="30" height="56" fill="#0f1422"/><rect x="82" y="144" width="36" height="8" fill="#161d2e"/>
+  <rect x="410" y="154" width="30" height="52" fill="#0f1422"/><rect x="407" y="148" width="36" height="8" fill="#161d2e"/>
+  <!-- facade -->
+  <rect x="-20" y="256" width="580" height="530" fill="url(#s1Brick)"/>
+  <rect x="-20" y="256" width="580" height="530" fill="url(#s1Wall)"/>
+  <rect x="-20" y="256" width="580" height="8" fill="#1a2234"/>
+  <rect x="-20" y="560" width="580" height="9" fill="#1c2438"/>
+  <!-- party walls -->
+  <rect x="168" y="262" width="3" height="524" fill="#06080f" opacity=".7"/><rect x="488" y="262" width="3" height="524" fill="#06080f" opacity=".7"/>
+  <!-- neighbour upstairs windows (dark) -->
+  <rect x="82" y="346" width="86" height="158" fill="#161d2e"/><rect x="88" y="352" width="74" height="146" fill="#080b13"/><rect x="88" y="418" width="74" height="5" fill="#161d2e"/><rect x="76" y="504" width="98" height="8" fill="#232b3d"/>
+  <rect x="500" y="346" width="60" height="158" fill="#161d2e"/><rect x="506" y="352" width="54" height="146" fill="#080b13"/><rect x="494" y="504" width="80" height="8" fill="#232b3d"/>
+  <!-- BEDROOM WINDOW (right of centre) -->
+  <rect x="270" y="334" width="170" height="10" fill="#232b3d"/>
+  <rect x="278" y="346" width="154" height="158" fill="#181f30"/>
+  <rect x="286" y="354" width="138" height="142" fill="#141019"/>
+  <g clip-path="url(#s1WinClip)">
+   <rect x="286" y="354" width="138" height="142" fill="#171220"/>
+   <rect x="286" y="354" width="138" height="142" fill="url(#s1WinCool)"/>
+   <rect x="296" y="436" width="6" height="62" fill="#1e1626"/><rect x="296" y="436" width="6" height="6" fill="#2a2030"/>
+   <rect x="300" y="470" width="122" height="20" rx="2" fill="#2a2535"/><rect x="300" y="488" width="122" height="10" fill="#1c1622"/>
+   <ellipse cx="333" cy="467" rx="25" ry="7" fill="#7d7a86"/>
+   <g id="s1AlbertRot" transform="translate(398,462) rotate(-90) scale(.5)"><g id="s1AlbertLayer"></g></g>
+   <g id="s1Blanket"><path d="M 350 471 Q 352 447 372 446 L 404 448 Q 418 452 418 471 Z" fill="#3b3350"/><path d="M 372 448 Q 374 458 372 470 M 392 448 Q 394 458 392 470" stroke="#2a2440" stroke-width="2" fill="none"/></g>
+   <text id="s1Z1" x="318" y="440" font-family="Georgia,serif" font-style="italic" font-size="9" fill="#94a3b8" opacity="0">z</text>
+   <text id="s1Z2" x="312" y="430" font-family="Georgia,serif" font-style="italic" font-size="11" fill="#94a3b8" opacity="0">Z</text>
+   <text id="s1Z3" x="304" y="420" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#94a3b8" opacity="0">Z</text>
+   <rect x="286" y="354" width="12" height="142" fill="#120d19" opacity=".85"/>
+   <polygon points="300,354 340,354 312,496 286,496" fill="#fff" opacity=".035"/>
   </g>
-  <!-- bamboo fence + gate posts -->
-  <rect x="401" y="650" width="84" height="140" fill="url(#s1Gap)"/>
-  <g id="s9Ghosts" opacity="0"></g>
-  <g id="s1Fence" fill="#1b2420"></g>
-  <g fill="#10151a"><rect x="285" y="720" width="108" height="4"/><rect x="285" y="768" width="108" height="4"/><rect x="487" y="720" width="120" height="4"/><rect x="487" y="768" width="120" height="4"/></g>
-  <rect x="389" y="648" width="12" height="144" fill="#241c14"/><rect x="386" y="642" width="18" height="8" fill="#2a2218"/><rect x="479" y="648" width="12" height="144" fill="#241c14"/><rect x="476" y="642" width="18" height="8" fill="#2a2218"/>
-  <path d="M 401 650 V 790 M 491 650 V 790" stroke="#60a5fa" stroke-opacity=".25" stroke-width="1.5"/>
-  <!-- stone lantern -->
-  <g id="s1Lantern" fill="#161b27"><rect x="93" y="772" width="30" height="18" rx="2"/><rect x="103" y="716" width="10" height="58"/><rect x="95" y="704" width="26" height="14" rx="2"/><rect x="99" y="676" width="18" height="30" rx="1"/><path d="M 84 678 L 108 656 L 132 678 Z"/><circle cx="108" cy="652" r="5"/><rect x="105" y="684" width="6" height="14" fill="#0a0d14"/></g>
-  <path d="M 84 678 L 108 656 L 132 678" fill="none" stroke="#60a5fa" stroke-opacity=".3" stroke-width="1.5"/><path d="M 123 705 V 772" stroke="#60a5fa" stroke-opacity=".2" stroke-width="1.5"/>
-  <g id="s1HeroLayer"></g>
-  <g id="s1BroomRot"><g id="s1BroomPose" opacity="0"></g></g>
-  <g id="s1Dust" opacity="0"><ellipse cx="0" cy="0" rx="14" ry="4" fill="#3a3f52" opacity=".6"/><ellipse cx="-12" cy="-4" rx="9" ry="3" fill="#3a3f52" opacity=".45"/><ellipse cx="11" cy="-3" rx="8" ry="3" fill="#3a3f52" opacity=".45"/></g>
-  <rect x="-120" y="840" width="780" height="240" fill="url(#s1Mist)"/>
+  <rect x="286" y="418" width="138" height="7" fill="#1d2539"/>
+  <rect x="268" y="504" width="174" height="10" fill="#2a3348"/>
+  <!-- ground floor -->
+  <rect x="215" y="632" width="76" height="100" fill="#161d2e"/><rect x="221" y="638" width="64" height="88" fill="#080b13"/><rect x="221" y="680" width="64" height="4" fill="#161d2e"/><rect x="210" y="732" width="86" height="7" fill="#232b3d"/>
+  <rect x="445" y="632" width="76" height="100" fill="#161d2e"/><rect x="451" y="638" width="64" height="88" fill="#080b13"/><rect x="451" y="680" width="64" height="4" fill="#161d2e"/><rect x="440" y="732" width="86" height="7" fill="#232b3d"/>
+  <rect x="332" y="620" width="76" height="165" fill="#161d2e"/><path d="M 338 640 Q 370 612 402 640 Z" fill="#080b13"/><rect x="338" y="644" width="64" height="141" fill="#10141f"/><rect x="346" y="654" width="22" height="50" fill="#0b0e17"/><rect x="372" y="654" width="22" height="50" fill="#0b0e17"/><rect x="346" y="716" width="22" height="56" fill="#0b0e17"/><rect x="372" y="716" width="22" height="56" fill="#0b0e17"/><circle cx="392" cy="720" r="3" fill="#d97706"/>
+  <rect x="326" y="778" width="88" height="9" fill="#1b2232"/>
  </g>
- <rect id="s9Black" x="-120" y="-140" width="780" height="1260" fill="#000" opacity="0"/>
+ <!-- street (extended downward smoothly into lower 9:16 space without scaling main scene) -->
+ <rect x="-120" y="728" width="780" height="680" fill="url(#s1Cobble)"/>
+ <rect x="-120" y="724" width="780" height="6" fill="#1a2236"/>
+ <ellipse id="s1LampPool" cx="70" cy="744" rx="130" ry="16" fill="#fcd34d" opacity=".16"/>
+ <!-- lamp wash on wall -->
+ <rect id="s1LampGlow" x="-120" y="250" width="440" height="560" fill="url(#s1LampG)" style="mix-blend-mode:screen"/>
+ <!-- characters (back to front) -->
+ <g id="s1PeggLayer"></g>
+ <!-- foreground: gas lamp (raised by 52px to sit on raised ground) -->
+ <g transform="translate(0,-52)">
+  <rect x="60" y="566" width="9" height="214" fill="#0a0c12"/><rect x="55" y="768" width="19" height="14" fill="#0a0c12"/><rect x="57" y="556" width="15" height="10" fill="#0a0c12"/>
+  <path d="M 53 556 L 76 556 L 79 526 L 50 526 Z" fill="#fef08a"/><path d="M 53 556 L 76 556 L 79 526 L 50 526 Z" fill="none" stroke="#0a0c12" stroke-width="2.5"/>
+  <polygon points="46,526 83,526 65,510" fill="#0a0c12"/>
+  <circle id="s1LampCore" cx="65" cy="541" r="40" fill="url(#s1LampG)" opacity=".9" style="mix-blend-mode:screen"/>
+ </g>
+</g>
 </svg></div>
-<div class="controls"><button id="playBtn" class="primary">▶ Play (4.5s)</button><button id="replayBtn">↺ 0.0s</button><button id="soundBtn">🔊 Sound: ON</button></div>
+<div class="controls"><button id="playBtn" class="primary">▶ Play (6.8s)</button><button id="replayBtn">↺ 0.0s</button><button id="soundBtn">🔊 Sound: ON</button></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script>
 const $=id=>document.getElementById(id),playBtn=$('playBtn'),replayBtn=$('replayBtn'),soundBtn=$('soundBtn');
-const DUR=4.5;
+const DUR=6.8;
 /* ---- AUDIO helpers ---- */
 let audioCtx=null,soundEnabled=true;
 function initAudio(){if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')audioCtx.resume();}
 function tone(type,f0,f1,d,g,when=0){if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime+when,o=audioCtx.createOscillator(),v=audioCtx.createGain();o.type=type;o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+d);v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(v).connect(audioCtx.destination);o.start(t);o.stop(t+d+.02);}
 function noise(d,type,f,q,g,att,when=0){if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime+when,n=Math.floor(audioCtx.sampleRate*d),b=audioCtx.createBuffer(1,n,audioCtx.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=Math.random()*2-1;const s=audioCtx.createBufferSource(),fl=audioCtx.createBiquadFilter(),v=audioCtx.createGain();s.buffer=b;fl.type=type;fl.frequency.value=f;fl.Q.value=q;v.gain.setValueAtTime(.0001,t);v.gain.linearRampToValueAtTime(g,t+att);v.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(fl).connect(v).connect(audioCtx.destination);s.start(t);}
-function bed(d,type,f,q,g){
- if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime,n=Math.floor(audioCtx.sampleRate*d),b=audioCtx.createBuffer(1,n,audioCtx.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=Math.random()*2-1;
+function bed(d,type,f,q,g){if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime,n=Math.floor(audioCtx.sampleRate*d),b=audioCtx.createBuffer(1,n,audioCtx.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=Math.random()*2-1;
  const s=audioCtx.createBufferSource(),fl=audioCtx.createBiquadFilter(),v=audioCtx.createGain();s.buffer=b;fl.type=type;fl.frequency.value=f;fl.Q.value=q;v.gain.setValueAtTime(.0001,t);v.gain.linearRampToValueAtTime(g,t+.4);v.gain.setValueAtTime(g,t+d-.5);v.gain.linearRampToValueAtTime(.0001,t+d);s.connect(fl).connect(v).connect(audioCtx.destination);s.start(t);}
-const playSwish=(g=1)=>noise(.14,'bandpass',1200,1.2,.05*g,.02);
-const playChirp=()=>{tone('sine',4200,4300,.05,.01);tone('sine',4200,4300,.05,.01,.09);};
-const playClatter=g=>{tone('triangle',120,55,.08,.1*g);noise(.07,'bandpass',900,1,.07*g,.003);};
-const playDirt=g=>{noise(.09,'lowpass',700,.5,.07*g,.006);tone('triangle',100,50,.06,.04*g);};
-const playWind=(d,g,att)=>noise(d,'bandpass',500,.6,g,att);
-
-/* ===== ZChar v1 — Zenspiris base character rig ===== */
+/* wind bed (lowpass ~200 Hz) that dips at 6.0s "for a beat before cut" */
+function windBed(){if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime,d=DUR,n=Math.floor(audioCtx.sampleRate*d),b=audioCtx.createBuffer(1,n,audioCtx.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=Math.random()*2-1;
+ const s=audioCtx.createBufferSource(),fl=audioCtx.createBiquadFilter(),v=audioCtx.createGain(),g=.03;s.buffer=b;fl.type='lowpass';fl.frequency.value=200;fl.Q.value=.7;
+ v.gain.setValueAtTime(.0001,t);v.gain.linearRampToValueAtTime(g,t+.4);v.gain.setValueAtTime(g,t+6.0);v.gain.linearRampToValueAtTime(g*.12,t+6.3);v.gain.linearRampToValueAtTime(.0001,t+d);
+ s.connect(fl).connect(v).connect(audioCtx.destination);s.start(t);}
+const playStep=()=>{tone('triangle',150,60,.06,.05);noise(.05,'bandpass',900,1.3,.09,.002);};            // hobnail on cobbles
+const playCartRumble=()=>{noise(1.2,'lowpass',110,.7,.05,.5);noise(1.0,'bandpass',480,1.5,.012,.45);};  // distant cart
+function playSnore(d,f,g){if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime,o=audioCtx.createOscillator(),v=audioCtx.createGain();o.type='sine';o.frequency.setValueAtTime(f,t);o.frequency.linearRampToValueAtTime(f*.92,t+d);
+ v.gain.setValueAtTime(.0001,t);v.gain.linearRampToValueAtTime(g,t+d*.45);v.gain.linearRampToValueAtTime(.0001,t+d);o.connect(v).connect(audioCtx.destination);o.start(t);o.stop(t+d+.02);noise(d,'lowpass',260,.6,g*.5,d*.45);}
+const playCoin=()=>{tone('triangle',3200,3050,.08,.06);tone('triangle',3200,3100,.14,.022,.06);tone('triangle',3200,3120,.18,.01,.13);};  // ring + tiny reverb tail
+function playWhistle(){if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime,o=audioCtx.createOscillator(),fl=audioCtx.createBiquadFilter(),v=audioCtx.createGain();o.type='sawtooth';o.frequency.setValueAtTime(220,t);o.frequency.linearRampToValueAtTime(226,t+.6);fl.type='lowpass';fl.frequency.value=650;
+ v.gain.setValueAtTime(.0001,t);v.gain.linearRampToValueAtTime(.045,t+.1);v.gain.setValueAtTime(.045,t+.42);v.gain.exponentialRampToValueAtTime(.0001,t+.6);o.connect(fl).connect(v).connect(audioCtx.destination);o.start(t);o.stop(t+.62);}
+/* ===== ZChar v1 — Zenspiris base character rig (copy verbatim, never redraw) ===== */
 const ZNS='http://www.w3.org/2000/svg',ZD=Math.PI/180;
 const ZDEF={stride:16,legOffset:0,kneeStatic:4,kneeBend:30,bob:2,armTilt:10,elbow:10,arm:18,height:1,torsoLen:0,legLen:1,tw:24,bw:22,torsoBot:-48,belly:0,tilt:0,headNod:2,headR:22,limb:11,footSize:1,eyeGap:7.5,eyeR:2.1,lookRange:4};
 const ZHATS={none:[],chef:[['M -16 -12 L -18 -34 Q -26 -52 -8 -54 Q 0 -66 11 -55 Q 26 -52 18 -34 L 16 -12 Z','#ece8dc'],['M -17 -20 H 17 V -16 H -17 Z','#cfc9b8']],cap:[['M -20 -8 Q -20 -30 0 -30 Q 20 -30 20 -8 Z','#2b4a6b'],['M 8 -10 L 30 -8 L 30 -4 L 8 -5 Z','#1f3650',1]],flatcap:[['M -21 -10 Q -18 -28 4 -26 Q 22 -24 22 -10 Z','#3a3f4a'],['M 12 -11 L 27 -9 L 27 -6 L 12 -8 Z','#2a2e38',1]],top:[['M -14 -16 V -52 H 14 V -16 Z','#2b2f3d'],['M -24 -18 H 24 V -13 H -24 Z','#2b2f3d'],['M -14 -24 H 14 V -20 H -14 Z','#6b3a3a']],hood:[['M -26 8 Q -31 -30 0 -35 Q 31 -30 26 8 Q 20 -15 0 -17 Q -20 -15 -26 8 Z','#5b4a3a']],helmet:[['M -23 -4 Q -24 -34 0 -34 Q 24 -34 23 -4 Z','#7b8596'],['M -23 -8 H 23 V -4 H -23 Z','#5d6675']],beanie:[['M -21 -8 Q -22 -34 0 -34 Q 22 -34 21 -8 Z','#8b2e2e'],['M -21 -12 H 21 V -7 H -21 Z','#6d2222']]};
 const ZSHOES={none:null,bare:[['M -5 -4 L 6 -4 L 8 1 L 14 3 L 14 6 L -6 6 Z','#0d0b12']],shoe:[['M -6 -5 L 7 -5 L 9 0 L 15 2 L 16 6 L -7 6 Z','#0d0b12'],['M -7 4 L 16 4 L 16 6 L -7 6 Z','#3a3f4d']],boot:[['M -7 -5 L 8 -5 L 9 0 L 16 2 L 17 6 L -8 6 Z','#3b2a1d'],['M -8 4 L 17 4 L 17 6 L -8 6 Z','#1f150e']],sandal:[['M -5 -4 L 6 -4 L 8 1 L 14 3 L 14 6 L -6 6 Z','#0d0b12'],['M -7 4 L 16 4 L 16 6 L -7 6 Z','#8a6a3d'],['M -5 -1 H 7 V 0.5 H -5 Z','#8a6a3d']]};
+/* outfit = {shirt:[color,dTop,bottomY,pad,flare], sl:[len 's'|'l',color], pa:[len 'l'|'k',color], hat, shoe, ex:'apron'|'tie'|'belt'} — any field optional. Example outfits, NOT a limit: invent new ones per story. */
 const ZOUT={'Tee + Jeans':{shirt:['#3d5a80',0,-36,2,1],sl:['s','#3d5a80'],pa:['l','#2a3f66'],hat:'none',shoe:'shoe'},'Hoodie + Joggers':{shirt:['#4a4f5c',0,-30,4,3],sl:['l','#4a4f5c'],pa:['l','#2e3340'],hat:'hood',shoe:'shoe'},'Suit + Tie':{shirt:['#1f2433',0,-24,3,4],sl:['l','#1f2433'],pa:['l','#1f2433'],hat:'none',shoe:'shoe',ex:'tie'},
 'Baker':{shirt:['#1e2330',0,-26,2,2],sl:['l','#1e2330'],pa:['l','#15171f'],hat:'chef',shoe:'shoe',ex:'apron'},'Gentleman':{shirt:['#2a2630',0,-10,3,8],sl:['l','#2a2630'],pa:['l','#1a1a22'],hat:'top',shoe:'boot'},'Worker':{shirt:['#6b5a45',0,-34,2,2],sl:['l','#b8ad98'],pa:['l','#4a4034'],hat:'flatcap',shoe:'boot'},
 'Peasant':{shirt:['#7a6446',0,-18,2,6],sl:['s','#7a6446'],pa:['l','#5a4a36'],hat:'none',shoe:'bare'},'Monk robe':{shirt:['#5b4a3a',0,-4,3,12],sl:['l','#5b4a3a'],hat:'hood',shoe:'sandal'},'Knight':{shirt:['#7b8596',0,-30,5,3],sl:['l','#7b8596'],pa:['l','#6b7586'],hat:'helmet',shoe:'boot',ex:'belt'},
@@ -110,6 +134,8 @@ const ZT=`<ellipse data-r="shd" cx="0" cy="2" rx="32" ry="6" fill="#000" opacity
 <path data-r="a1" fill="none" stroke="#f2ede2" stroke-width="2.1" stroke-linecap="round"/><path data-r="a2" fill="none" stroke="#f2ede2" stroke-width="2.1" stroke-linecap="round"/>
 <line data-r="b1" stroke="#f2ede2" stroke-width="1.8" stroke-linecap="round"/><line data-r="b2" stroke="#f2ede2" stroke-width="1.8" stroke-linecap="round"/>
 <path data-r="mp" fill="none" stroke="#f2ede2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+/* Usage: const c=ZChar(parentG,{outfit:'Baker',params:{height:1.05},rim:'#fcd34d'}); c.update({x:200,y:785,walk:1,ph:cycles,yaw:0,headTurn:0,lookX:0,lookY:0,eyes:'deadpan',mouth:'flat',brow:'none',tilt:0,lean:0,na:[tilt,elbow],fa:[tilt,elbow],t:seconds,blink:true})
+   yaw: 0 faces right, 90 faces camera, 180 faces left, 270 back. Props: append to c.hand (a <g> at the near hand, local origin = hand). */
 function ZChar(parent,o){
  o=o||{};const P=Object.assign({},ZDEF,o.params||{}),g=document.createElementNS(ZNS,'g');g.innerHTML=ZT;parent.appendChild(g);
  const E={};['shd','ch','lbp','lbo','lbb','lbs','lfp','lfo','lfb','lfs','fap','fso','tr','tc','gt','ga','gi','gb','nap','nso','hn','hd','rim','hc','hatg','e1','e2','l1','l2','a1','a2','b1','b2','mp'].forEach(r=>E[r]=g.querySelector('[data-r="'+r+'"]'));
@@ -173,83 +199,83 @@ function ZChar(parent,o){
 }
 /* ===== end ZChar ===== */
 
-/* ---- Tomi, the servant ---- */
-Object.assign(ZSHOES,{waraji:[['M -5 -4 L 6 -4 L 8 1 L 14 3 L 14 6 L -6 6 Z','#0d0b12'],['M -7 4 L 16 4 L 16 6 L -7 6 Z','#7a6a46'],['M -5 -1 H 7 V 0.5 H -5 Z','#7a6a46']]});
-const TOMI_OUT={shirt:['#2b384b',0,-16,3,7],sl:['l','#2b384b'],pa:['k','#262f3f'],hat:'none',shoe:'waraji',ex:'belt'};
-const WARM='#fcd34d',COOL='#60a5fa',GY=790;
-const tomi=ZChar($('s1HeroLayer'),{outfit:TOMI_OUT,rim:WARM});
-const q=r=>tomi.g.querySelector('[data-r="'+r+'"]'),rimW=q('rim'),trW=q('tr'),hcEl=q('hc'),tcEl=q('tc');
-const rimC=document.createElementNS(ZNS,'circle');rimC.setAttribute('fill',COOL);rimC.setAttribute('opacity','.7');hcEl.parentNode.insertBefore(rimC,hcEl);
-const trC=document.createElementNS(ZNS,'path');trC.setAttribute('fill',COOL);trC.setAttribute('opacity','.6');tcEl.parentNode.insertBefore(trC,tcEl);
-rimW.setAttribute('opacity','.5');trW.setAttribute('opacity','.4');
-/* ---- ghost extras beyond the gate ---- */
-Object.assign(ZHATS,{
- sugegasa:[['M -36 -9 Q -16 -14 0 -35 Q 16 -14 36 -9 Q 0 -3 -36 -9 Z','#7a6d52'],['M -34 -9 Q 0 -3 34 -9 L 34 -7.5 Q 0 -1.5 -34 -7.5 Z','#5b5039']],
- hachimaki:[['M -20 -11 Q 0 -19 20 -11 L 20 -6.5 Q 0 -14.5 -20 -6.5 Z','#a04a38'],['M 17 -10 L 28 -5 L 26 -1.5 L 15 -6.5 Z','#a04a38',1]],
- headcloth:[['M -20 -9 Q -22 -30 0 -30 Q 22 -30 20 -9 Q 0 -15 -20 -9 Z','#59626f']],
- bun:[['M -6 -20 Q -10 -34 0 -34 Q 10 -34 6 -20 Z','#2f3544'],['M -3.5 -30 H 3.5 V -27 H -3.5 Z','#a04a38']]
-});
-const GHOSTS=[[418,774,.62,'sugegasa','#2f3743'],[436,770,.5,'bun','#473a40'],[452,775,.64,'headcloth','#2e3a3a'],[468,771,.56,'hachimaki','#33384a'],[428,764,.42,'sugegasa','#2f3743']].map(([x,y,h,hat,col])=>{
- const c=ZChar($('s9Ghosts'),{outfit:{shirt:[col,0,-12,3,7],sl:['l',col],pa:['k','#262c38'],hat,shoe:'waraji'},params:{height:h},rim:COOL});
- c.update({x,y,walk:0,yaw:180,eyes:'deadpan',mouth:'flat',lean:0,t:0,blink:false});return c;});
-/* bundle on his back (vermilion cord crosses the chest) */
-const chEl=q('ch'),bundleG=document.createElementNS(ZNS,'g'),cordG=document.createElementNS(ZNS,'g');
-bundleG.setAttribute('opacity','0');cordG.setAttribute('opacity','0');
-bundleG.innerHTML='<rect x="-31" y="-102" width="27" height="42" rx="9" fill="#2c3547"/><path d="M -31 -84 H -4" stroke="#222a3a" stroke-width="1.5"/><path d="M -31 -102 Q -17 -110 -4 -102" stroke="#60a5fa" stroke-opacity=".45" stroke-width="1.4" fill="none"/>';
-cordG.innerHTML='<path d="M -6 -104 L 11 -62" stroke="#b5523b" stroke-width="2.8" stroke-linecap="round"/><path d="M -6 -104 Q -14 -108 -20 -102" stroke="#b5523b" stroke-width="2.6" stroke-linecap="round" fill="none"/>';
-chEl.insertBefore(bundleG,q('tr'));chEl.insertBefore(cordG,q('nap'));
-const T0={x:335,y:GY,walk:0,ph:0,yaw:150,headTurn:0,tilt:0,eyes:'deadpan',mouth:'flat',brow:'none',lookX:0,lookY:-.2,lean:-3,nb:25,swA:8,naT:25,naE:20,t:0};
-const st={...T0};let hand=[0,0];
-const broomMarkup='<path d="M 8 -34 L -14 52" stroke="#5a4326" stroke-width="3.2" stroke-linecap="round" fill="none"/><path d="M -14 44 L -9 44 L -8 68 L -27 68 Z" fill="#8a7448"/><path d="M -18 52 L -12 52 M -20 60 L -11 60" stroke="#5a4a2a" stroke-width="1.5"/><path d="M -15 47 H -9" stroke="#3b2a1d" stroke-width="2.5"/>';
-tomi.hand.innerHTML='<g id="s1HandBroom">'+broomMarkup+'</g>';
-$('s1BroomPose').innerHTML=broomMarkup;
-const E1={hb:$('s1HandBroom'),bp:$('s1BroomPose'),br:$('s1BroomRot'),dust:$('s1Dust')};
-const fall={a:0,dy:0},bro={px:0,py:0};
-function render(){
- const r=tomi.update({...st,na:[st.naT,st.naE]});hand=r.hand;
- const sg=Math.cos(st.yaw*ZD)>=0?1:-1;
- rimW.setAttribute('cx',-2*sg);trW.setAttribute('transform',`translate(${-1.8*sg},0)`);
- rimC.setAttribute('cx',2*sg);rimC.setAttribute('r',tomi.P.headR);trC.setAttribute('d',trW.getAttribute('d')||'');trC.setAttribute('transform',`translate(${1.8*sg},0)`);
- E1.br.setAttribute('transform',`translate(0,${fall.dy.toFixed(2)}) rotate(${(-fall.a).toFixed(2)} ${bro.px.toFixed(1)} ${bro.py.toFixed(1)})`);
-}
-(function(){
- let s='';[[40,90,1.1],[130,170,.9],[230,70,1.2],[330,130,1],[440,60,1.2],[500,190,.9],[90,260,.9],[380,260,.9],[260,300,.8],[75,28,1.0],[195,18,.8],[390,22,1.1],[485,35,.9]].forEach(([x,y,r])=>s+=`<circle cx="${x}" cy="${y}" r="${r}" opacity=".3"/>`);$('s1Stars').innerHTML=s;
- let f='';const seg=(a,b)=>{for(let x=a;x<b;x+=9){const top=690+((x*13)%9);f+=`<rect x="${x}" y="${top}" width="5" height="${792-top}" rx="2"/><rect x="${x+4}" y="${top}" width="1" height="${792-top}" fill="#60a5fa" opacity=".18"/>`;}};
- seg(285,387);seg(493,600);$('s1Fence').innerHTML=f;
-})();
+/* ---- Story wardrobe (extensions, ZChar unchanged) ---- */
+ZHATS.knocker=[['M -21 -10 Q -18 -28 4 -26 Q 22 -24 22 -10 Z','#3a3f4a'],['M 12 -11 L 27 -9 L 27 -6 L 12 -8 Z','#2a2e38',1],['M -15 17 Q 0 28 15 17 L 13 27 Q 0 36 -13 27 Z','#a8644a']];
+ZHATS.nightcap=[['M -21 -8 Q -22 -32 2 -33 Q 20 -33 31 -11 Q 21 -20 12 -16 L 0 -8 Z','#cfc6b0']];
+ZOUT['Knocker-up']={shirt:['#2d2f36',0,-12,3,6],sl:['s','#2d2f36'],pa:['l','#1f2128'],hat:'knocker',shoe:'boot',ex:'belt'};
+ZOUT['Nightshirt']={shirt:['#5f6e80',0,-4,3,6],sl:['l','#5f6e80'],hat:'nightcap',shoe:'bare'};
 
-/* ---- TIMELINE (4.5s) ---- */
+/* ---- CHARACTERS ---- */
+const pegg=ZChar($('s1PeggLayer'),{outfit:'Knocker-up',params:{height:.78,stride:20,arm:5},rim:'#fcd34d'});
+const albert=ZChar($('s1AlbertLayer'),{outfit:'Nightshirt',params:{height:.94,belly:3},rim:'#60a5fa'});
+pegg.hand.innerHTML='<g id="s1PoleG"><line id="s1Pole" x1="0" y1="40" x2="0" y2="-195" stroke="#7a5c36" stroke-width="4" stroke-linecap="round"/><circle id="s1PoleTip" cx="0" cy="-195" r="4.5" fill="#9a7a48"/></g><g id="s1CoinG" opacity="0"><ellipse id="s1Coin" rx="3.4" ry="3.4" fill="#e5c453"/></g>';
+const P0={x:80,walk:0,ph:0,yaw:0,headTurn:0,tilt:0,eyes:'deadpan',mouth:'flat',brow:'none',lookX:0,lookY:0,lean:0,naT:25,naE:70,faT:10,faE:10,t:0,poleL:195,poleA:16,coinOp:0,coinY:0,coinA:0};
+const A0={yaw:0,tilt:6,rot:-90,breath:.03,t:0};
+const P={...P0},A={...A0};
+const poleG=$('s1PoleG'),pole=$('s1Pole'),poleTip=$('s1PoleTip'),coinG=$('s1CoinG'),coin=$('s1Coin'),albRot=$('s1AlbertRot'),blanket=$('s1Blanket');
+const pRim=pegg.g.querySelector('[data-r="rim"]'),pTr=pegg.g.querySelector('[data-r="tr"]');
+const render=()=>{
+ pegg.update({...P,y:733,na:[P.naT,P.naE],fa:[P.faT,P.faE]});
+ pRim.setAttribute('cx',-1.6);pTr.setAttribute('transform','translate(-1.5,0)');           // gas lamp is far left: rim on Pegg's left edge
+ poleG.setAttribute('transform',`rotate(${P.poleA})`);pole.setAttribute('y2',-P.poleL);poleTip.setAttribute('cy',-P.poleL);
+ coinG.setAttribute('opacity',P.coinOp);coinG.setAttribute('transform',`translate(5,${-6+P.coinY})`);coin.setAttribute('ry',Math.max(.5,3.4*Math.abs(Math.cos(P.coinA*ZD))));
+ albert.update({x:0,y:0,yaw:A.yaw,tilt:A.tilt,eyes:'closed',mouth:'snore',t:A.t,na:[10,10],fa:[10,10],blink:false});
+ albRot.setAttribute('transform',`translate(398,462) rotate(${A.rot}) scale(.5)`);
+ const bs=1+A.breath*Math.sin(A.t*2*Math.PI/2.4-1.2);blanket.setAttribute('transform',`translate(0,471) scale(1,${bs}) translate(0,-471)`);
+};
+function walk(tl,t0,x1,dur,cycle=.8){
+ tl.to(P,{walk:1,duration:.12},t0).to(P,{x:x1,duration:dur,ease:'none'},t0).to(P,{ph:'+='+(dur/cycle),duration:dur,ease:'none'},t0).to(P,{walk:0,duration:.2},t0+dur-.2);
+ for(let k=0;k*cycle/2<dur-.25;k++)tl.call(()=>playStep(),null,t0+k*cycle/2+.05);
+}
+/* ---- TIMELINE ---- */
 let sceneTl=null;
 function resetScene1ToStart(){
  if(sceneTl){sceneTl.kill();sceneTl=null;}
- Object.assign(st,T0);fall.a=0;fall.dy=0;bro.px=0;bro.py=0;
- gsap.set('#s1Camera',{scale:1,svgOrigin:'318 726'});
- gsap.set(E1.hb,{opacity:1});gsap.set(E1.bp,{opacity:0});gsap.set(E1.dust,{opacity:0});gsap.set($('s9Ghosts'),{opacity:0});gsap.set(bundleG,{opacity:0});gsap.set(cordG,{opacity:0});gsap.set($('s9Black'),{opacity:0});
+ Object.assign(P,P0);Object.assign(A,A0);
+ gsap.set('#s1Camera',{scale:1,svgOrigin:'330 418'});
+ gsap.set('#s1LampGlow',{opacity:.9});gsap.set('#s1LampCore',{opacity:.9});gsap.set('#s1LampPool',{opacity:.16});
+ gsap.set(['#s1Z1','#s1Z2','#s1Z3'],{opacity:0,y:0});
  render();replayBtn.textContent='↺ 0.0s';
-}
-function releaseBroom(){
- const h=tomi.P.height,sg=Math.cos(st.yaw*ZD)>=0?1:-1,L=st.lean*ZD,lx=hand[0]*h*sg,ly=hand[1]*h;
- const wx=st.x+lx*Math.cos(L)-ly*Math.sin(L),wy=st.y+lx*Math.sin(L)+ly*Math.cos(L);
- E1.bp.setAttribute('transform',`translate(${wx},${wy}) scale(${sg*h},${h})`);
- bro.px=wx+sg*h*(-17.5);bro.py=wy+h*68;
- gsap.set(E1.hb,{opacity:0});gsap.set(E1.bp,{opacity:1});
- E1.dust.setAttribute('transform',`translate(${bro.px},${792})`);
 }
 function playScene1(){
  resetScene1ToStart();
- sceneTl=gsap.timeline({onUpdate:()=>{const t=sceneTl.time();st.t=t;st.naT=st.nb+st.swA*Math.sin(2*Math.PI*t/1.2);render();replayBtn.textContent=`↺ ${t.toFixed(1)}s`;},onComplete:()=>{replayBtn.textContent='↺ 4.5s';}});
- sceneTl.to('#s1Camera',{scale:1.12,svgOrigin:'318 726',duration:DUR,ease:'sine.inOut'},0);
- sceneTl.call(()=>bed(4.2,'lowpass',220,.5,.05),null,.05);
- [.6,1.8,3.0].forEach(t=>sceneTl.call(playChirp,null,t));
- sceneTl.call(()=>playSwish(1),null,.1).to(st,{swA:0,duration:.4},.1);
- sceneTl.to($('s9Ghosts'),{opacity:.15,duration:.6,ease:'power1.out'},.3);
- sceneTl.to(st,{headTurn:-105,lookY:0,duration:.7,ease:'power2.inOut'},.6);
- sceneTl.to(bundleG,{opacity:1,duration:.4,ease:'power1.out'},2.4).to(cordG,{opacity:1,duration:.4,ease:'power1.out'},2.4);
- sceneTl.call(()=>tone('sine',110,100,1.5,.02),null,2.4);
- sceneTl.call(releaseBroom,null,3.4);
- sceneTl.to(fall,{a:10,duration:1.1,ease:'power2.in'},3.4);
- sceneTl.to(st,{nb:18,duration:.5,ease:'power2.out'},3.4);
- sceneTl.set($('s9Black'),{opacity:1},4.46);
+ sceneTl=gsap.timeline({onUpdate:()=>{P.t=A.t=sceneTl.time();render();replayBtn.textContent=`↺ ${sceneTl.time().toFixed(1)}s`;},onComplete:()=>{replayBtn.textContent='↺ 6.8s';}});
+ // camera: wide, slow zoom toward the window; push-in 4.0-6.0s; hold
+ sceneTl.to('#s1Camera',{scale:1.07,svgOrigin:'330 418',duration:4,ease:'sine.out'},0)
+        .to('#s1Camera',{scale:1.26,svgOrigin:'330 418',duration:2,ease:'power2.inOut'},4.0)
+        .to('#s1Camera',{scale:1.275,svgOrigin:'330 418',duration:.8,ease:'none'},6.0);
+ // lamp flicker (20 x 0.34s = 6.8s)
+ sceneTl.fromTo('#s1LampGlow',{opacity:.9},{opacity:.66,duration:.34,yoyo:true,repeat:19,ease:'sine.inOut',immediateRender:false},0);
+ // ambience: wind (dips at 6.0s), gas-lamp hiss, cart rumble ~every 3s
+ sceneTl.call(windBed,null,.02).call(()=>bed(DUR-.1,'bandpass',4000,1,.006),null,.02);
+ sceneTl.call(playCartRumble,null,.6).call(playCartRumble,null,3.6);
+ // floating z Z Z above Albert
+ ['#s1Z1','#s1Z2','#s1Z3'].forEach((id,i)=>sceneTl.fromTo(id,{opacity:0,y:0},{opacity:.7,y:-14,duration:1.7,ease:'sine.out',repeat:2,immediateRender:false},i*.5+.1));
+
+ // 0.0-1.0s | VO: (pause) | Albert snoring on his back; Pegg walks on from the left, pole over shoulder
+ sceneTl.call(()=>playSnore(1.2,90,.11),null,0);                 // snore swell (sine ~90Hz, 1.2s)
+ walk(sceneTl,0,190,1.0,1.0);                                    // hobnail steps every 0.5s
+
+ // 1.0-4.0s | VO: "In 1870s England, people paid strangers to tap on their windows every morning,"
+ sceneTl.to(P,{lean:1.5,duration:.4,ease:'power2.out'},1.05);    // slight lean (+0.1)
+ sceneTl.call(()=>playSnore(1.2,88,.07),null,2.4);               // Albert's next breath
+ // coin flip from the near hand, catch, pocket
+ sceneTl.to(P,{naT:42,naE:60,duration:.12,ease:'power2.out'},1.38).to(P,{naT:25,naE:70,duration:.25,ease:'power2.inOut'},1.55);
+ sceneTl.set(P,{coinOp:1,coinY:0,coinA:0},1.45)
+        .to(P,{coinY:-58,duration:.36,ease:'power2.out'},1.45).to(P,{coinY:0,duration:.36,ease:'power2.in'},1.81)
+        .to(P,{coinA:1260,duration:.72,ease:'none'},1.45);
+ sceneTl.call(playCoin,null,2.2);                                // coin ring at 2.2s
+ sceneTl.to(P,{naT:14,naE:50,duration:.3,ease:'power2.inOut'},2.35).to(P,{coinOp:0,duration:.08},2.6).to(P,{naT:25,naE:70,duration:.4,ease:'power2.inOut'},2.85);  // pockets it
+ sceneTl.set(P,{eyes:'deadpan',mouth:'flat'},2.7);               // deadpan
+
+ // 4.0-6.0s | VO: "so they wouldn't lose their jobs..." | camera pushes to window, Albert's snore deepens, rolls toward the glass
+ sceneTl.call(()=>playSnore(1.6,80,.14),null,4.3);
+ sceneTl.to(A,{yaw:50,rot:-86,tilt:10,breath:.06,duration:1.4,ease:'power2.inOut'},4.0);
+ sceneTl.call(playWhistle,null,5.0);                             // distant factory whistle
+
+ // 6.0-6.8s | VO: (pause) | hold: Pegg raises the pole one notch, tilts head up; wind dips before cut
+ sceneTl.to(P,{poleL:235,poleA:26,duration:.35,ease:'power2.out'},6.0).to(P,{tilt:-10,lookY:-1,duration:.4,ease:'power2.inOut'},6.0);
+ sceneTl.to({},{duration:.01},DUR-.01);                          // pad timeline to exactly 6.8s
 }
 playBtn.addEventListener('click',()=>{initAudio();playScene1();});
 replayBtn.addEventListener('click',()=>resetScene1ToStart());
