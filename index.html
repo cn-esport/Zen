@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zenspiris — Knocker-Uppers Scene 3: Still Asleep (7.6s + Foley SFX)</title>
+<title>Zenspiris — Knocker-Uppers Scene 4: The Commitment (8.2s + Foley SFX)</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background:#141824;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
@@ -16,78 +16,54 @@ svg.scene-svg{width:100%;height:100%;display:block;shape-rendering:geometricPrec
 <div class="stage-wrapper"><div class="crop-guide-top"></div><div class="crop-guide-bottom"></div><div class="vignette"></div>
 <svg class="scene-svg" viewBox="0 0 540 960" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
  <defs>
-  <linearGradient id="s3Wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05070e"/><stop offset=".6" stop-color="#0c1220"/><stop offset="1" stop-color="#131b2e"/></linearGradient>
-  <linearGradient id="s3Floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a130e"/><stop offset="1" stop-color="#0a0706"/></linearGradient>
-  <linearGradient id="s3Moon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f6fa3"/><stop offset="1" stop-color="#1d2c4c"/></linearGradient>
-  <linearGradient id="s3Beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bae6fd" stop-opacity=".9"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></linearGradient>
-  <radialGradient id="s3Glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fef08a" stop-opacity=".85"/><stop offset=".15" stop-color="#fcd34d" stop-opacity=".5"/><stop offset=".45" stop-color="#f59e0b" stop-opacity=".16"/><stop offset="1" stop-color="#d97706" stop-opacity="0"/></radialGradient>
-  <radialGradient id="s3Wash" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fcd34d" stop-opacity=".22"/><stop offset=".6" stop-color="#f59e0b" stop-opacity=".06"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
-  <radialGradient id="s3Cool" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#60a5fa" stop-opacity=".25"/><stop offset=".6" stop-color="#38bdf8" stop-opacity=".07"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
-  <clipPath id="s3WinClip"><rect x="40" y="200" width="150" height="262"/></clipPath>
+  <linearGradient id="s4Cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcd34d" stop-opacity=".22"/><stop offset="1" stop-color="#fcd34d" stop-opacity=".03"/></linearGradient>
+  <radialGradient id="s4Pool" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fcd34d" stop-opacity=".45"/><stop offset=".5" stop-color="#f59e0b" stop-opacity=".12"/><stop offset="1" stop-color="#d97706" stop-opacity="0"/></radialGradient>
+  <radialGradient id="s4Cool" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#60a5fa" stop-opacity=".2"/><stop offset=".55" stop-color="#38bdf8" stop-opacity=".06"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
  </defs>
- <g id="s3Camera">
-  <rect x="-120" y="-420" width="780" height="1160" fill="url(#s3Wall)"/>
-  <rect x="-120" y="700" width="780" height="680" fill="url(#s3Floor)"/>
-  <path d="M -120 700 H 660" stroke="#2a1f16" stroke-width="5"/>
-  <g stroke="#0a0705" stroke-width="2" opacity=".7" fill="none"><path d="M -60 742 H 600 M -60 792 H 600 M -60 850 H 600 M -60 920 H 600"/><path d="M 120 700 V 742 M 330 742 V 792 M 60 792 V 850 M 250 850 V 920 M 440 792 V 850"/></g>
-  <!-- window (stage left) -->
-  <rect x="30" y="190" width="170" height="282" fill="#161d2e"/>
-  <rect x="40" y="200" width="150" height="262" fill="url(#s3Moon)"/>
-  <g clip-path="url(#s3WinClip)">
-   <circle cx="70" cy="244" r="26" fill="#bae6fd" opacity=".16"/><circle cx="70" cy="244" r="9" fill="#e8eefc"/>
-   <path d="M 40 462 V 412 L 62 400 L 62 386 L 84 374 L 84 394 L 112 406 L 112 382 L 140 368 L 140 402 L 166 412 L 166 394 L 190 386 V 462 Z" fill="#0d1424"/>
-   <g id="s3Pole"><path d="M 182 480 L 140 238" stroke="#2a1f16" stroke-width="4.5" stroke-linecap="round"/><path d="M 181 480 L 139 238" stroke="#60a5fa" stroke-opacity=".3" stroke-width="1"/><circle cx="140" cy="236" r="4.5" fill="#3b2a1d"/></g>
-  </g>
-  <rect x="113" y="200" width="4" height="262" fill="#181f30"/><rect x="40" y="328" width="150" height="4" fill="#181f30"/>
-  <polygon points="40,200 110,200 60,462 40,462" fill="#fff" opacity=".06"/>
-  <g fill="none" stroke="#bae6fd" stroke-width="1.6"><circle id="s3Rp1" cx="140" cy="236" r="3" opacity="0"/><circle id="s3Rp2" cx="140" cy="236" r="3" opacity="0"/></g>
-  <rect x="22" y="460" width="186" height="12" fill="#1e2638"/>
-  <polygon points="40,210 190,210 430,720 150,760" fill="url(#s3Beam)" opacity=".09"/>
-  <ellipse cx="120" cy="420" rx="240" ry="260" fill="url(#s3Cool)"/>
-  <!-- bed -->
-  <rect x="436" y="540" width="32" height="220" rx="4" fill="#2a1f16"/><rect x="92" y="596" width="20" height="164" rx="4" fill="#2a1f16"/>
-  <rect x="112" y="634" width="332" height="84" rx="8" fill="#1a2236"/><path d="M 118 634 H 440" stroke="#3a4a6e" stroke-opacity=".5" stroke-width="1.5"/>
-  <rect x="104" y="700" width="372" height="58" fill="#2a1f16"/><path d="M 104 700 H 476" stroke="#fcd34d" stroke-opacity=".25" stroke-width="1.5"/>
-  <rect x="116" y="758" width="12" height="26" fill="#1b140d"/><rect x="452" y="758" width="12" height="26" fill="#1b140d"/>
-    <!-- nightstand + candle -->
-  <rect x="470" y="598" width="66" height="148" fill="#2a1f16"/><rect x="464" y="592" width="78" height="8" fill="#3b2a1d"/><path d="M 464 592 H 542" stroke="#fcd34d" stroke-opacity=".4" stroke-width="1.5"/>
-  <ellipse id="s3CGlow" cx="499" cy="548" rx="250" ry="230" fill="url(#s3Glow)" opacity=".6"/>
-  <rect x="494" y="560" width="10" height="32" rx="2" fill="#d9d2c0"/><path d="M 499 560 V 554" stroke="#14100a" stroke-width="1.2"/>
-  <ellipse id="s3Flame2" cx="499" cy="548" rx="8" ry="14" fill="#f59e0b" opacity=".35"/><ellipse id="s3Flame" cx="499" cy="548" rx="4.5" ry="9" fill="#fef08a"/>
-  <g id="s3AlbertWrap"></g>
-  <g id="s3Pillow2"><ellipse rx="50" ry="19" fill="#6f7a92"/><path d="M -36 -4 Q 0 -10 36 -4" stroke="#4a5470" stroke-width="1.5" fill="none"/></g>
-  <path d="M 116 640 Q 124 610 205 606 Q 272 602 324 612 Q 332 642 326 700 L 326 748 L 112 748 Z" fill="#222c44"/>
-  <path d="M 116 640 Q 124 610 205 606 Q 272 602 324 612" fill="none" stroke="#3a4a6e" stroke-width="2"/>
-  <path d="M 324 612 Q 332 642 326 700" fill="none" stroke="#fcd34d" stroke-opacity=".3" stroke-width="2"/>
-  <g stroke="#161d30" stroke-width="2" fill="none" opacity=".8"><path d="M 150 640 Q 170 690 160 740"/><path d="M 220 622 Q 240 680 226 740"/></g>
-  <g id="s3Zs" fill="#94a3b8" font-family="Georgia,serif" font-style="italic"><text id="s3z0" x="392" y="585" font-size="13" opacity="0">z</text><text id="s3z1" x="404" y="585" font-size="16" opacity="0">Z</text><text id="s3z2" x="418" y="585" font-size="19" opacity="0">Z</text></g>
-  <ellipse cx="460" cy="620" rx="320" ry="280" fill="url(#s3Wash)" opacity=".7"/>
-  <rect id="s3Dim" x="-120" y="-420" width="780" height="1680" fill="#03040a" opacity="0"/>
-  <g id="s3Ins" opacity="0"><rect x="-5" y="-48" width="10" height="9" rx="2" fill="#b45309"/><path d="M 0 -48 Q -14 -66 0 -74 Q 14 -66 0 -48" fill="none" stroke="#b45309" stroke-width="2.4"/><circle r="34" fill="#2b2f3d" stroke="#d97706" stroke-width="4"/><circle r="27" fill="#e8e2d0"/><path d="M 0 -24 V -20 M 24 0 H 20 M 0 24 V 20 M -24 0 H -20" stroke="#4a4034" stroke-width="2"/><path d="M 0 0 L 0 -17 M 0 0 L 12 6" stroke="#1f2433" stroke-width="2.5" stroke-linecap="round"/><path d="M 26 24 Q 38 26 42 32" fill="none" stroke="#cfc9b8" stroke-width="1.4"/><g transform="translate(58,38) rotate(12)"><path d="M -20 -11 L 14 -11 L 23 0 L 14 11 L -20 11 Z" fill="#e8e2d0" stroke="#4a4034" stroke-width="1"/><circle cx="15" cy="0" r="2.2" fill="#2b2f3d"/><text x="-15.5" y="6.5" font-size="15" font-family="Georgia,serif" font-weight="bold" fill="#7a2e3a">£**</text></g></g>
+ <g id="s4Camera">
+  <rect x="-120" y="-420" width="780" height="1680" fill="#04060c"/>
+  <ellipse cx="290" cy="500" rx="320" ry="340" fill="url(#s4Cool)"/>
+  <polygon points="220,-420 360,-420 520,730 60,730" fill="url(#s4Cone)"/>
+  <ellipse cx="290" cy="724" rx="260" ry="36" fill="url(#s4Pool)"/>
+  <!-- chest -->
+  <ellipse cx="300" cy="722" rx="58" ry="7" fill="#000" opacity=".6"/>
+  <rect x="255" y="668" width="90" height="52" fill="#3b2a1d"/><rect x="268" y="668" width="8" height="52" fill="#1f150e"/><rect x="324" y="668" width="8" height="52" fill="#1f150e"/>
+  <g id="s4Lid"><path d="M 251 668 V 652 Q 251 632 300 632 Q 349 632 349 652 V 668 Z" fill="#4a3524"/><rect x="266" y="634" width="8" height="34" fill="#1f150e"/><rect x="326" y="634" width="8" height="34" fill="#1f150e"/><path d="M 251 652 Q 251 632 300 632 Q 349 632 349 652" fill="none" stroke="#fcd34d" stroke-opacity=".3" stroke-width="1.5"/><path d="M 251 668 H 349" stroke="#1f150e" stroke-width="2"/></g>
+  <rect id="s4Hasp" x="295" y="650" width="10" height="18" rx="2" fill="#8a6a3d" opacity=".6" transform="translate(0,-12)"/>
+  <g id="s4Pad" opacity="0"><g id="s4Shackle" transform="translate(0,-5)"><path d="M 297 664 v -6 a 3 3 0 0 1 6 0 v 6" stroke="#cbd5e1" stroke-width="2" fill="none"/></g><rect x="294" y="664" width="12" height="11" rx="2" fill="#d97706"/><circle cx="300" cy="669" r="1.4" fill="#2a1f16"/></g>
+  <g id="s4PeggLayer" style="filter:brightness(.5)" opacity="0"></g>
+  <g id="s4RestedLayer"></g><g id="s4SleepyLayer"></g>
+  <g id="s4Card" opacity="0"><rect x="190" y="420" width="200" height="50" rx="6" fill="#10192b" stroke="#fcd34d" stroke-opacity=".55" stroke-width="1.5"/><text x="290" y="451" text-anchor="middle" font-family="Georgia,serif" font-size="14" letter-spacing="1.6" fill="#fde68a">COMMITMENT DEVICE</text></g>
  </g>
+ <rect id="s4Fade" width="540" height="960" fill="#04060c" opacity="1"/>
 </svg></div>
-<div class="controls"><button id="playBtn" class="primary">▶ Play (7.6s)</button><button id="replayBtn">↺ 0.0s</button><button id="soundBtn">🔊 Sound: ON</button></div>
+<div class="controls"><button id="playBtn" class="primary">▶ Play (8.2s)</button><button id="replayBtn">↺ 0.0s</button><button id="soundBtn">🔊 Sound: ON</button></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script>
 const $=id=>document.getElementById(id),playBtn=$('playBtn'),replayBtn=$('replayBtn'),soundBtn=$('soundBtn');
-const DUR=7.6;
+const DUR=8.2;
 /* ---- AUDIO helpers ---- */
 let audioCtx=null,soundEnabled=true;
 function initAudio(){if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')audioCtx.resume();}
 function tone(type,f0,f1,d,g,when=0){if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime+when,o=audioCtx.createOscillator(),v=audioCtx.createGain();o.type=type;o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+d);v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(v).connect(audioCtx.destination);o.start(t);o.stop(t+d+.02);}
 function noise(d,type,f,q,g,att,when=0){if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime+when,n=Math.floor(audioCtx.sampleRate*d),b=audioCtx.createBuffer(1,n,audioCtx.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=Math.random()*2-1;const s=audioCtx.createBufferSource(),fl=audioCtx.createBiquadFilter(),v=audioCtx.createGain();s.buffer=b;fl.type=type;fl.frequency.value=f;fl.Q.value=q;v.gain.setValueAtTime(.0001,t);v.gain.linearRampToValueAtTime(g,t+att);v.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(fl).connect(v).connect(audioCtx.destination);s.start(t);}
-function bed(d,type,f,q,g){ // steady ambience: fades in 0.4s, holds, fades out 0.5s
- if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime,n=Math.floor(audioCtx.sampleRate*d),b=audioCtx.createBuffer(1,n,audioCtx.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=Math.random()*2-1;
- const s=audioCtx.createBufferSource(),fl=audioCtx.createBiquadFilter(),v=audioCtx.createGain();s.buffer=b;fl.type=type;fl.frequency.value=f;fl.Q.value=q;v.gain.setValueAtTime(.0001,t);v.gain.linearRampToValueAtTime(g,t+.4);v.gain.setValueAtTime(g,t+d-.5);v.gain.linearRampToValueAtTime(.0001,t+d);s.connect(fl).connect(v).connect(audioCtx.destination);s.start(t);}
-/* scene-specific foley */
-const playTap=m=>{ // glass tap with pole; m = muffled / low-passed (heard through the sleeper's room)
- if(m){tone('sine',320,200,.14,.08);noise(.12,'lowpass',650,.7,.07,.004);tone('sine',300,190,.18,.03,.12);noise(.1,'lowpass',500,.7,.03,.004,.12);}
- else{tone('triangle',1650,1200,.06,.09);tone('triangle',2450,1900,.04,.04);noise(.05,'bandpass',3000,1,.05,.002);tone('sine',360,240,.1,.03);}};
-const playBoard=()=>{tone('triangle',210,140,.08,.05);noise(.05,'bandpass',900,1.2,.04,.003);}; // ticking floorboard
-const playRustle=()=>noise(.3,'bandpass',1500,.8,.07,.05);                                       // pillow rustle
-const playChime=()=>{tone('triangle',2100,2060,.4,.07);tone('sine',4200,4100,.2,.02);};          // watch bell
-const playCreak=()=>{tone('sawtooth',70,62,.5,.045);noise(.4,'lowpass',320,.8,.05,.05);};        // bed creak
-const flick=()=>noise(.012,'highpass',2000,.7,.03,.001);                                         // candle tick
+/* scene-specific audio */
+function pad(d){ // thin sustained pad: sine 220 + 330 Hz, slow tremolo, swells in over 1s
+ if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime,m=audioCtx.createGain(),l=audioCtx.createOscillator(),lg=audioCtx.createGain(),e=audioCtx.createGain();
+ m.gain.value=.5;l.frequency.value=.45;lg.gain.value=.25;l.connect(lg).connect(m.gain);
+ e.gain.setValueAtTime(.0001,t);e.gain.linearRampToValueAtTime(.05,t+1);e.gain.setValueAtTime(.05,t+d-.7);e.gain.linearRampToValueAtTime(.0001,t+d);
+ [220,330].forEach(f=>{const o=audioCtx.createOscillator();o.type='sine';o.frequency.value=f;o.connect(m);o.start(t);o.stop(t+d);});
+ m.connect(e).connect(audioCtx.destination);l.start(t);l.stop(t+d);}
+const tick=g=>tone('triangle',1800,1500,.012,g);                       // background clock tick (fades out)
+function sweep(){ // card whoosh: bandpass noise sweeping 2 kHz -> 500 Hz
+ if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime,d=.45,n=Math.floor(audioCtx.sampleRate*d),b=audioCtx.createBuffer(1,n,audioCtx.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=Math.random()*2-1;
+ const s=audioCtx.createBufferSource(),fl=audioCtx.createBiquadFilter(),v=audioCtx.createGain();s.buffer=b;fl.type='bandpass';fl.Q.value=.9;fl.frequency.setValueAtTime(2000,t);fl.frequency.exponentialRampToValueAtTime(500,t+d);
+ v.gain.setValueAtTime(.0001,t);v.gain.linearRampToValueAtTime(.07,t+.08);v.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(fl).connect(v).connect(audioCtx.destination);s.start(t);}
+const playStep=()=>tone('triangle',130,46,.08,.08);
+const playJingle=()=>{tone('sine',2600,2400,.12,.03);tone('sine',3300,3100,.09,.015,.04);};   // key changes hands
+const playClick=()=>tone('square',1200,1100,.03,.06);                                         // metal click
+const playLock=()=>noise(.16,'bandpass',400,2,.1,.005);                                       // lock turn
+const playRattle=()=>{tone('triangle',300,210,.07,.1);noise(.05,'bandpass',900,1,.04,.002);};  // lid rattle hit
 
 /* ===== ZChar v1 — Zenspiris base character rig (copy verbatim, never redraw) ===== */
 const ZNS='http://www.w3.org/2000/svg',ZD=Math.PI/180;
@@ -176,91 +152,97 @@ function ZChar(parent,o){
 }
 /* ===== end ZChar ===== */
 
-/* ---- wardrobe: Albert (nightshirt + nightcap), Pegg (knocker-upper, long coat + flat cap) ---- */
-Object.assign(ZHATS,{nightcap:[
- ['M -22 -6 Q -24 -32 0 -36 Q 16 -36 22 -22 L 22 -6 Z','#7d8296'],['M -22 -10 H 22 V -5 H -22 Z','#aeb2c0'],
-]});
+/* ---- wardrobe: matching nightshirts + nightcap (same Albert as Scene 3); Pegg = long coat + flat cap ---- */
+Object.assign(ZHATS,{nightcap:[['M -22 -6 Q -24 -32 0 -36 Q 16 -36 22 -22 L 22 -6 Z','#7d8296'],['M -22 -10 H 22 V -5 H -22 Z','#aeb2c0']]});
 const OUT={albert:{shirt:['#4a4f66',0,-8,3,8],sl:['l','#4a4f66'],hat:'nightcap',shoe:'none'},
  pegg:{shirt:['#2d3748',0,-18,3,5],sl:['l','#2d3748'],pa:['l','#1f2433'],hat:'flatcap',shoe:'boot',ex:'belt'}};
-
-/* ---- characters ---- */
-const albW=$('s3AlbertWrap'),albC=ZChar(albW,{outfit:OUT.albert,rim:'#fcd34d'});
-albC.g.querySelector('[data-r="shd"]').style.display='none'; // no floor shadow (Albert lies in bed)
-const albRim=albC.g.querySelector('[data-r="rim"]'),albTr=albC.g.querySelector('[data-r="tr"]');
-albC.g.querySelector('[data-r="hd"]').insertAdjacentHTML('beforeend','<g id="s3Tail"><path d="M -4 0 Q -6 20 -3 36 L 4 36 Q 7 20 4 0 Z" fill="#7d8296"/><circle cx="0.5" cy="40" r="4.5" fill="#cfcabb"/></g>'); // ONE cap tail: hangs behind while he lies, swings forward over the eye when he sits up
-const E3={pil:$('s3Pillow2'),tail:$('s3Tail'),pole:$('s3Pole'),ins:$('s3Ins'),dim:$('s3Dim'),cg:$('s3CGlow'),f1:$('s3Flame'),f2:$('s3Flame2'),z:[$('s3z0'),$('s3z1'),$('s3z2')],rp:[$('s3Rp1'),$('s3Rp2')]};
-const albInit=()=>({rot:90,br:1.2,tilt:6,eyes:'closed',mouth:'snore',brow:'none',lookX:0,lookY:0,naT:10,naE:10,faT:10,faE:10,t:0}); // lying on his back, head on the right, face up
-const pegInit=()=>({dy:0,rot:0,tap:1}); // Pegg is on the street below: only his pole reaches the 2nd-floor window
-const fxInit=()=>({px:384,py:638,pr:0,insO:0,insY:380,insS:1,dim:0,tail:75,zT:0});
-let alb=albInit(),peg=pegInit(),fx=fxInit();
-
+const FEET=55,FLOOR=720;
+function mk(o){
+ const c=ZChar($(o.layer),{outfit:o.outfit,params:o.params,rim:o.rim});
+ c.g.querySelector('[data-r="hd"]').insertAdjacentHTML('beforeend','<g transform="translate(0,-33) rotate('+(o.tail==null?55:o.tail)+')"><path d="M -4 0 Q -6 20 -3 36 L 4 36 Q 7 20 4 0 Z" fill="#7d8296"/><circle cx="0.5" cy="40" r="4.5" fill="#cfcabb"/></g>'); // cap tail hangs behind
+ const w={c,h:(o.params&&o.params.height)||1,idle:o.idle||0};
+ w.init=()=>Object.assign({x:o.x,y:o.y,walk:0,ph:0,yaw:o.yaw,headTurn:o.headTurn||0,tilt:o.tilt||0,eyes:o.eyes||'deadpan',mouth:o.mouth||'flat',brow:'none',lookX:0,lookY:0,lean:0,naT:10,naE:10,faT:10,faE:10,t:0},o.st||{});
+ w.st=w.init();return w;
+}
+function renderW(w){const s=w.st;w.c.update({x:s.x,y:s.y,walk:s.walk,ph:s.ph,yaw:s.yaw,headTurn:s.headTurn,tilt:s.tilt,eyes:s.eyes,mouth:s.mouth,brow:s.brow,lookX:s.lookX,lookY:s.lookY,lean:s.lean+w.idle*Math.sin(s.t*1.7),na:[s.naT,s.naE],fa:[s.faT,s.faE],t:s.t});}
+const rested=mk({layer:'s4RestedLayer',outfit:OUT.albert,params:{height:1.02},rim:'#fcd34d',x:212,y:FLOOR,yaw:0,eyes:'happy',mouth:'smile',idle:.2});                       // rested Albert, left
+const sleepy=mk({layer:'s4SleepyLayer',outfit:OUT.albert,params:{height:1.02},rim:'#60a5fa',x:400,y:FLOOR,yaw:180,eyes:'groggy',mouth:'flat',tilt:5,idle:.8,tail:45,st:{naT:6,naE:6,faT:6,faE:6}}); // sleepy Albert, right
+const pegg=mk({layer:'s4PeggLayer',outfit:OUT.pegg,params:{height:.82},rim:'#60a5fa',x:135,y:FLOOR-8,yaw:0,tail:0});
+pegg.c.g.querySelector('g[transform^="translate(0,-33)"]').remove(); // Pegg has no cap tail
+const KEY='<circle cx="3" cy="4" r="4" fill="none" stroke="#fcd34d" stroke-width="2"/><path d="M 7 4 H 20 M 16 4 V 9 M 20 4 V 8" stroke="#fcd34d" stroke-width="2" stroke-linecap="round" fill="none"/>';
+rested.c.hand.innerHTML='<g id="s4KeyR" opacity="0">'+KEY+'</g>';pegg.c.hand.innerHTML='<g id="s4KeyP" opacity="0">'+KEY+'</g>';
+const CH=[rested,sleepy,pegg];
+const E4={card:$('s4Card'),fade:$('s4Fade'),hasp:$('s4Hasp'),pad:$('s4Pad'),shk:$('s4Shackle'),lid:$('s4Lid'),pegg:$('s4PeggLayer'),kr:$('s4KeyR'),kp:$('s4KeyP')};
+const fxInit=()=>({cardX:-320,cardO:0,fade:1,hasp:0,lock:0,padO:0,lid:0,peggO:0,keyR:0,keyP:0});
+let fx=fxInit();
 function render(t){
- // Albert: whole rig rotated about the hip (pivot), so sitting up is just rot 90 -> 0
- const r=alb.rot+alb.br*Math.sin(t*2.2),a=r*ZD;
- albW.setAttribute('transform',`translate(292,632) rotate(${r.toFixed(2)}) scale(1.18) translate(0,50)`);
- albC.update({x:0,y:0,yaw:180,tilt:alb.tilt,eyes:alb.eyes,mouth:alb.mouth,brow:alb.brow,lookX:alb.lookX,lookY:alb.lookY,na:[alb.naT,alb.naE],fa:[alb.faT,alb.faE],t});
- // keep the warm candle rim on the world-right edge while the rig rotates
- albRim.setAttribute('cx',(-1.6*Math.cos(a)).toFixed(2));albRim.setAttribute('cy',(-1.6*Math.sin(a)).toFixed(2));
- albTr.setAttribute('transform',`translate(${(-1.5*Math.cos(a)).toFixed(2)},${(-1.5*Math.sin(a)).toFixed(2)})`);
- if(peg.tap>.5){const q=Math.abs(Math.sin(Math.PI*(t-.3)/.6));peg.dy=9*q;peg.rot=-1.5*q;} // pole pulls back, then hits the glass on every tap (t = .3 + .6k)
- E3.pole.setAttribute('transform',`translate(0,${peg.dy.toFixed(1)}) rotate(${peg.rot.toFixed(2)} 182 480)`);
- E3.pil.setAttribute('transform',`translate(${fx.px.toFixed(1)},${fx.py.toFixed(1)}) rotate(${fx.pr.toFixed(1)})`);
- E3.tail.setAttribute('transform',`translate(0,-33) rotate(${fx.tail.toFixed(1)})`);
- E3.ins.setAttribute('transform',`translate(270,${fx.insY.toFixed(1)}) scale(${fx.insS.toFixed(3)})`);E3.ins.setAttribute('opacity',fx.insO.toFixed(2));E3.dim.setAttribute('opacity',fx.dim.toFixed(2));
- E3.z.forEach((z,i)=>{const p=Math.max(0,Math.min(1,(fx.zT-i*.25)/1.1));z.setAttribute('opacity',(p>0&&p<1?Math.sin(Math.PI*p)*.8:0).toFixed(2));z.setAttribute('transform',`translate(${(p*10).toFixed(1)},${(-p*34).toFixed(1)})`);});
- const f=.93+.05*Math.sin(t*17)+.04*Math.sin(t*29+1.3); // candle flutter
- E3.cg.setAttribute('opacity',(.6*f).toFixed(3));E3.f1.setAttribute('ry',(9*f).toFixed(2));E3.f2.setAttribute('ry',(14*f).toFixed(2));E3.f1.setAttribute('cx',(499+Math.sin(t*9)*.7).toFixed(2));
+ CH.forEach(w=>{w.st.t=t;renderW(w);});
+ E4.card.setAttribute('transform',`translate(${fx.cardX.toFixed(1)},0)`);E4.card.setAttribute('opacity',fx.cardO.toFixed(2));
+ E4.fade.setAttribute('opacity',fx.fade.toFixed(3));
+ E4.hasp.setAttribute('transform',`translate(0,${(-12*(1-fx.hasp)).toFixed(1)})`);E4.hasp.setAttribute('opacity',(.6+.4*fx.hasp).toFixed(2));
+ E4.pad.setAttribute('opacity',fx.padO.toFixed(2));E4.shk.setAttribute('transform',`translate(0,${(-5*(1-fx.lock)).toFixed(1)})`);
+ E4.lid.setAttribute('transform',`translate(${fx.lid.toFixed(2)},0)`);
+ E4.pegg.setAttribute('opacity',fx.peggO.toFixed(2));E4.kr.setAttribute('opacity',fx.keyR);E4.kp.setAttribute('opacity',fx.keyP);
+}
+function walkSeg(tl,w,t0,t1,x0,x1,ph0){ // walk x0->x1 in [t0,t1]; cycle tied to speed so feet don't skate
+ const dur=t1-t0,v=Math.abs(x1-x0)/dur,cyc=FEET*w.h/v;
+ tl.to(w.st,{walk:1,duration:.12},t0);
+ tl.fromTo(w.st,{x:x0,ph:ph0},{x:x1,ph:ph0+dur/cyc,duration:dur,ease:'none',immediateRender:false},t0);
+ tl.to(w.st,{walk:0,duration:.2},t1-.2);
+ for(let n=0;;n++){const t=t0+((n/2+.25)-ph0)*cyc;if(t>t1-.15)break;if(t>=t0+.05)tl.call(playStep,null,t);}
 }
 
-/* ---- TIMELINE (7.6s) ---- */
+/* ---- TIMELINE (8.2s) ---- */
 let sceneTl=null;
-function resetScene3ToStart(){
+function resetScene4ToStart(){
  if(sceneTl){sceneTl.kill();sceneTl=null;}
- alb=albInit();peg=pegInit();fx=fxInit();
- gsap.set('#s3Camera',{scale:.90,y:-58,svgOrigin:'270 500'});
- gsap.set(E3.rp,{opacity:0,attr:{r:3}});
+ CH.forEach(w=>{w.st=w.init();});fx=fxInit();
+ gsap.set('#s4Camera',{scale:1,svgOrigin:'290 528'});
  render(0);replayBtn.textContent='↺ 0.0s';
 }
-function playScene3(){
- resetScene3ToStart();
- const T=sceneTl=gsap.timeline({onUpdate:()=>{const t=T.time();alb.t=peg.t=t;render(t);replayBtn.textContent=`↺ ${t.toFixed(1)}s`;},onComplete:()=>{replayBtn.textContent='↺ 7.6s';}});
- // camera: slow push-in toward Albert's head / bed
- T.to('#s3Camera',{scale:.94,svgOrigin:'270 500',duration:DUR,ease:'power1.inOut'},0);
- // ambience: room tone + candle ticks + ticking floorboard (~every 3s)
- T.call(()=>bed(7.4,'lowpass',120,.6,.05),null,.05);
- for(let i=0;i<14;i++)T.call(flick,null,.2+Math.random()*7);
- [.7,3.7,6.7].forEach(t=>T.call(playBoard,null,t));
- // taps on the window, one every 0.6s (t = .3 + .6k); first two muffled through the sleeper's room, last at 5.7
- for(let k=0;.3+.6*k<5.75;k++){const t=.3+.6*k;T.call(()=>playTap(t<1.2),null,t);
-  T.fromTo(E3.rp,{attr:{r:3},opacity:.8},{attr:{r:26},opacity:0,duration:.45,ease:'power2.out',stagger:.06,immediateRender:false},t);}
- // 0.0-1.2  Albert asleep (eyes closed, snore), z Z Z float up
- T.to(fx,{zT:2.4,duration:2.4,ease:'none'},0);
- // 1.2-3.4  Pegg taps steadily (arm driven in render); Albert groans, pulls pillow over head
- T.set(alb,{eyes:'groggy',mouth:'frown'},1.3).to(alb,{tilt:-3,duration:.3,ease:'power2.out'},1.3);
- T.to(alb,{naT:150,naE:15,duration:.45,ease:'power2.out'},2.0);           // near arm up toward the pillow
- T.to(fx,{px:372,py:612,pr:6,duration:.6,ease:'power2.inOut'},2.1);       // pillow slides over head
- T.call(playRustle,null,2.5);
- // 3.4-5.8  cutaway: pocket watch + price tag floats up, dissolves
- T.to(fx,{dim:.55,duration:.3},3.4).to(fx,{insO:1,duration:.3},3.4);
- T.fromTo(fx,{insY:380},{insY:345,duration:1.0,ease:'sine.out',immediateRender:false},3.4);
- T.call(playChime,null,4.0);
- T.to(fx,{insO:0,insS:1.25,duration:.5,ease:'power1.in'},4.4).to(fx,{dim:0,duration:.5},4.4);
- // back to Albert peeking out: startled, brow raised, eyes toward window (rig-down = world-left while lying)
- T.to(fx,{px:398,py:646,pr:8,duration:.45,ease:'power2.out'},4.7);
- T.set(alb,{eyes:'startled',brow:'raised',mouth:'flat'},4.8).to(alb,{lookY:1,duration:.2,ease:'power2.out'},4.8);
- // 5.8-7.6  Albert sits up, deadpan, nightcap droops; Pegg stops tapping, tiny nod
- T.call(playCreak,null,5.8);
- T.set(peg,{tap:0},5.78).to(peg,{dy:12,rot:0,duration:.4,ease:'power2.inOut'},5.8); // taps stop, pole lowers
- T.set(alb,{eyes:'deadpan',brow:'none',mouth:'flat'},5.8);
- T.to(alb,{rot:0,br:0,duration:.9,ease:'back.out(1.15)'},5.8);
- T.to(alb,{naT:10,naE:10,tilt:0,lookY:0,lookX:-.8,duration:.5,ease:'power2.inOut'},5.8);
- T.to(fx,{px:384,py:642,pr:4,duration:.5,ease:'power2.in'},5.8);          // pillow flops aside
- T.to(fx,{tail:-25,duration:.8,ease:'back.out(2)'},6.1);                    // the cap tail swings from behind to hang over his front eye
- T.to(peg,{dy:4,duration:.2,ease:'power2.out'},6.5).to(peg,{dy:12,duration:.3,ease:'power2.inOut'},6.7); // Pegg's tiny nod = one small bob of the pole
- // 7.0-7.6 deadpan hold
+function playScene4(){
+ resetScene4ToStart();
+ const T=sceneTl=gsap.timeline({onUpdate:()=>{const t=T.time();render(t);replayBtn.textContent=`↺ ${t.toFixed(1)}s`;},onComplete:()=>{replayBtn.textContent='↺ 8.2s';}});
+ T.to('#s4Camera',{scale:1.06,svgOrigin:'290 528',duration:DUR,ease:'power1.inOut'},0);
+ // 0.0-1.0  fade in, both Alberts at rest; pad swells in, clock ticks and fades out
+ T.to(fx,{fade:0,duration:1,ease:'power1.out'},0);
+ T.call(()=>pad(8.1),null,.05);
+ for(let k=0;k<6;k++)T.call(()=>tick(.07*(1-k/6)),null,.4+k);
+ // 1.0-3.4  card slides in; Rested Albert points at it (arm 60 deg), smiling
+ T.call(sweep,null,1.0).set(fx,{cardO:1},1.0).fromTo(fx,{cardX:-320},{cardX:0,duration:.55,ease:'power3.out',immediateRender:false},1.0);
+ T.to(rested.st,{naT:60,naE:55,lookY:-.5,duration:.5,ease:'power2.out'},1.5);
+ // 3.4-6.4  Rested hands the key to Pegg's silhouette, then locks the chest; Sleepy watches, brow sad, arms limp
+ T.to(rested.st,{naT:10,naE:10,lookY:0,duration:.3,ease:'power2.inOut'},3.2);
+ T.set(sleepy.st,{brow:'sad',eyes:'groggy'},3.4).to(sleepy.st,{lookX:-.8,duration:.3},3.4);
+ T.to(fx,{peggO:.9,duration:.4},3.2);
+ T.to(rested.st,{yaw:180,duration:.45,ease:'power2.inOut'},3.4);          // turns left toward Pegg
+ T.set(fx,{keyR:1},3.6);                                                   // key out of his pocket
+ T.to(rested.st,{naT:85,naE:10,duration:.4,ease:'power2.out'},3.8);       // holds key out
+ T.to(pegg.st,{naT:85,naE:10,duration:.4,ease:'power2.out'},3.9);         // Pegg reaches
+ T.call(playJingle,null,4.2).set(fx,{keyR:0,keyP:1},4.2);                 // key changes hands
+ T.to(rested.st,{naT:10,naE:10,duration:.3,ease:'power2.inOut'},4.3);
+ T.to(pegg.st,{naT:20,naE:35,duration:.25,ease:'power2.inOut'},4.35);
+ T.call(playClick,null,4.5).set(fx,{keyP:0},4.5);                         // Pegg pockets the key: metal click
+ T.to(rested.st,{yaw:0,duration:.4,ease:'power2.inOut'},4.5);             // turns back to the chest
+ walkSeg(T,rested,4.7,5.1,212,250,.3);
+ T.to(pegg.st,{naT:10,naE:10,duration:.4},4.8);
+ T.to(rested.st,{naT:25,naE:55,lean:14,duration:.3,ease:'power2.out'},4.95); // leans to the latch
+ T.to(fx,{hasp:1,duration:.2,ease:'power2.in'},4.95).set(fx,{padO:1},5.0);   // hasp folds down, padlock hangs on it
+ T.call(playLock,null,5.2).to(fx,{lock:1,duration:.12,ease:'power2.in'},5.2); // lock turns, shackle drops
+ T.to(rested.st,{naT:10,naE:10,lean:0,duration:.4,ease:'power2.inOut'},5.5);
+ T.to(fx,{cardO:0,duration:.4},5.9);
+ // 6.4-8.2  Sleepy walks up, tries the lid, can't open it; deadpan, shrug, hold
+ walkSeg(T,sleepy,6.4,6.9,400,372,.1);
+ T.to(sleepy.st,{naT:20,naE:40,duration:.3,ease:'power2.out'},6.6);
+ [7.0,7.25].forEach(t=>{T.call(playRattle,null,t);
+  T.to(sleepy.st,{naT:34,duration:.06},t).to(sleepy.st,{naT:20,duration:.1},t+.06);
+  T.to(fx,{lid:-1.8,duration:.04,yoyo:true,repeat:3},t);T.set(fx,{lid:0},t+.2);});
+ T.set(sleepy.st,{eyes:'deadpan',brow:'none'},7.45);
+ T.to(sleepy.st,{naT:40,naE:55,faT:40,faE:55,tilt:9,lookX:0,duration:.3,ease:'power2.out'},7.5); // shrug
+ // 7.8-8.2 hold
 }
-playBtn.addEventListener('click',()=>{initAudio();playScene3();});
-replayBtn.addEventListener('click',()=>resetScene3ToStart());
+playBtn.addEventListener('click',()=>{initAudio();playScene4();});
+replayBtn.addEventListener('click',()=>resetScene4ToStart());
 soundBtn.addEventListener('click',()=>{soundEnabled=!soundEnabled;soundBtn.textContent='🔊 Sound: '+(soundEnabled?'ON':'OFF');if(soundEnabled)initAudio();});
-window.addEventListener('load',()=>{resetScene3ToStart();setTimeout(playScene3,250);});
+window.addEventListener('load',()=>{resetScene4ToStart();setTimeout(playScene4,250);});
 </script></body></html>
