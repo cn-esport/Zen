@@ -1,277 +1,1353 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zenspiris — Knocker-Uppers Scene 5: The Modern Knocker (8.6s + Foley SFX)</title>
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>The Lion That Never Bites · Scene 1A: The Paper Weapon (16:9 · 2K Sharp)</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:#141824;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
-.stage-wrapper{position:relative;width:min(92vw,360px);aspect-ratio:9/16;background:#070911;overflow:hidden;outline:1px solid rgba(250,204,21,.35);box-shadow:0 24px 70px rgba(0,0,0,.95)}
-svg.scene-svg{width:100%;height:100%;display:block;shape-rendering:geometricPrecision}
-.vignette{position:absolute;inset:0;z-index:10;pointer-events:none;background:radial-gradient(circle at 50% 48%,transparent 36%,rgba(3,4,8,.92) 100%)}
-.crop-guide-top,.crop-guide-bottom{position:absolute;left:0;right:0;height:2px;background:#facc15;z-index:20;pointer-events:none;box-shadow:0 0 6px rgba(250,204,21,.65)}
-.crop-guide-top{top:0}
-.crop-guide-bottom{bottom:0}
-.controls{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;justify-content:center}
-.controls button{background:#16161f;color:#e6e2d6;border:1px solid #2a2a38;border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer}
-.controls button.primary{background:#1e3a5f;border-color:#2f5688}
-</style></head><body>
-<div class="stage-wrapper"><div class="crop-guide-top"></div><div class="crop-guide-bottom"></div><div class="vignette"></div>
-<svg class="scene-svg" viewBox="0 0 540 960" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
- <defs>
-  <linearGradient id="s5Wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05070e"/><stop offset=".6" stop-color="#0b1120"/><stop offset="1" stop-color="#121a2c"/></linearGradient>
-  <linearGradient id="s5Carpet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171e30"/><stop offset="1" stop-color="#090c14"/></linearGradient>
-  <linearGradient id="s5Moon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a5686"/><stop offset="1" stop-color="#1a2744"/></linearGradient>
-  <radialGradient id="s5Glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#60a5fa" stop-opacity=".55"/><stop offset=".25" stop-color="#60a5fa" stop-opacity=".22"/><stop offset=".6" stop-color="#38bdf8" stop-opacity=".07"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
-  <radialGradient id="s5Lamp" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fef08a" stop-opacity=".7"/><stop offset=".25" stop-color="#fcd34d" stop-opacity=".35"/><stop offset=".6" stop-color="#f59e0b" stop-opacity=".08"/><stop offset="1" stop-color="#d97706" stop-opacity="0"/></radialGradient>
-  <pattern id="s5Pat" width="8" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#0a0d17"/><circle cx="6" cy="5" r=".7" fill="#1f2842"/></pattern>
-  <clipPath id="s5WinClip"><rect x="381" y="280" width="110" height="220"/></clipPath>
- </defs>
- <g transform="translate(0,-52)"><g id="s5Cam">
-  <rect x="-120" y="-420" width="780" height="1200" fill="url(#s5Wall)"/>
-  <rect x="-120" y="760" width="780" height="680" fill="url(#s5Carpet)"/><rect x="-120" y="760" width="780" height="680" fill="url(#s5Pat)"/>
-  <rect x="-120" y="750" width="780" height="11" fill="#161d2e"/>
-  <!-- window (above the dresser) -->
-  <rect x="371" y="270" width="130" height="240" fill="#161d2e"/><rect x="381" y="280" width="110" height="220" fill="url(#s5Moon)"/>
-  <g clip-path="url(#s5WinClip)"><g id="s5GhostLayer" opacity="0" style="filter:brightness(0) invert(1)"><g id="s5GhostWrap" transform="translate(412,598) scale(1.22)"></g></g></g>
-  <rect x="434" y="280" width="4" height="220" fill="#181f30"/><rect x="381" y="380" width="110" height="4" fill="#181f30"/><rect x="365" y="498" width="142" height="10" fill="#1e2638"/>
-  <!-- bed (left, realistic human-proportioned height & length) -->
-  <rect x="236" y="626" width="20" height="134" rx="4" fill="#1c2233"/><rect x="8" y="684" width="232" height="46" rx="7" fill="#1a2236"/><path d="M 12 684 H 236" stroke="#3a4a6e" stroke-opacity=".5" stroke-width="1.5"/>
-  <rect x="2" y="722" width="248" height="38" fill="#1c2233"/><path d="M 2 722 H 250" stroke="#60a5fa" stroke-opacity=".12" stroke-width="1.5"/>
-  <ellipse cx="196" cy="684" rx="38" ry="13" fill="#586179"/>
-  <!-- nightstand + faint warm lamp (tucked close beside the bed) -->
-  <ellipse cx="296" cy="614" rx="140" ry="130" fill="url(#s5Lamp)" opacity=".4"/>
-  <rect x="268" y="660" width="56" height="100" fill="#1c2233"/><rect x="264" y="654" width="64" height="8" fill="#242d44"/>
-  <rect x="292" y="628" width="8" height="26" fill="#2a1f16"/><path d="M 278 630 L 286 596 H 306 L 314 630 Z" fill="#c9a24e" opacity=".85"/>
-  <!-- dresser + phone (centered cleanly in the room) -->
-  <rect x="374" y="702" width="124" height="68" fill="#1a2133"/><rect x="368" y="694" width="136" height="9" fill="#242d44"/>
-  <path d="M 376 726 H 496 M 376 748 H 496" stroke="#0e1320" stroke-width="2"/><circle cx="436" cy="714" r="2.2" fill="#8a93a8"/><circle cx="436" cy="737" r="2.2" fill="#8a93a8"/>
-  <ellipse id="s5PGlow" cx="422" cy="670" rx="190" ry="170" fill="url(#s5Glow)" opacity=".7"/>
-  <g id="s5PhoneD" transform="translate(422,693) rotate(58) skewX(-22) scale(1,.75) translate(-422,-693)"><rect x="411" y="657" width="22" height="36" rx="4" fill="#10131c" stroke="#a8644a" stroke-width="1.6"/><rect x="413.5" y="660" width="17" height="30" rx="2.2" fill="#12335c" stroke="#a8644a" stroke-opacity=".7" stroke-width=".8"/>
-   <g id="s5Icon"><circle cx="422" cy="671" r="5" fill="none" stroke="#bae6fd" stroke-width="1.2"/><path d="M 422 671 V 668 M 422 671 L 424.5 672.5" stroke="#bae6fd" stroke-width="1.1" stroke-linecap="round"/><path d="M 416 666.5 L 418 665 M 428 666.5 L 426 665" stroke="#bae6fd" stroke-width="1.1" stroke-linecap="round"/></g>
-   <text x="422" y="685" text-anchor="middle" font-family="monospace" font-size="6.2" fill="#e0f2fe">6:00</text></g>
-  <g id="s5Back"></g>
-  <path d="M 8 686 Q 16 654 84 650 Q 146 648 190 656 Q 196 684 192 724 L 192 752 L 4 752 Z" fill="#222c44"/>
-  <path d="M 8 686 Q 16 654 84 650 Q 146 648 190 656" fill="none" stroke="#3a4a6e" stroke-width="2"/><path d="M 190 656 Q 196 684 192 724" fill="none" stroke="#fcd34d" stroke-opacity=".3" stroke-width="2"/>
-  <g stroke="#161d30" stroke-width="2" fill="none" opacity=".8"><path d="M 44 684 Q 58 718 52 748"/><path d="M 112 666 Q 126 708 116 748"/></g>
-  <g id="s5Front"></g>
-  <g fill="#94a3b8" font-family="Georgia,serif" font-style="italic"><text id="s5z0" x="208" y="638" font-size="13" opacity="0">z</text><text id="s5z1" x="220" y="638" font-size="16" opacity="0">Z</text><text id="s5z2" x="234" y="638" font-size="19" opacity="0">Z</text></g>
- </g>
- <rect id="s5Fade" x="-60" y="-60" width="660" height="1080" fill="#000" opacity="0"/>
-</g></svg></div>
-<div class="controls"><button id="playBtn" class="primary">▶ Play (8.6s)</button><button id="replayBtn">↺ 0.0s</button><button id="soundBtn">🔊 Sound: ON</button></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    width: 100%; height: 100%; background: #03050a; color: #eaf0fa;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Malayalam", sans-serif;
+    overflow: hidden; display: flex; align-items: center; justify-content: center;
+  }
+  .stage-wrap {
+    position: relative; width: 100vw; height: 100vh;
+    display: flex; align-items: center; justify-content: center; background: #03050a;
+  }
+  canvas {
+    display: block; max-width: 100vw; max-height: 100vh;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.92); background: #04060c;
+  }
+  .top-bar {
+    position: fixed; top: 10px; left: 12px; right: 12px;
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    pointer-events: none; z-index: 30;
+  }
+  .badge {
+    pointer-events: auto; background: rgba(6, 9, 18, 0.84);
+    border: 1px solid rgba(252, 211, 77, 0.24); padding: 6px 13px; border-radius: 999px;
+    font-size: 11.5px; font-weight: 600; color: #fde68a;
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    max-width: 72vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    transition: opacity 0.24s ease;
+  }
+  .badge.hidden { opacity: 0; pointer-events: none; }
+  .pill-btn {
+    pointer-events: auto; background: rgba(6, 9, 18, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.16); color: #eef3fc;
+    font-size: 11.5px; font-weight: 600; padding: 6px 12px; border-radius: 999px;
+    cursor: pointer; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    transition: opacity 0.24s ease, background 0.15s ease;
+  }
+  .pill-btn:hover { background: rgba(255, 255, 255, 0.14); }
+  .pill-btn.hidden { opacity: 0; pointer-events: none; }
+  .dock {
+    position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%);
+    width: min(96vw, 720px); display: flex; flex-direction: column; gap: 7px;
+    padding: 9px 12px; background: rgba(6, 9, 18, 0.88);
+    border: 1px solid rgba(252, 211, 77, 0.18); border-radius: 18px;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); z-index: 30;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+  .dock.hidden { opacity: 0; pointer-events: none; transform: translate(-50%, 18px); }
+  .timeline-row { display: flex; align-items: center; gap: 10px; }
+  .progress-wrap {
+    flex: 1; height: 7px; background: rgba(255, 255, 255, 0.13);
+    border-radius: 999px; overflow: hidden; cursor: pointer;
+  }
+  .progress-fill {
+    height: 100%; width: 0%;
+    background: linear-gradient(90deg, #fcd34d, #60a5fa); border-radius: 999px;
+  }
+  .time-label {
+    font-size: 11px; font-variant-numeric: tabular-nums;
+    color: #cbd5e1; min-width: 72px; text-align: right;
+  }
+  .btn-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+  .btn {
+    appearance: none; border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.06); color: #f3efe6;
+    padding: 5px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 600;
+    cursor: pointer; white-space: nowrap;
+    transition: background 0.14s ease, border-color 0.14s ease, transform 0.1s ease;
+  }
+  .btn:hover { background: rgba(255, 255, 255, 0.14); }
+  .btn:active { transform: scale(0.96); }
+  .btn.active {
+    background: rgba(252, 211, 77, 0.22);
+    border-color: rgba(253, 230, 138, 0.65); color: #fef3c7;
+  }
+  .btn.sharp-btn.active {
+    background: rgba(96, 165, 250, 0.24);
+    border-color: rgba(147, 197, 253, 0.72); color: #e0f2fe;
+  }
+  .btn.rec-btn {
+    background: rgba(239, 68, 68, 0.22);
+    border-color: rgba(239, 68, 68, 0.72); color: #fecaca;
+  }
+  .rec-countdown {
+    position: fixed; inset: 0; display: none; align-items: center; justify-content: center;
+    background: rgba(4, 6, 12, 0.58); z-index: 60; pointer-events: none;
+  }
+  .rec-countdown.show { display: flex; }
+  .rec-num {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(72px, 16vw, 136px); font-weight: 700; color: #fde68a;
+    text-shadow: 0 0 36px rgba(252, 211, 77, 0.55), 0 8px 24px rgba(0, 0, 0, 0.92);
+  }
+</style>
+</head>
+<body>
+<div class="stage-wrap"><canvas id="scene"></canvas></div>
+<div class="rec-countdown" id="recCountdown"><div class="rec-num" id="recNum">3</div></div>
+
+<div class="top-bar">
+  <div class="badge" id="sceneBadge">The Lion That Never Bites · Scene 1A (16:9)</div>
+  <button class="pill-btn" id="uiToggleBtn">Hide UI</button>
+</div>
+
+<div class="dock" id="controlsDock">
+  <div class="timeline-row">
+    <div class="progress-wrap" id="progressBar" title="Seek Timeline">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="time-label" id="timeLabel">0.0s / 4.0s</div>
+  </div>
+  <div class="btn-row">
+    <button class="btn active" id="playBtn">⏸ Pause</button>
+    <button class="btn" id="restartBtn">↺ Restart</button>
+    <button class="btn active" id="loopBtn">🔁 Loop On</button>
+    <button class="btn" id="soundBtn">🔇 Sound</button>
+    <button class="btn sharp-btn active" id="sharpBtn">✨ 2K Sharp</button>
+    <button class="btn active" id="faceBtn">🎭 Style: Illustrated</button>
+    <button class="btn active" id="subBtn">💬 Captions</button>
+    <button class="btn rec-btn" id="recBtn">🔴 Record</button>
+  </div>
+</div>
+
 <script>
-const $=id=>document.getElementById(id),playBtn=$('playBtn'),replayBtn=$('replayBtn'),soundBtn=$('soundBtn');
-const DUR=8.6;
-/* ---- AUDIO helpers ---- */
-let audioCtx=null,soundEnabled=true;
-function initAudio(){if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')audioCtx.resume();}
-function tone(type,f0,f1,d,g,when=0){if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime+when,o=audioCtx.createOscillator(),v=audioCtx.createGain();o.type=type;o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+d);v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(v).connect(audioCtx.destination);o.start(t);o.stop(t+d+.02);}
-function noise(d,type,f,q,g,att,when=0){if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime+when,n=Math.floor(audioCtx.sampleRate*d),b=audioCtx.createBuffer(1,n,audioCtx.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=Math.random()*2-1;const s=audioCtx.createBufferSource(),fl=audioCtx.createBiquadFilter(),v=audioCtx.createGain();s.buffer=b;fl.type=type;fl.frequency.value=f;fl.Q.value=q;v.gain.setValueAtTime(.0001,t);v.gain.linearRampToValueAtTime(g,t+att);v.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(fl).connect(v).connect(audioCtx.destination);s.start(t);}
-function bed(d,type,f,q,g){ // steady ambience: fades in 0.4s, holds, fades out 0.5s
- if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime,n=Math.floor(audioCtx.sampleRate*d),b=audioCtx.createBuffer(1,n,audioCtx.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=Math.random()*2-1;
- const s=audioCtx.createBufferSource(),fl=audioCtx.createBiquadFilter(),v=audioCtx.createGain();s.buffer=b;fl.type=type;fl.frequency.value=f;fl.Q.value=q;v.gain.setValueAtTime(.0001,t);v.gain.linearRampToValueAtTime(g,t+.4);v.gain.setValueAtTime(g,t+d-.5);v.gain.linearRampToValueAtTime(.0001,t+d);s.connect(fl).connect(v).connect(audioCtx.destination);s.start(t);}
-/* scene-specific audio */
-function pad(d){ // thin pad: sine 220 + 330 Hz, slow tremolo, swells in then fades out
- if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime,at=Math.min(1,d*.45),m=audioCtx.createGain(),l=audioCtx.createOscillator(),lg=audioCtx.createGain(),e=audioCtx.createGain();
- m.gain.value=.5;l.frequency.value=.45;lg.gain.value=.25;l.connect(lg).connect(m.gain);
- e.gain.setValueAtTime(.0001,t);e.gain.linearRampToValueAtTime(.045,t+at);e.gain.linearRampToValueAtTime(.0001,t+d);
- [220,330].forEach(f=>{const o=audioCtx.createOscillator();o.type='sine';o.frequency.value=f;o.connect(m);o.start(t);o.stop(t+d);});
- m.connect(e).connect(audioCtx.destination);l.start(t);l.stop(t+d);}
-const snore=()=>{noise(.9,'lowpass',300,.8,.06,.35);tone('sawtooth',95,72,.7,.012);};            // soft snore (same as Scene 1)
-const playClock=()=>tone('triangle',1500,1300,.01,.03);                                           // slow digital-clock tick
-function chime(){ // gentle alarm chime: sine 880 Hz, soft attack
- if(!audioCtx||!soundEnabled)return;const t=audioCtx.currentTime,o=audioCtx.createOscillator(),v=audioCtx.createGain();o.type='sine';o.frequency.value=880;
- v.gain.setValueAtTime(.0001,t);v.gain.linearRampToValueAtTime(.06,t+.18);v.gain.exponentialRampToValueAtTime(.0001,t+.8);o.connect(v).connect(audioCtx.destination);o.start(t);o.stop(t+.85);}
-const beep=f=>tone('square',f,f*.99,.12,.045);                                                    // escalating alarm beep
-const playStep=()=>{noise(.1,'lowpass',200,.6,.08,.01);tone('sine',90,55,.08,.04);};              // muffled carpet thud
-const playScreenTap=()=>tone('sine',1800,1700,.02,.08);
-const playGlass=q=>{tone('triangle',1650,1200,.06,.09*q);tone('triangle',2450,1900,.04,.04*q);noise(.05,'bandpass',3000,1,.05*q,.002);tone('sine',360,240,.1,.03*q);};
-const playEcho=()=>{tone('sine',320,200,.14,.035);noise(.12,'lowpass',650,.7,.035,.004);tone('sine',300,190,.18,.015,.16);};
+(() => {
+  'use strict';
 
-/* ===== ZChar v1 — Zenspiris base character rig (copy verbatim, never redraw) ===== */
-const ZNS='http://www.w3.org/2000/svg',ZD=Math.PI/180;
-const ZDEF={stride:16,legOffset:0,kneeStatic:4,kneeBend:30,bob:2,armTilt:10,elbow:10,arm:18,height:1,torsoLen:0,legLen:1,tw:24,bw:22,torsoBot:-48,belly:0,tilt:0,headNod:2,headR:22,limb:11,footSize:1,eyeGap:7.5,eyeR:2.1,lookRange:4};
-const ZHATS={none:[],chef:[['M -16 -12 L -18 -34 Q -26 -52 -8 -54 Q 0 -66 11 -55 Q 26 -52 18 -34 L 16 -12 Z','#ece8dc'],['M -17 -20 H 17 V -16 H -17 Z','#cfc9b8']],cap:[['M -20 -8 Q -20 -30 0 -30 Q 20 -30 20 -8 Z','#2b4a6b'],['M 8 -10 L 30 -8 L 30 -4 L 8 -5 Z','#1f3650',1]],flatcap:[['M -21 -10 Q -18 -28 4 -26 Q 22 -24 22 -10 Z','#3a3f4a'],['M 12 -11 L 27 -9 L 27 -6 L 12 -8 Z','#2a2e38',1]],top:[['M -14 -16 V -52 H 14 V -16 Z','#2b2f3d'],['M -24 -18 H 24 V -13 H -24 Z','#2b2f3d'],['M -14 -24 H 14 V -20 H -14 Z','#6b3a3a']],hood:[['M -26 8 Q -31 -30 0 -35 Q 31 -30 26 8 Q 20 -15 0 -17 Q -20 -15 -26 8 Z','#5b4a3a']],helmet:[['M -23 -4 Q -24 -34 0 -34 Q 24 -34 23 -4 Z','#7b8596'],['M -23 -8 H 23 V -4 H -23 Z','#5d6675']],beanie:[['M -21 -8 Q -22 -34 0 -34 Q 22 -34 21 -8 Z','#8b2e2e'],['M -21 -12 H 21 V -7 H -21 Z','#6d2222']]};
-const ZSHOES={none:null,bare:[['M -5 -4 L 6 -4 L 8 1 L 14 3 L 14 6 L -6 6 Z','#0d0b12']],shoe:[['M -6 -5 L 7 -5 L 9 0 L 15 2 L 16 6 L -7 6 Z','#0d0b12'],['M -7 4 L 16 4 L 16 6 L -7 6 Z','#3a3f4d']],boot:[['M -7 -5 L 8 -5 L 9 0 L 16 2 L 17 6 L -8 6 Z','#3b2a1d'],['M -8 4 L 17 4 L 17 6 L -8 6 Z','#1f150e']],sandal:[['M -5 -4 L 6 -4 L 8 1 L 14 3 L 14 6 L -6 6 Z','#0d0b12'],['M -7 4 L 16 4 L 16 6 L -7 6 Z','#8a6a3d'],['M -5 -1 H 7 V 0.5 H -5 Z','#8a6a3d']]};
-/* outfit = {shirt:[color,dTop,bottomY,pad,flare], sl:[len 's'|'l',color], pa:[len 'l'|'k',color], hat, shoe, ex:'apron'|'tie'|'belt'} — any field optional. Example outfits, NOT a limit: invent new ones per story. */
-const ZOUT={'Tee + Jeans':{shirt:['#3d5a80',0,-36,2,1],sl:['s','#3d5a80'],pa:['l','#2a3f66'],hat:'none',shoe:'shoe'},'Hoodie + Joggers':{shirt:['#4a4f5c',0,-30,4,3],sl:['l','#4a4f5c'],pa:['l','#2e3340'],hat:'hood',shoe:'shoe'},'Suit + Tie':{shirt:['#1f2433',0,-24,3,4],sl:['l','#1f2433'],pa:['l','#1f2433'],hat:'none',shoe:'shoe',ex:'tie'},
-'Baker':{shirt:['#1e2330',0,-26,2,2],sl:['l','#1e2330'],pa:['l','#15171f'],hat:'chef',shoe:'shoe',ex:'apron'},'Gentleman':{shirt:['#2a2630',0,-10,3,8],sl:['l','#2a2630'],pa:['l','#1a1a22'],hat:'top',shoe:'boot'},'Worker':{shirt:['#6b5a45',0,-34,2,2],sl:['l','#b8ad98'],pa:['l','#4a4034'],hat:'flatcap',shoe:'boot'},
-'Peasant':{shirt:['#7a6446',0,-18,2,6],sl:['s','#7a6446'],pa:['l','#5a4a36'],hat:'none',shoe:'bare'},'Monk robe':{shirt:['#5b4a3a',0,-4,3,12],sl:['l','#5b4a3a'],hat:'hood',shoe:'sandal'},'Knight':{shirt:['#7b8596',0,-30,5,3],sl:['l','#7b8596'],pa:['l','#6b7586'],hat:'helmet',shoe:'boot',ex:'belt'},
-'Roman tunic':{shirt:['#d9d2c0',0,-26,2,4],sl:['s','#d9d2c0'],hat:'none',shoe:'sandal',ex:'belt'},'Toga':{shirt:['#e8e2d0',0,-6,4,8],sl:['s','#e8e2d0'],hat:'none',shoe:'sandal'},'Kilt (bare chest)':{shirt:['#e8e2d0',48,-24,3,8],hat:'none',shoe:'sandal'}};
-const ZT=`<ellipse data-r="shd" cx="0" cy="2" rx="32" ry="6" fill="#000" opacity=".9"/><g data-r="ch">
-<path data-r="lbp" stroke="#08070c" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path data-r="lbo" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path data-r="lbb" fill="none"/><g data-r="lbs"></g>
-<path data-r="lfp" stroke="#0d0b12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path data-r="lfo" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path data-r="lfb" fill="none"/><g data-r="lfs"></g>
-<path data-r="fap" stroke="#18202c" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path data-r="fso" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<path data-r="tr" fill="#fcd34d" opacity=".4"/><path data-r="tc" fill="#0d0b12"/>
-<path data-r="gt"/><path data-r="ga" fill="#d9d5c8"/><path data-r="gi" fill="#7a2e3a"/><path data-r="gb" fill="#3b2a1d"/>
-<path data-r="nap" stroke="#0d0b12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path data-r="nso" stroke-linecap="round" stroke-linejoin="round" fill="none"/><g data-r="hn"></g>
-<g data-r="hd"><circle data-r="rim" cx="1.6" cy="0" r="22" fill="#fcd34d" opacity=".5"/><circle data-r="hc" cx="0" cy="0" r="22" fill="#0d0b12"/><g data-r="hatg"></g>
-<ellipse data-r="e1" fill="#f2ede2"/><ellipse data-r="e2" fill="#f2ede2"/><line data-r="l1" stroke="#f2ede2" stroke-width="2.1" stroke-linecap="round"/><line data-r="l2" stroke="#f2ede2" stroke-width="2.1" stroke-linecap="round"/>
-<path data-r="a1" fill="none" stroke="#f2ede2" stroke-width="2.1" stroke-linecap="round"/><path data-r="a2" fill="none" stroke="#f2ede2" stroke-width="2.1" stroke-linecap="round"/>
-<line data-r="b1" stroke="#f2ede2" stroke-width="1.8" stroke-linecap="round"/><line data-r="b2" stroke="#f2ede2" stroke-width="1.8" stroke-linecap="round"/>
-<path data-r="mp" fill="none" stroke="#f2ede2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
-/* Usage: const c=ZChar(parentG,{outfit:'Baker',params:{height:1.05},rim:'#fcd34d'}); c.update({x:200,y:785,walk:1,ph:cycles,yaw:0,headTurn:0,lookX:0,lookY:0,eyes:'deadpan',mouth:'flat',brow:'none',tilt:0,lean:0,na:[tilt,elbow],fa:[tilt,elbow],t:seconds,blink:true})
-   yaw: 0 faces right, 90 faces camera, 180 faces left, 270 back. Props: append to c.hand (a <g> at the near hand, local origin = hand). */
-function ZChar(parent,o){
- o=o||{};const P=Object.assign({},ZDEF,o.params||{}),g=document.createElementNS(ZNS,'g');g.innerHTML=ZT;parent.appendChild(g);
- const E={};['shd','ch','lbp','lbo','lbb','lbs','lfp','lfo','lfb','lfs','fap','fso','tr','tc','gt','ga','gi','gb','nap','nso','hn','hd','rim','hc','hatg','e1','e2','l1','l2','a1','a2','b1','b2','mp'].forEach(r=>E[r]=g.querySelector('[data-r="'+r+'"]'));
- const C={g,P,hand:E.hn,outfit:null,hat:'none',shoe:'shoe'};
- C.setOutfit=v=>{C.outfit=typeof v==='string'?(ZOUT[v]||null):(v||null);return C;};
- C.setHat=h=>{C.hat=h;E.hatg.innerHTML=(ZHATS[h]||[]).map(([d,f,b])=>`<path ${b?'class="hb" ':''}d="${d}" fill="${f}"/>`).join('');return C;};
- C.setShoe=n=>{C.shoe=n;const S=ZSHOES[n];[E.lbs,E.lfs].forEach(e=>{e.style.display=S?'':'none';e.innerHTML=S?S.map(([d,f])=>`<path d="${d}" fill="${f}"/>`).join(''):'';});return C;};
- C.setRim=col=>{E.rim.setAttribute('fill',col);E.tr.setAttribute('fill',col);return C;};
- C.update=function(s){
-  s=s||{};const O=C.outfit,h=P.height,tl=P.torsoLen,wk=s.walk==null?0:s.walk,ph=2*Math.PI*(s.ph||0),sn=Math.sin(ph),tt=s.t||0;
-  const yaw=s.yaw||0,cyw=Math.cos(yaw*ZD),sg=cyw>=0?1:-1,c=Math.abs(cyw),yh=(yaw+(s.headTurn||0))*ZD,hcx=Math.cos(yh)*sg,hs=Math.sin(yh),hw=4+3*(1-c);
-  const fr=Math.sin(yaw*ZD)>-.2,WF=1+.35*(1-c),FS=.5+.5*c,SW=(.3+.7*c)*wk;
-  const show=(el,d,fill)=>{if(!d){el.style.display='none';return;}el.style.display='';el.setAttribute('d',d);if(fill)el.setAttribute('fill',fill);};
-  const body=(dt,bot,ht,hb,bel)=>{ht*=WF;hb*=WF;const y0=-108-tl+dt,ym=(y0+bot)/2;return `M ${1-ht} ${y0} L ${1+ht} ${y0} Q ${1+(ht+hb)/2+bel} ${ym} ${1+hb} ${bot} L ${1-hb} ${bot} Q ${1-(ht+hb)/2-bel} ${ym} ${1-ht} ${y0} Z`;};
-  const leg=(hx,ps,p,ov,sh,w,bb)=>{const L=P.legLen,hy=-50*L,th=(P.legOffset+P.stride*SW*Math.sin(ps))*ZD,bend=(P.kneeStatic+P.kneeBend*wk*Math.max(0,Math.cos(ps)))*ZD;
-   const kx=hx+Math.sin(th)*26*L,ky=hy+Math.cos(th)*26*L,t2=th-bend,fx=kx+Math.sin(t2)*24*L,fy=ky+Math.cos(t2)*24*L;
-   p.setAttribute('d',`M ${hx} ${hy} L ${kx} ${ky} L ${fx} ${fy-6}`);p.setAttribute('stroke-width',w);
-   const pa=O&&O.pa;if(pa){ov.style.display='';ov.setAttribute('d',pa[0]==='l'?`M ${hx} ${hy} L ${kx} ${ky} L ${fx} ${fy-6}`:`M ${hx} ${hy} L ${kx} ${ky}`);ov.setAttribute('stroke',pa[1]);ov.setAttribute('stroke-width',w+3.5);}else ov.style.display='none';
-   sh.setAttribute('transform',`translate(${fx},${fy-4}) rotate(${Math.max(-35,Math.min(35,-(t2/ZD)*.7))}) scale(${P.footSize*FS},${P.footSize})`);
-   if(C.shoe==='boot'){bb.style.display='';bb.setAttribute('d',`M ${kx+(fx-kx)*.5} ${ky+(fy-ky)*.5} L ${fx} ${fy-5}`);bb.setAttribute('stroke','#3b2a1d');bb.setAttribute('stroke-width',w+5);bb.setAttribute('stroke-linecap','butt');}else bb.style.display='none';};
-  const arm=(sx,sw,tilt,elb,p,ov,w)=>{const sy=-100-tl,a1=(tilt+sw)*ZD,a2=a1+elb*ZD,ex=sx+Math.sin(a1)*23,ey=sy+Math.cos(a1)*23,hx=ex+Math.sin(a2)*21,hy=ey+Math.cos(a2)*21;
-   p.setAttribute('d',`M ${sx} ${sy} L ${ex} ${ey} L ${hx} ${hy}`);p.setAttribute('stroke-width',w);
-   const sl=O&&O.sl;if(sl){ov.style.display='';ov.setAttribute('d',sl[0]==='l'?`M ${sx} ${sy} L ${ex} ${ey} L ${ex+(hx-ex)*.7} ${ey+(hy-ey)*.7}`:`M ${sx} ${sy} L ${sx+(ex-sx)*.6} ${sy+(ey-sy)*.6}`);ov.setAttribute('stroke',sl[1]);ov.setAttribute('stroke-width',w+3);}else ov.style.display='none';
-   return[hx,hy];};
-  g.setAttribute('transform',`translate(${s.x||0},${s.y||0})`);
-  E.ch.setAttribute('transform',`translate(0,${-P.bob*wk*Math.abs(sn)}) rotate(${s.lean||0}) scale(${h*sg},${h})`);E.shd.setAttribute('rx',32*h);
-  leg(hw,ph,E.lfp,E.lfo,E.lfs,P.limb,E.lfb);leg(-hw,ph+Math.PI,E.lbp,E.lbo,E.lbs,P.limb*.95,E.lbb);
-  const sh0=P.tw/2-9.5,shF=P.tw*WF/2-3,nsx=sh0+(1-c)*(shF-sh0),fsh=-shF*(1-c)+(8.5-P.tw/2)*c,na=s.na||[P.armTilt,P.elbow],fa=s.fa||[P.armTilt,P.elbow];
-  const hand=arm(nsx,-P.arm*SW*sn,na[0],na[1],E.nap,E.nso,P.limb*.78);arm(fsh,P.arm*SW*sn,fa[0],fa[1],E.fap,E.fso,P.limb*.6);
-  E.hn.setAttribute('transform',`translate(${hand[0]},${hand[1]})`);
-  const tb=body(0,P.torsoBot,P.tw/2,P.bw/2,P.belly);E.tc.setAttribute('d',tb);E.tr.setAttribute('d',tb);E.tr.setAttribute('transform',`translate(${1.5*sg},0)`);
-  const sh=O&&O.shirt,y1=-98-tl;
-  show(E.gt,sh&&body(sh[1],sh[2],P.tw/2+sh[3],P.bw/2+sh[3]+sh[4],P.belly+sh[3]*.5),sh&&sh[0]);
-  show(E.ga,O&&O.ex==='apron'&&fr&&`M -1 ${y1} L 17 ${y1} L ${21+P.belly} -28 L -3 -28 Z`);show(E.gi,O&&O.ex==='tie'&&fr&&`M 3 ${y1-2} L 10 ${y1-2} L 12 ${y1+24} L 6.5 ${y1+31} L 1 ${y1+24} Z`);show(E.gb,O&&O.ex==='belt'&&`M ${1-P.bw/2+3} -46 H ${1+P.bw/2-3} V -40 H ${1-P.bw/2+3} Z`);
-  E.hd.setAttribute('transform',`translate(2,${-130-tl}) rotate(${P.tilt+(s.tilt||0)+P.headNod*wk*Math.sin(2*ph)})`);
-  E.hc.setAttribute('r',P.headR);E.rim.setAttribute('r',P.headR);E.rim.setAttribute('cx',1.6*sg*c);E.hatg.setAttribute('transform',`scale(${P.headR/22})`);E.hatg.querySelectorAll('.hb').forEach(e=>e.setAttribute('transform',`scale(${hcx},1)`));
-  const ex=s.eyes||'deadpan',mo=s.mouth||'flat',br=s.brow||'none',cf=14.75*hcx,x1=cf-P.eyeGap/2,x2=cf+P.eyeGap/2,r=P.eyeR,fv=hs>-.15;
-  let lx=(s.lookX||0)*sg,ly=s.lookY||0;const R=P.lookRange,fsx=lx*R*.4,lim=P.headR-3;
-  const pos=x=>{let X=x+lx*R+fsx,Y=-2+ly*R*.75,d=Math.hypot(X,Y);if(d>lim){X*=lim/d;Y*=lim/d;}return[X,Y];};
-  const bl=(s.blink!==false&&(tt%3.6)>3.48)?.12:1,ry=(ex==='startled'?r*1.5:ex==='squint'?r*.35:r)*bl,rx=ex==='startled'?r*1.5:r,gro=ex==='groggy',up=ex==='happy';
-  [['e1','l1','a1','b1',x1,0],['e2','l2','a2','b2',x2,1]].forEach(([ie,il,ia,ib,x,k])=>{
-   const[X,Y]=pos(x),e=E[ie],l=E[il],a=E[ia],b=E[ib],dn=ex==='closed'||(ex==='wink'&&k===1);
-   e.setAttribute('cx',X);e.setAttribute('cy',Y);e.setAttribute('rx',rx);e.setAttribute('ry',ry);e.style.display=(fv&&!gro&&!dn&&!up)?'':'none';
-   l.setAttribute('x1',X-2.5);l.setAttribute('x2',X+2.5);l.setAttribute('y1',Y);l.setAttribute('y2',Y);l.style.display=(fv&&gro)?'':'none';
-   a.style.display=(fv&&(dn||up))?'':'none';a.setAttribute('d',up?`M ${X-3} ${Y+1.5} Q ${X} ${Y-4} ${X+3} ${Y+1.5}`:`M ${X-3} ${Y-1} Q ${X} ${Y+3} ${X+3} ${Y-1}`);
-   const by=Y-6.5;let q=null;
-   if(br==='sad')q=k===0?[X-3,by+1,X+3,by-2]:[X-3,by-2,X+3,by+1];else if(br==='angry')q=k===0?[X-3,by-2,X+3,by+1]:[X-3,by+1,X+3,by-2];else if(br==='raised')q=[X-3,by-3,X+3,by-3];
-   if(q&&fv){b.setAttribute('x1',q[0]);b.setAttribute('y1',q[1]);b.setAttribute('x2',q[2]);b.setAttribute('y2',q[3]);b.style.display='';}else b.style.display='none';});
-  const mx=12*hcx+fsx;let md='',mf=false;
-  if(mo==='flat')md=`M ${mx-3} 7 L ${mx+3} 7`;else if(mo==='smile')md=`M ${mx-4} 6 Q ${mx} 11.5 ${mx+4} 6`;else if(mo==='bigsmile'){md=`M ${mx-5} 5 Q ${mx} 15 ${mx+5} 5 Z`;mf=true;}
-  else if(mo==='frown')md=`M ${mx-4} 9.5 Q ${mx} 3.5 ${mx+4} 9.5`;else if(mo==='open'){md=`M ${mx-2.6} 7 Q ${mx-2.6} 2 ${mx} 2 Q ${mx+2.6} 2 ${mx+2.6} 7 Q ${mx+2.6} 12 ${mx} 12 Q ${mx-2.6} 12 ${mx-2.6} 7 Z`;mf=true;}
-  else if(mo==='smirk')md=`M ${mx-4} 8 Q ${mx} 8.5 ${mx+2} 6.5 Q ${mx+4} 5 ${mx+5} 3.5`;
-  else if(mo==='talk'){const m=.8+3.2*Math.abs(Math.sin(tt*11));md=`M ${mx-3} 7 Q ${mx} ${7-m} ${mx+3} 7 Q ${mx} ${7+m} ${mx-3} 7 Z`;mf=true;}
-  else if(mo==='snore'){const m=1.2+Math.sin(tt*2.2);md=`M ${mx-2} 7 Q ${mx} ${6-m} ${mx+2} 7 Q ${mx} ${8+m} ${mx-2} 7 Z`;mf=true;}
-  E.mp.setAttribute('d',md);E.mp.setAttribute('fill',mf?'#f2ede2':'none');E.mp.style.display=fv?'':'none';
-  return{hand,yaw,facing:sg};
- };
- if(o.outfit)C.setOutfit(o.outfit);
- C.setHat(o.hat||(C.outfit&&C.outfit.hat)||'none');C.setShoe(o.shoe||(C.outfit&&C.outfit.shoe)||'shoe');if(o.rim)C.setRim(o.rim);
- C.update({});return C;
-}
-/* ===== end ZChar ===== */
+  // =========================================================================
+  // 0. SAFE MOBILE POLYFILLS & CORE ENGINE CONSTANTS (1280x720 -> 2K 2560x1440)
+  // =========================================================================
+  if (!CanvasRenderingContext2D.prototype.roundRect) {
+    CanvasRenderingContext2D.prototype.roundRect = function(x, y, w, h, r) {
+      const rad = typeof r === 'number' ? [r, r, r, r] : (Array.isArray(r) ? r : [0, 0, 0, 0]);
+      const r0 = rad[0] || 0, r1 = rad[1] ?? r0, r2 = rad[2] ?? r0, r3 = rad[3] ?? r1;
+      this.moveTo(x + r0, y); this.lineTo(x + w - r1, y);
+      this.quadraticCurveTo(x + w, y, x + w, y + r1); this.lineTo(x + w, y + h - r2);
+      this.quadraticCurveTo(x + w, y + h, x + w - r2, y + h); this.lineTo(x + r3, y + h);
+      this.quadraticCurveTo(x, y + h, x, y + h - r3); this.lineTo(x, y + r0);
+      this.quadraticCurveTo(x, y, x + r0, y); this.closePath(); return this;
+    };
+  }
 
-/* ---- wardrobe: Albert in the SAME nightshirt + nightcap (deliberate gag); Pegg's ghost in his coat + flat cap ---- */
-Object.assign(ZHATS,{nightcap:[['M -22 -6 Q -24 -32 0 -36 Q 16 -36 22 -22 L 22 -6 Z','#7d8296'],['M -22 -10 H 22 V -5 H -22 Z','#aeb2c0']]});
-const OUT={albert:{shirt:['#4a4f66',0,-8,3,8],sl:['l','#4a4f66'],hat:'nightcap',shoe:'none'},
- pegg:{shirt:['#2d3748',0,-18,3,5],sl:['l','#2d3748'],pa:['l','#1f2433'],hat:'flatcap',shoe:'boot',ex:'belt'}};
-const FEET=55,SC=1.12,FLOORY=760;
-const albW=document.createElementNS(ZNS,'g'),albC=(()=>{$('s5Back').appendChild(albW);return ZChar(albW,{outfit:OUT.albert,rim:'#fcd34d'});})();
-albC.g.querySelector('[data-r="hd"]').insertAdjacentHTML('beforeend','<g transform="translate(0,-33) rotate(55)"><path d="M -4 0 Q -6 20 -3 36 L 4 36 Q 7 20 4 0 Z" fill="#7d8296"/><circle cx="0.5" cy="40" r="4.5" fill="#cfcabb"/></g>'); // cap tail
-const albShd=albC.g.querySelector('[data-r="shd"]'),albRim=albC.g.querySelector('[data-r="rim"]'),albTr=albC.g.querySelector('[data-r="tr"]');
-albC.hand.innerHTML='<path id="s5Finger" d="M 0 0 L 9 -1" stroke="#0d0b12" stroke-width="4.5" stroke-linecap="round" opacity="0"/><g id="s5PhoneH" opacity="0"><rect x="-4" y="-24" width="14" height="24" rx="2.5" fill="#10131c" stroke="#a8644a" stroke-width="1.2"/><rect x="-2" y="-22" width="10" height="19" rx="1.5" fill="#12335c"/></g>';
-const peg=ZChar($('s5GhostWrap'),{outfit:null,hat:'none',shoe:'none'});['shd','lbp','lbo','lbb','lbs','lfp','lfo','lfb','lfs','fap','fso','tr','tc','gt','ga','gi','gb','nap','nso','hd'].forEach(r=>{const el=peg.g.querySelector('[data-r="'+r+'"]');if(el)el.style.display='none';});
-peg.hand.innerHTML='<path d="M 18 45 L -16 -145" stroke="#3b2a1d" stroke-width="3.8" stroke-linecap="round"/><circle cx="-16" cy="-146" r="4" fill="#3b2a1d"/>';
-const E5={cam:$('s5Cam'),fade:$('s5Fade'),ghost:$('s5GhostLayer'),pg:$('s5PGlow'),pd:$('s5PhoneD'),icon:$('s5Icon'),ph:$('s5PhoneH'),fing:$('s5Finger'),z:[$('s5z0'),$('s5z1'),$('s5z2')]};
-const albInit=()=>({x:124,y:685,rot:90,br:1.2,yaw:180,tilt:6,eyes:'closed',mouth:'snore',brow:'none',lookX:0,lookY:0,naT:10,naE:10,faT:10,faE:10,walk:0,ph:0,lean:0,t:0}); // lying on his back, head at right
-const pegInit=()=>({naT:72,naE:10,tilt:0});
-const fxInit=()=>({cs:.90,cox:270,coy:560,fade:0,ghost:0,phoneD:1,phoneH:0,finger:0,alarm:0,zT:0});
-let alb=albInit(),pst=pegInit(),fx=fxInit();
-const place=front=>(front?$('s5Front'):$('s5Back')).appendChild(albW);
-function render(t){
- const s=alb,r=s.rot+(s.rot>45?s.br*Math.sin(t*2.2):0),a=r*ZD;
- albW.setAttribute('transform',`translate(${s.x.toFixed(1)},${s.y.toFixed(1)}) rotate(${r.toFixed(2)}) scale(${SC}) translate(0,50)`);
- albC.update({x:0,y:0,walk:s.walk,ph:s.ph,yaw:s.yaw,tilt:s.tilt,eyes:s.eyes,mouth:s.mouth,brow:s.brow,lookX:s.lookX,lookY:s.lookY,lean:s.lean,na:[s.naT,s.naE],fa:[s.faT,s.faE],t});
- albShd.style.display=s.rot>1?'none':'';
- if(s.rot>1){const sg=Math.cos(s.yaw*ZD)>=0?1:-1; // keep the lamp's warm rim on the world-right edge while the rig rotates
-  albRim.setAttribute('cx',(1.6*Math.cos(a)*sg).toFixed(2));albRim.setAttribute('cy',(-1.6*Math.sin(a)).toFixed(2));
-  albTr.setAttribute('transform',`translate(${(1.5*Math.cos(a)*sg).toFixed(2)},${(-1.5*Math.sin(a)).toFixed(2)})`);}
- peg.update({x:0,y:0,yaw:0,tilt:pst.tilt,na:[pst.naT,pst.naE],fa:[10,10],t});
- E5.cam.setAttribute('transform',`translate(${fx.cox},${fx.coy}) scale(${fx.cs.toFixed(4)}) translate(${-fx.cox},${-fx.coy})`);
- E5.fade.setAttribute('opacity',fx.fade.toFixed(3));E5.ghost.setAttribute('opacity',fx.ghost.toFixed(3));
- // alarm icon pulses (slow while chiming, fast with the beeps)
- const per=t<2.4?.8:.4,pl=fx.alarm?Math.max(0,Math.sin(2*Math.PI*(t-1)/per)):0;
- E5.icon.setAttribute('transform',`translate(422,671) scale(${(1+.18*pl).toFixed(3)}) translate(-422,-671)`);
- E5.pg.setAttribute('opacity',((.62+.25*pl)*(.35+.65*fx.phoneD)).toFixed(3));
- E5.pd.setAttribute('opacity',fx.phoneD.toFixed(2));E5.ph.setAttribute('opacity',fx.phoneH);E5.fing.setAttribute('opacity',fx.finger);
- E5.z.forEach((z,i)=>{const p=Math.max(0,Math.min(1,(fx.zT-i*.25)/1.1));z.setAttribute('opacity',(p>0&&p<1?Math.sin(Math.PI*p)*.8:0).toFixed(2));z.setAttribute('transform',`translate(${(p*10).toFixed(1)},${(-p*34).toFixed(1)})`);});
-}
-function walkSeg(tl,w,t0,t1,x0,x1,ph0,amp){ // walk x0->x1 in [t0,t1]; cycle tied to speed so feet don't skate
- const dur=t1-t0,v=Math.abs(x1-x0)/dur,cyc=FEET*SC/v;
- tl.to(w,{walk:amp,duration:.15},t0);
- tl.fromTo(w,{x:x0,ph:ph0},{x:x1,ph:ph0+dur/cyc,duration:dur,ease:'none',immediateRender:false},t0);
- tl.to(w,{walk:0,duration:.25},t1-.25);
- for(let n=0;;n++){const t=t0+((n/2+.25)-ph0)*cyc;if(t>t1-.15)break;if(t>=t0+.05)tl.call(playStep,null,t);}
-}
+  const ENABLE_LAB_UI = false;
+  const IS_VERTICAL = false;
+  const CW = 1280;
+  const CH = 720;
+  const WORLD_W = 1280;
+  const WORLD_H = 720;
+  const CACHE_SCALE = 2; // 2x Supersampled Offscreen Caches (2720x1600 with +-40px bleed)
+  const INK = '#141118';
 
-/* ---- TIMELINE (8.6s) ---- */
-let sceneTl=null;
-function resetScene5ToStart(){
- if(sceneTl){sceneTl.kill();sceneTl=null;}
- alb=albInit();pst=pegInit();fx=fxInit();place(false);albC.setRim('#fcd34d');
- render(0);replayBtn.textContent='↺ 0.0s';
-}
-function playScene5(){
- resetScene5ToStart();
- const T=sceneTl=gsap.timeline({onUpdate:()=>{const t=T.time();render(t);replayBtn.textContent=`↺ ${t.toFixed(1)}s`;},onComplete:()=>{replayBtn.textContent='↺ 8.6s';}});
- // camera: bed -> follows Albert across the room -> slow zoom on the phone -> wide hold
- T.to(fx,{cs:.93,cox:250,coy:570,duration:2.4,ease:'sine.inOut'},0);
- T.to(fx,{cs:1.08,cox:410,coy:630,duration:2.8,ease:'power1.inOut'},2.4);
- T.to(fx,{cs:1.14,cox:420,coy:635,duration:2.2,ease:'none'},5.2);
- T.to(fx,{cs:.90,cox:270,coy:560,duration:.9,ease:'power2.inOut'},7.3);
- // ambience: bedroom hum (brown noise ~100 Hz), distant fridge, slow clock tick
- T.call(()=>bed(8.5,'lowpass',100,.6,.06),null,.05);
- T.call(()=>bed(8.5,'bandpass',120,4,.012),null,.05);
- for(let k=0;k<8;k++)T.call(playClock,null,.5+k);
- // 0.0-1.0  asleep, snoring, phone glowing
- T.call(snore,null,.1);T.to(fx,{zT:2.4,duration:2.4,ease:'none'},0);
- // 1.0-2.4  alarm icon pulses, gentle chime; Albert stirs
- T.set(fx,{alarm:1},1.0);[1.0,1.8].forEach(t=>T.call(chime,null,t));
- T.set(alb,{eyes:'groggy',mouth:'flat'},1.0).to(alb,{tilt:-3,duration:.3},1.0);
- T.to(alb,{rot:84,duration:.25,yoyo:true,repeat:1,ease:'sine.inOut'},1.3);
- // 2.4-5.2  beeps escalate; he drags himself up, squints, shuffles across the room (slow, heavy)
- for(let k=0;k<9;k++)T.call(()=>beep(880+220*k/8),null,2.4+.4*k);
- T.set(alb,{eyes:'squint',mouth:'frown'},2.4);
- T.to(alb,{rot:0,br:0,duration:.7,ease:'power2.out'},2.4);                   // sits up
- T.to(alb,{yaw:0,duration:.4,ease:'power2.inOut'},3.0);                      // turns toward the dresser
- T.call(()=>place(true),null,3.3).to(alb,{y:FLOORY-50*SC,x:135,duration:.35,ease:'power2.in'},3.3); // swings out of bed onto the carpet
- T.to(alb,{lean:8,tilt:8,duration:.4,ease:'power1.out'},3.4);
- walkSeg(T,alb,3.5,5.2,135,365,0,.9);
- T.call(()=>albC.setRim('#60a5fa'),null,5.0);                                // phone glow takes over the rim light
- // 5.2-7.4  arrives, startled, taps the screen; Pegg's ghost taps in time with the beeps
- T.set(alb,{eyes:'startled',mouth:'flat'},5.2).to(alb,{lean:0,tilt:0,duration:.3,ease:'power2.out'},5.2);
- T.set(fx,{finger:1},5.3).to(alb,{naT:48,naE:20,duration:.35,ease:'power2.out'},5.3);
- T.to(alb,{naT:58,duration:.08,ease:'power2.in'},5.72).to(alb,{naT:48,duration:.12,ease:'power2.out'},5.8);
- T.call(playScreenTap,null,5.8).set(fx,{alarm:0},5.8);                      // tap: alarm cuts off
- T.to(fx,{ghost:.3,duration:.3},5.0);
- const tapAt=(t,q)=>{T.to(pst,{naT:56,duration:.07,ease:'power2.in'},t-.07).to(pst,{naT:72,duration:.18,ease:'power2.out'},t);if(q)T.call(()=>playGlass(q),null,t);};
- tapAt(5.2,.35);tapAt(5.6,.35);                                              // in time with the last two beeps
- T.set(alb,{eyes:'deadpan'},6.0).to(alb,{lookX:.8,lookY:-1,tilt:-5,duration:.25,ease:'power2.out'},6.0); // looks up at the ghost
- tapAt(6.6,1);                                                               // single glass tap
- T.set(fx,{finger:0,phoneD:0,phoneH:1},7.0).to(alb,{naT:40,naE:70,duration:.35,ease:'power2.inOut'},7.0); // picks the phone up
- // 7.4-8.6  wide hold: ghost nods once and fades; fade to black; pad swells and fades
- T.call(()=>pad(1.5),null,7.2);
- T.to(pst,{tilt:8,duration:.25,ease:'power2.out'},7.4).to(pst,{tilt:0,duration:.3,ease:'power2.inOut'},7.7);
- T.to(fx,{ghost:0,duration:.5},7.7);
- T.set(alb,{mouth:'flat'},7.4);
- T.call(playEcho,null,8.0);                                                  // last tap echoes quietly
- T.to(fx,{fade:1,duration:.6,ease:'power1.in'},8.0);
-}
-playBtn.addEventListener('click',()=>{initAudio();playScene5();});
-replayBtn.addEventListener('click',()=>resetScene5ToStart());
-soundBtn.addEventListener('click',()=>{soundEnabled=!soundEnabled;soundBtn.textContent='🔊 Sound: '+(soundEnabled?'ON':'OFF');if(soundEnabled)initAudio();});
-window.addEventListener('load',()=>{resetScene5ToStart();setTimeout(playScene5,250);});
-</script></body></html>
+  const CONTINUITY_LOCK = {
+    episode: 'The Lion That Never Bites',
+    scene: 'Scene 1A: The Paper Weapon (0.0-4.0s)',
+    format: '16:9',
+    duration: 4.0,
+    mood: 'venice_predawn',
+    rain: false,
+    baseDark: '#04060c',
+    baseNavy: '#131b2e',
+    warmKey: '#fcd34d',
+    coolRim: '#60a5fa',
+    accent: '#b4533c',
+    parchment: '#e8dcc0',
+    footY: 610,
+    palaceX: 760,
+    lionSlotX: 1010,
+    lionSlotY: 505,
+    lampX: 200,
+    lampY: 300,
+    moonX: 1080,
+    moonY: 100
+  };
+
+  const EPISODE = {
+    title: 'The Lion That Never Bites',
+    format: '16:9',
+    duration: 4.0,
+    scene: {
+      id: '1A',
+      title: 'The Paper Weapon',
+      shotType: 'wide',
+      location: 'venice_alley',
+      mood: 'venice_predawn',
+      rain: false,
+      captions: [
+        { start: 0.15, end: 3.95, text: 'Venice. The late\nsixteenth century.' }
+      ],
+      sfx: [
+        { at: 0.4, type: 'step' },
+        { at: 0.9, type: 'step' },
+        { at: 1.4, type: 'step' },
+        { at: 1.9, type: 'step' },
+        { at: 2.4, type: 'step' },
+        { at: 2.9, type: 'step' },
+        { at: 3.4, type: 'step' },
+        { at: 3.9, type: 'step' }
+      ]
+    }
+  };
+
+  const MOOD = {
+    sky: ['#04060c', '#080f20', '#0e1629', '#131b2e'],
+    warmRim: '#fcd34d',
+    coolRim: '#60a5fa',
+    accent: '#b4533c',
+    parchment: '#e8dcc0',
+    silhouette: '#04060c',
+    vignette: 'rgba(2, 4, 9, 0.62)'
+  };
+
+  const canvas = document.getElementById('scene');
+  const ctx = canvas.getContext('2d', { alpha: false });
+  const smoothstep = (u) => { const c = Math.max(0, Math.min(1, u)); return c * c * (3 - 2 * c); };
+
+  // =========================================================================
+  // 1. EXACT 13-PARAMETER SAFE CAMERA & 2-LINE WRAPPED CAPTIONS
+  // =========================================================================
+  function applySafeCamera(c, W, H, viewW, viewH, worldW, worldH, rawCamX, rawCamY, rawZoom, depth, shakeX = 0, shakeY = 0) {
+    const camZoom = Math.max(1.0, rawZoom);
+    const effZoom = 1.0 + (camZoom - 1.0) * depth;
+    const halfVisW = (viewW / 2) / effZoom;
+    const halfVisH = (viewH / 2) / effZoom;
+
+    const minX = Math.min(worldW / 2, halfVisW);
+    const maxX = Math.max(worldW / 2, worldW - halfVisW);
+    const minY = Math.min(worldH / 2, halfVisH);
+    const maxY = Math.max(worldH / 2, worldH - halfVisH);
+
+    const panX = worldW / 2 + (rawCamX - worldW / 2) * depth;
+    const panY = worldH / 2 + (rawCamY - worldH / 2) * depth;
+
+    const cx = Math.max(minX, Math.min(maxX, panX + shakeX));
+    const cy = Math.max(minY, Math.min(maxY, panY + shakeY));
+
+    const scale = (W / viewW) * effZoom;
+    c.setTransform(scale, 0, 0, scale, W / 2 - cx * scale, H / 2 - cy * scale);
+  }
+
+  function drawWrappedCaption(c, text, cx, cy, maxWidth, fontSize) {
+    c.save();
+    c.font = `600 ${fontSize}px Georgia, "Times New Roman", serif`;
+    c.textAlign = 'center';
+    c.textBaseline = 'middle';
+    c.lineJoin = 'round';
+    c.lineWidth = Math.max(4, Math.round(fontSize * 0.22));
+    c.strokeStyle = 'rgba(4, 6, 12, 0.94)';
+    c.fillStyle = '#f5efe6';
+
+    const paragraphs = text.split('\n');
+    const lines = [];
+    for (let p = 0; p < paragraphs.length; p++) {
+      const words = paragraphs[p].split(' ');
+      let current = '';
+      for (let i = 0; i < words.length; i++) {
+        const test = current ? (current + ' ' + words[i]) : words[i];
+        if (c.measureText(test).width > maxWidth && current) {
+          lines.push(current);
+          current = words[i];
+        } else {
+          current = test;
+        }
+      }
+      if (current) lines.push(current);
+    }
+
+    const lh = fontSize * 1.30;
+    const startY = cy - ((lines.length - 1) * lh) / 2;
+    lines.forEach((line, idx) => {
+      const ly = startY + idx * lh;
+      c.strokeText(line, cx, ly, maxWidth);
+      c.fillText(line, cx, ly, maxWidth);
+    });
+    c.restore();
+  }
+
+  // =========================================================================
+  // 2. 2x SUPERSAMPLED OFFSCREEN CACHES (±40px BLEED) & PRE-ALLOCATED PARTICLES
+  // =========================================================================
+  function makeHiResLayer(w, h, scale = CACHE_SCALE, alpha = true) {
+    const c = document.createElement('canvas');
+    c.width = Math.round(w * scale);
+    c.height = Math.round(h * scale);
+    const context = c.getContext('2d', { alpha });
+    context.imageSmoothingEnabled = true;
+    context.imageSmoothingQuality = 'high';
+    return { canvas: c, ctx: context, logicalW: w, logicalH: h, scale };
+  }
+
+  const plane1SkylineCache = makeHiResLayer(WORLD_W + 80, WORLD_H + 80, CACHE_SCALE, true);
+  const plane2AlleyCache = makeHiResLayer(WORLD_W + 80, WORLD_H + 80, CACHE_SCALE, true);
+  const grainLayer = makeHiResLayer(256, 256, 1, true);
+  let grainPattern = null;
+
+  function initGrain() {
+    const c = grainLayer.ctx;
+    const img = c.createImageData(256, 256);
+    for (let i = 0; i < img.data.length; i += 4) {
+      const v = Math.random() > 0.5 ? 255 : 0;
+      img.data[i] = v; img.data[i + 1] = v; img.data[i + 2] = v;
+      img.data[i + 3] = Math.floor(Math.random() * 6);
+    }
+    c.putImageData(img, 0, 0);
+    grainPattern = ctx.createPattern(grainLayer.canvas, 'repeat');
+  }
+
+  function seededRand(seed) {
+    let s = seed % 2147483647;
+    if (s <= 0) s += 2147483646;
+    return () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
+  }
+
+  const rng = seededRand(1588);
+  const STARS = Array.from({ length: 38 }, () => ({
+    x: rng() * CW,
+    y: 16 + rng() * 205,
+    r: 0.7 + rng() * 1.1,
+    phase: rng() * Math.PI * 2
+  }));
+
+  const MOTES = Array.from({ length: 42 }, (_, i) => ({
+    x: 40 + rng() * 1200,
+    y: 190 + rng() * 410,
+    r: 0.8 + rng() * 1.5,
+    vx: 3.5 + rng() * 8.0,
+    vy: -2.0 - rng() * 4.8,
+    phase: rng() * Math.PI * 2,
+    warm: i % 3 !== 0
+  }));
+
+  // =========================================================================
+  // 3. BUILD 2x SUPERSAMPLED STATIC CACHES (PLANE 1 SKYLINE & PLANE 2 WALL/COBBLES)
+  // =========================================================================
+  function buildVeniceCaches() {
+    // --- PLANE 1 (0.42x): Venetian Skyline Silhouette (Chimneys, Domes, Campanile) y = 200-380 ---
+    {
+      const c = plane1SkylineCache.ctx;
+      c.save();
+      c.scale(CACHE_SCALE, CACHE_SCALE);
+      c.translate(40, 40);
+
+      c.fillStyle = '#070c18';
+      c.beginPath();
+      c.moveTo(-40, 620);
+      c.lineTo(-40, 352);
+      c.lineTo(120, 352); c.lineTo(120, 326); c.lineTo(240, 326); c.lineTo(240, 348);
+      c.lineTo(355, 348); c.lineTo(355, 314); c.lineTo(490, 314); c.lineTo(490, 344);
+      c.lineTo(645, 344); c.lineTo(645, 318); c.lineTo(790, 318); c.lineTo(790, 356);
+      c.lineTo(1320, 356);
+      c.lineTo(1320, 620);
+      c.closePath();
+      c.fill();
+
+      // Flared Venetian Chimneys (comignoli)
+      const drawVeniceChimney = (cx, baseY, h) => {
+        c.fillStyle = '#070c18';
+        c.fillRect(cx - 5, baseY - h, 10, h);
+        c.beginPath();
+        c.moveTo(cx - 5, baseY - h);
+        c.lineTo(cx - 12, baseY - h - 14);
+        c.lineTo(cx + 12, baseY - h - 14);
+        c.lineTo(cx + 5, baseY - h);
+        c.closePath();
+        c.fill();
+        c.strokeStyle = 'rgba(96, 165, 250, 0.46)';
+        c.lineWidth = 1.5;
+        c.beginPath();
+        c.moveTo(cx - 11, baseY - h - 14);
+        c.lineTo(cx + 12, baseY - h - 14);
+        c.lineTo(cx + 5, baseY - h);
+        c.lineTo(cx + 5, baseY);
+        c.stroke();
+      };
+      drawVeniceChimney(65, 352, 34);
+      drawVeniceChimney(185, 326, 38);
+      drawVeniceChimney(435, 314, 32);
+      drawVeniceChimney(715, 318, 36);
+
+      // Renaissance Venetian Domes (San Marco / Santa Maria della Salute style)
+      const drawDome = (dx, dy, r, lanternH) => {
+        c.fillStyle = '#070c18';
+        c.beginPath();
+        c.arc(dx, dy, r, Math.PI, 0);
+        c.lineTo(dx + r, dy + 42);
+        c.lineTo(dx - r, dy + 42);
+        c.closePath();
+        c.fill();
+        c.fillRect(dx - 6, dy - r - lanternH, 12, lanternH + 4);
+        c.beginPath(); c.arc(dx, dy - r - lanternH, 6, Math.PI, 0); c.fill();
+        c.fillRect(dx - 1, dy - r - lanternH - 16, 2, 12);
+        c.strokeStyle = 'rgba(96, 165, 250, 0.54)';
+        c.lineWidth = 1.8;
+        c.beginPath(); c.arc(dx, dy, r, -Math.PI * 0.56, -Math.PI * 0.04); c.stroke();
+      };
+      drawDome(295, 328, 42, 16);
+      drawDome(358, 336, 26, 11);
+
+      // Tall San Marco-style Campanile Bell Tower (spire apex y = 200)
+      const tx = 558;
+      c.fillStyle = '#070c18';
+      c.fillRect(tx - 20, 268, 40, 120);
+      c.fillRect(tx - 23, 244, 46, 26);
+      c.beginPath();
+      c.moveTo(tx - 21, 244); c.lineTo(tx, 200); c.lineTo(tx + 21, 244);
+      c.closePath(); c.fill();
+      c.fillStyle = '#111c33';
+      c.fillRect(tx - 13, 250, 7, 15);
+      c.fillRect(tx - 3.5, 250, 7, 15);
+      c.fillRect(tx + 6, 250, 7, 15);
+      c.strokeStyle = 'rgba(96, 165, 250, 0.64)';
+      c.lineWidth = 2.0;
+      c.beginPath();
+      c.moveTo(tx, 200); c.lineTo(tx + 21, 244); c.lineTo(tx + 23, 244);
+      c.lineTo(tx + 23, 270); c.lineTo(tx + 20, 270); c.lineTo(tx + 20, 354);
+      c.stroke();
+
+      c.strokeStyle = 'rgba(96, 165, 250, 0.30)';
+      c.lineWidth = 1.5;
+      c.beginPath();
+      c.moveTo(-40, 352); c.lineTo(120, 352);
+      c.moveTo(120, 326); c.lineTo(240, 326);
+      c.moveTo(355, 314); c.lineTo(490, 314);
+      c.moveTo(645, 318); c.lineTo(790, 318);
+      c.stroke();
+
+      c.restore();
+    }
+
+    // --- PLANE 2 (1.00x): Palace Wall (x = 760-1280), Windows (y = 190-290), Wet Cobbles (footY = 610) ---
+    {
+      const c = plane2AlleyCache.ctx;
+      c.save();
+      c.scale(CACHE_SCALE, CACHE_SCALE);
+      c.translate(40, 40);
+
+      const footY = CONTINUITY_LOCK.footY; // 610
+      const px = CONTINUITY_LOCK.palaceX;  // 760
+
+      // Left distant wall & low canal parapet
+      c.fillStyle = '#090e1a';
+      c.fillRect(-40, 412, 165, footY - 412);
+      c.fillStyle = 'rgba(96, 165, 250, 0.24)';
+      c.fillRect(-40, 412, 165, 2.0);
+      c.fillStyle = '#0c1220';
+      c.fillRect(125, 535, px - 125, footY - 535);
+      c.fillStyle = '#151f33';
+      c.fillRect(125, 532, px - 125, 5);
+      c.fillStyle = 'rgba(96, 165, 250, 0.28)';
+      c.fillRect(125, 532, px - 125, 1.8);
+
+      // Venetian Istrian-Stone Palace Facade (x = 760-1280, grounded at y = 610)
+      const wallGrad = c.createLinearGradient(px, 110, WORLD_W + 40, footY);
+      wallGrad.addColorStop(0.00, '#12192b');
+      wallGrad.addColorStop(0.45, '#0e1424');
+      wallGrad.addColorStop(1.00, '#090d18');
+      c.fillStyle = wallGrad;
+      c.fillRect(px, 128, WORLD_W - px + 40, footY - 128);
+
+      // Subtle weathered Venetian terracotta frieze (#b4533c)
+      c.fillStyle = 'rgba(180, 83, 60, 0.14)';
+      c.fillRect(px + 4, 152, WORLD_W - px + 36, 166);
+      c.fillStyle = 'rgba(180, 83, 60, 0.22)';
+      c.fillRect(px + 2, 318, WORLD_W - px + 38, 9);
+
+      // Stone masonry courses
+      c.strokeStyle = 'rgba(147, 197, 253, 0.055)';
+      c.lineWidth = 1.0;
+      for (let sy = 154; sy < footY; sy += 26) {
+        c.beginPath(); c.moveTo(px, sy); c.lineTo(WORLD_W + 40, sy); c.stroke();
+        const off = ((sy / 26) % 2) * 36;
+        for (let sx = px + off; sx < WORLD_W + 40; sx += 72) {
+          c.beginPath(); c.moveTo(sx, sy); c.lineTo(sx, sy + 26); c.stroke();
+        }
+      }
+
+      // Molded cornice & stringcourse with #60a5fa moon rim
+      c.fillStyle = '#182238';
+      c.fillRect(px - 10, 120, WORLD_W - px + 50, 14);
+      c.fillRect(px - 6, 326, WORLD_W - px + 46, 10);
+      c.fillStyle = 'rgba(96, 165, 250, 0.65)';
+      c.fillRect(px - 10, 120, WORLD_W - px + 50, 2.6);
+      c.fillStyle = 'rgba(96, 165, 250, 0.36)';
+      c.fillRect(px - 6, 326, WORLD_W - px + 46, 1.8);
+
+      // Corner stone quoins at x = 760
+      for (let qy = 136; qy < footY - 12; qy += 38) {
+        c.fillStyle = '#161f33';
+        c.fillRect(px - 2, qy, 18, 22);
+        c.fillStyle = 'rgba(252, 211, 77, 0.16)';
+        c.fillRect(px - 2, qy, 2.0, 22);
+      }
+
+      // Arched Second-Floor Venetian Gothic/Renaissance Windows (y = 190-290)
+      const drawVeniceWindow = (wx, wy, ww, wh) => {
+        const r = ww / 2;
+        c.fillStyle = '#1a243b';
+        c.fillRect(wx - 8, wy + wh, ww + 16, 10);
+        c.fillStyle = 'rgba(96, 165, 250, 0.42)';
+        c.fillRect(wx - 8, wy + wh, ww + 16, 2.0);
+
+        c.save();
+        c.beginPath();
+        c.moveTo(wx, wy + wh); c.lineTo(wx, wy + r);
+        c.arc(wx + r, wy + r, r, Math.PI, 0);
+        c.lineTo(wx + ww, wy + wh); c.closePath();
+        const wg = c.createLinearGradient(wx, wy, wx + ww, wy + wh);
+        wg.addColorStop(0, '#050812'); wg.addColorStop(1, '#0d172b');
+        c.fillStyle = wg; c.fill();
+        c.strokeStyle = '#070a12'; c.lineWidth = 3.0; c.stroke();
+        c.clip();
+        // Leaded glass diagonal reflection & mullions
+        c.strokeStyle = 'rgba(147, 197, 253, 0.14)'; c.lineWidth = 5.5;
+        c.beginPath(); c.moveTo(wx + 12, wy + 16); c.lineTo(wx + ww - 14, wy + wh - 12); c.stroke();
+        c.strokeStyle = '#090d18'; c.lineWidth = 2.4;
+        c.beginPath();
+        c.moveTo(wx + r, wy); c.lineTo(wx + r, wy + wh);
+        c.moveTo(wx, wy + r + 18); c.lineTo(wx + ww, wy + r + 18);
+        c.stroke();
+        c.restore();
+
+        c.strokeStyle = 'rgba(96, 165, 250, 0.48)'; c.lineWidth = 1.8;
+        c.beginPath(); c.arc(wx + r, wy + r, r + 2, -Math.PI * 0.78, -Math.PI * 0.08); c.stroke();
+      };
+      drawVeniceWindow(816, 190, 68, 100);
+      drawVeniceWindow(976, 190, 68, 100);
+      drawVeniceWindow(1136, 190, 68, 100);
+
+      // Wet Venetian Cobblestone Ground (footY = 610) & Canal-Mist Fade (y = 630-720)
+      const alleyGrad = c.createLinearGradient(0, footY - 12, 0, WORLD_H + 40);
+      alleyGrad.addColorStop(0.00, '#101626');
+      alleyGrad.addColorStop(0.24, '#090e1a');
+      alleyGrad.addColorStop(0.65, '#060912');
+      alleyGrad.addColorStop(1.00, '#04060c');
+      c.fillStyle = alleyGrad;
+      c.fillRect(-40, footY - 12, WORLD_W + 80, WORLD_H - footY + 52);
+
+      for (let row = 0; row < 5; row++) {
+        const cy = footY - 4 + row * 18;
+        const cw = 36 + row * 5;
+        const ch = 10 + row * 1.3;
+        const shift = (row % 2) * (cw * 0.5);
+        for (let cx = -30 + shift; cx < WORLD_W + 40; cx += cw + 6) {
+          c.fillStyle = '#0c111e';
+          c.beginPath(); c.roundRect(cx, cy, cw, ch, 4); c.fill();
+
+          const dLamp = Math.abs(cx - CONTINUITY_LOCK.lampX);
+          const warmFactor = Math.max(0, 1 - dLamp / 260);
+          if (warmFactor > 0.06) {
+            c.fillStyle = `rgba(252, 211, 77, ${(warmFactor * 0.36).toFixed(3)})`;
+            c.fillRect(cx + 3, cy + 1, cw - 6, 2.0);
+          } else {
+            const coolFactor = Math.max(0.18, Math.min(1, (cx - 480) / 560));
+            c.fillStyle = `rgba(96, 165, 250, ${(coolFactor * 0.24).toFixed(3)})`;
+            c.fillRect(cx + 4, cy + 1, cw - 8, 1.6);
+          }
+        }
+      }
+
+      // Smooth canal-mist fade from y = 630 to 720
+      const mistFade = c.createLinearGradient(0, 630, 0, WORLD_H + 20);
+      mistFade.addColorStop(0.00, 'rgba(19, 27, 46, 0)');
+      mistFade.addColorStop(0.45, 'rgba(19, 27, 46, 0.42)');
+      mistFade.addColorStop(0.80, 'rgba(9, 14, 26, 0.78)');
+      mistFade.addColorStop(1.00, 'rgba(4, 6, 12, 0.96)');
+      c.fillStyle = mistFade;
+      c.fillRect(-40, 630, WORLD_W + 80, WORLD_H - 610);
+
+      // Cast-Iron Venetian Gas Lamp Post at x = 200, lantern head at (200, 300), grounded at footY = 610
+      {
+        const lx = CONTINUITY_LOCK.lampX;
+        const ly = CONTINUITY_LOCK.lampY;
+        c.fillStyle = '#05070e'; c.strokeStyle = INK; c.lineWidth = 2.2;
+        c.beginPath();
+        c.moveTo(lx - 14, footY); c.lineTo(lx - 8, footY - 56);
+        c.lineTo(lx + 8, footY - 56); c.lineTo(lx + 14, footY);
+        c.closePath(); c.fill(); c.stroke();
+        c.beginPath();
+        c.moveTo(lx - 5, footY - 56); c.lineTo(lx - 3.2, ly + 22);
+        c.lineTo(lx + 3.2, ly + 22); c.lineTo(lx + 5, footY - 56);
+        c.closePath(); c.fill();
+        c.fillRect(lx - 18, ly + 34, 36, 4);
+        c.strokeStyle = '#05070e'; c.lineWidth = 2.6;
+        c.beginPath();
+        c.moveTo(lx - 14, ly + 20); c.lineTo(lx - 21, ly - 14);
+        c.lineTo(lx + 21, ly - 14); c.lineTo(lx + 14, ly + 20);
+        c.closePath(); c.stroke();
+        c.fillStyle = '#05070e';
+        c.beginPath();
+        c.moveTo(lx - 26, ly - 14); c.lineTo(lx, ly - 36); c.lineTo(lx + 26, ly - 14);
+        c.closePath(); c.fill();
+        c.fillRect(lx - 1.5, ly - 46, 3, 12);
+        c.fillStyle = 'rgba(252, 211, 77, 0.34)';
+        c.fillRect(lx + 2, ly + 22, 1.8, footY - ly - 78);
+      }
+
+      c.restore();
+    }
+  }
+
+  // =========================================================================
+  // 4. LIVE CRISP VECTOR STONE LION RELIEF (Bocca di Leone: x=950-1070, y=440-540, slot 1010,505)
+  // =========================================================================
+  function drawLiveStoneLionRelief(c) {
+    const lx = CONTINUITY_LOCK.lionSlotX; // 1010
+    const ly = 490;
+    const slotY = CONTINUITY_LOCK.lionSlotY; // 505
+
+    c.save();
+    // Recessed Istrian stone plaque surround
+    c.fillStyle = '#0a0f1c';
+    c.fillRect(946, 436, 128, 108);
+    const plaqueG = c.createLinearGradient(950, 440, 1070, 540);
+    plaqueG.addColorStop(0.0, '#2a3346');
+    plaqueG.addColorStop(0.5, '#1d2434');
+    plaqueG.addColorStop(1.0, '#131926');
+    c.fillStyle = plaqueG;
+    c.strokeStyle = INK;
+    c.lineWidth = 2.4;
+    c.beginPath(); c.roundRect(950, 440, 120, 100, 6); c.fill(); c.stroke();
+
+    // Subtle weathered terracotta/oxide inner frame
+    c.strokeStyle = 'rgba(180, 83, 60, 0.34)';
+    c.lineWidth = 1.4;
+    c.strokeRect(956, 446, 108, 88);
+
+    // Stylized carved stone mane curls with crisp #60a5fa cool moon rim on top-right
+    const numLocks = 14;
+    for (let i = 0; i < numLocks; i++) {
+      const a = (i / numLocks) * Math.PI * 2;
+      const mx = lx + Math.cos(a) * 34;
+      const my = ly + Math.sin(a) * 30;
+      c.fillStyle = '#242d40';
+      c.strokeStyle = INK;
+      c.lineWidth = 1.6;
+      c.beginPath(); c.ellipse(mx, my, 13, 8.5, a, 0, Math.PI * 2); c.fill(); c.stroke();
+      if (Math.cos(a) > -0.25 && Math.sin(a) < 0.35) {
+        c.strokeStyle = 'rgba(96, 165, 250, 0.78)';
+        c.lineWidth = 1.6;
+        c.beginPath(); c.arc(mx, my, 10, a - 0.9, a + 0.4); c.stroke();
+      }
+    }
+
+    // Sculpted lion head, furrowed brow ridge & subtle carved eyes
+    c.fillStyle = '#2f394e';
+    c.strokeStyle = INK;
+    c.lineWidth = 2.0;
+    c.beginPath(); c.ellipse(lx, ly, 27, 25, 0, 0, Math.PI * 2); c.fill(); c.stroke();
+
+    c.strokeStyle = '#0c101a';
+    c.lineWidth = 2.2;
+    c.beginPath();
+    c.moveTo(lx - 15, ly - 10); c.lineTo(lx - 4, ly - 6);
+    c.moveTo(lx + 15, ly - 10); c.lineTo(lx + 4, ly - 6);
+    c.stroke();
+
+    c.fillStyle = '#090d16';
+    c.beginPath();
+    c.ellipse(lx - 9, ly - 3, 4.2, 2.5, 0.1, 0, Math.PI * 2);
+    c.ellipse(lx + 9, ly - 3, 4.2, 2.5, -0.1, 0, Math.PI * 2);
+    c.fill();
+
+    // Subtle cool moonlight eye pinpoints
+    c.fillStyle = 'rgba(147, 197, 253, 0.55)';
+    c.beginPath();
+    c.arc(lx - 8, ly - 3.6, 1.0, 0, Math.PI * 2);
+    c.arc(lx + 10, ly - 3.6, 1.0, 0, Math.PI * 2);
+    c.fill();
+
+    // Carved nose bridge
+    c.fillStyle = '#38445c';
+    c.beginPath();
+    c.moveTo(lx - 4, ly - 6); c.lineTo(lx + 4, ly - 6);
+    c.lineTo(lx + 7, ly + 5); c.lineTo(lx, ly + 9); c.lineTo(lx - 7, ly + 5);
+    c.closePath(); c.fill(); c.stroke();
+
+    // Dark recessed accusation slot centered cleanly at (1010, 505)
+    c.fillStyle = '#03050a';
+    c.strokeStyle = '#0a0e18';
+    c.lineWidth = 2.0;
+    c.beginPath(); c.roundRect(lx - 17, slotY - 6, 34, 12, 2); c.fill(); c.stroke();
+
+    // Crisp #60a5fa moon rim along top-right plaque & lion forehead
+    c.strokeStyle = 'rgba(96, 165, 250, 0.68)';
+    c.lineWidth = 1.8;
+    c.beginPath(); c.moveTo(954, 441); c.lineTo(1068, 441); c.lineTo(1068, 520); c.stroke();
+    c.beginPath(); c.arc(lx, ly, 26, -Math.PI * 0.55, Math.PI * 0.05); c.stroke();
+
+    // Weathered stone/brass tablet frame beneath the lion relief
+    c.fillStyle = '#1e1b18';
+    c.strokeStyle = INK;
+    c.lineWidth = 1.8;
+    c.beginPath(); c.roundRect(966, 548, 88, 22, 3); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(212, 168, 79, 0.34)';
+    c.lineWidth = 1.0;
+    c.strokeRect(970, 552, 80, 14);
+    c.restore();
+  }
+
+  // =========================================================================
+  // 5. LOCKED ZINSPIRIS 3/4 SIDE-PROFILE ACTOR RIG (Bortolo: Bauta + Tricorn + Tabarro + Note)
+  // =========================================================================
+  function drawIllustratedActorRig(c, opts) {
+    const {
+      x = 140, footY = 610, scale = 1.04, facing = 1,
+      action = 'walk', expr = 'neutral',
+      t = 0, rimColor = '#fcd34d', coolRim = '#60a5fa',
+      rimAlpha = 0.85, coolAlpha = 0.28, rimDir = -1,
+      silhouetteOnly = false
+    } = opts;
+
+    const ink = INK;
+    const walking = action === 'walk';
+    const walkPhase = walking ? t * Math.PI * 2.0 : 0;
+    const stride = walking ? Math.sin(walkPhase) * 18 : 0;
+    const bob = walking ? Math.abs(Math.cos(walkPhase)) * 3.2 : Math.sin(t * 2.0) * 0.9;
+    const hipY = -72 - bob;
+    const lean = walking ? 0.04 : 0.015;
+
+    const cloakMain = silhouetteOnly ? '#04060c' : '#141722';
+    const cloakShade = silhouetteOnly ? '#04060c' : '#1f2336';
+    const maskFill = silhouetteOnly ? '#0a0d16' : '#efeae0';
+    const pantsCol = silhouetteOnly ? '#04060c' : '#151924';
+    const shoeCol = '#0d0f17';
+
+    c.save();
+    c.translate(x, footY);
+    c.scale(scale, scale);
+
+    // Grounded directional contact shadow beneath Bortolo's feet
+    const shShift = -rimDir * (14 + rimAlpha * 30);
+    const shG = c.createLinearGradient(0, 0, shShift * 1.4, 0);
+    shG.addColorStop(0, 'rgba(2, 4, 9, 0.78)');
+    shG.addColorStop(1, 'rgba(2, 4, 9, 0)');
+    c.fillStyle = shG;
+    c.beginPath(); c.ellipse(shShift * 0.45, 3, 44, 7.5, 0, 0, Math.PI * 2); c.fill();
+
+    c.scale(facing, 1);
+
+    // --- 1. DARK TROUSERS & BUCKLED SHOES ---
+    const drawLeg = (hipX, footX) => {
+      c.strokeStyle = ink; c.lineWidth = 12.6; c.lineCap = 'round';
+      c.beginPath(); c.moveTo(hipX, hipY + 6); c.lineTo(footX, -6); c.stroke();
+      c.strokeStyle = pantsCol; c.lineWidth = 7.6;
+      c.beginPath(); c.moveTo(hipX, hipY + 6); c.lineTo(footX, -6); c.stroke();
+      c.fillStyle = shoeCol; c.strokeStyle = ink; c.lineWidth = 2.2;
+      c.beginPath(); c.ellipse(footX + 4, -3, 10.5, 5, 0, Math.PI, Math.PI * 2); c.closePath(); c.fill(); c.stroke();
+      if (!silhouetteOnly) {
+        c.fillStyle = '#c99b42';
+        c.fillRect(footX + 3, -5.5, 3.6, 2.4); // subtle brass shoe buckle
+      }
+    };
+    drawLeg(5, 7 + stride);
+    drawLeg(-5, -7 - stride);
+
+    // --- 2. TORSO & SWEEPING BLACK VENETIAN TABARRO CLOAK ---
+    c.save();
+    c.translate(0, hipY);
+    c.rotate(lean);
+
+    const cloakSway = walking ? Math.sin(walkPhase) * 6.0 : Math.sin(t * 2.2) * 1.8;
+
+    c.fillStyle = cloakMain; c.strokeStyle = ink; c.lineWidth = 2.8; c.lineJoin = 'round';
+    c.beginPath();
+    c.moveTo(-19, -68); c.quadraticCurveTo(0, -76, 18, -66);
+    c.lineTo(26, 26); c.quadraticCurveTo(0, 32, -32 - cloakSway, 26);
+    c.quadraticCurveTo(-26, -22, -19, -68);
+    c.closePath(); c.fill(); c.stroke();
+
+    // Shoulder capelet drape
+    c.fillStyle = cloakShade;
+    c.beginPath();
+    c.moveTo(-21, -67); c.quadraticCurveTo(0, -75, 20, -65);
+    c.lineTo(24, -34); c.quadraticCurveTo(0, -28, -26 - cloakSway * 0.3, -34);
+    c.closePath(); c.fill(); c.stroke();
+
+    // Dynamic Warm #fcd34d Left-Edge Rim Light along Bortolo's back/left cloak contour
+    if (rimAlpha > 0.04) {
+      c.save();
+      c.strokeStyle = rimColor; c.globalAlpha = rimAlpha * 0.30; c.lineWidth = 4.6;
+      c.beginPath(); c.moveTo(-19, -66); c.quadraticCurveTo(-26, -20, -31 - cloakSway, 24); c.stroke();
+      c.globalAlpha = Math.min(1, rimAlpha * 0.92); c.lineWidth = 2.0;
+      c.beginPath(); c.moveTo(-19, -66); c.quadraticCurveTo(-26, -20, -31 - cloakSway, 24); c.stroke();
+      c.restore();
+    }
+
+    // Subtle Cool #60a5fa Moon Graze on Right Front Cloak Edge
+    if (coolAlpha > 0.04) {
+      c.save();
+      c.strokeStyle = coolRim; c.globalAlpha = coolAlpha * 0.85; c.lineWidth = 1.8;
+      c.beginPath(); c.moveTo(18, -64); c.lineTo(25, 22); c.stroke();
+      c.restore();
+    }
+
+    // --- 3. HEAD: WHITE VENETIAN BAUTA MASK (#efeae0) + BLACK TRICORN HAT ---
+    c.save();
+    c.translate(2, -96);
+
+    // Dark silk zendale hood under tricorn
+    c.fillStyle = '#0a0c14'; c.strokeStyle = ink; c.lineWidth = 2.6;
+    c.beginPath(); c.arc(-2, 0, 22, 0, Math.PI * 2); c.fill(); c.stroke();
+    c.beginPath(); c.moveTo(-21, 4); c.lineTo(-16, 28); c.lineTo(8, 28); c.lineTo(12, 14); c.closePath(); c.fill(); c.stroke();
+
+    // Angular Sculpted White Venetian Bauta Mask (#efeae0)
+    c.fillStyle = maskFill; c.strokeStyle = ink; c.lineWidth = 2.4;
+    c.beginPath();
+    c.moveTo(-4, -17); c.lineTo(17, -14); c.lineTo(25, 1); c.lineTo(20, 6);
+    c.lineTo(23, 18); c.lineTo(8, 21); c.quadraticCurveTo(-4, 15, -6, 0);
+    c.closePath(); c.fill(); c.stroke();
+
+    if (!silhouetteOnly) {
+      c.fillStyle = 'rgba(130, 120, 105, 0.20)';
+      c.beginPath(); c.moveTo(-4, 0); c.lineTo(10, 4); c.lineTo(8, 20); c.lineTo(-5, 10); c.closePath(); c.fill();
+
+      // Dark almond eye slits (neutral composure + natural blink)
+      const blink = ((t * 0.78) % 4.4) > 4.26;
+      c.fillStyle = '#090b12'; c.strokeStyle = '#090b12'; c.lineCap = 'round';
+      if (blink) {
+        c.lineWidth = 1.9;
+        c.beginPath(); c.moveTo(4, -3); c.lineTo(11, -3); c.moveTo(14, -3); c.lineTo(19, -3); c.stroke();
+      } else {
+        c.beginPath();
+        c.ellipse(7.8, -3.2, 3.1, 1.9, -0.05, 0, Math.PI * 2);
+        c.ellipse(16.4, -3.2, 2.5, 1.8, 0.05, 0, Math.PI * 2);
+        c.fill();
+      }
+    }
+
+    // Black Tricorn Hat
+    c.fillStyle = '#11141e'; c.strokeStyle = ink; c.lineWidth = 2.4;
+    c.beginPath();
+    c.moveTo(-32, -13); c.lineTo(-12, -33); c.lineTo(14, -30); c.lineTo(34, -13);
+    c.quadraticCurveTo(0, -8, -32, -13); c.closePath(); c.fill(); c.stroke();
+
+    if (rimAlpha > 0.04) {
+      c.save();
+      c.strokeStyle = rimColor; c.globalAlpha = Math.min(1, rimAlpha * 0.92); c.lineWidth = 2.0;
+      c.beginPath(); c.moveTo(-31, -14); c.lineTo(-12, -33); c.stroke();
+      c.beginPath(); c.arc(-2, 0, 22, Math.PI * 0.72, Math.PI * 1.28); c.stroke();
+      c.restore();
+    }
+    if (coolAlpha > 0.04) {
+      c.save();
+      c.strokeStyle = coolRim; c.globalAlpha = coolAlpha; c.lineWidth = 1.8;
+      c.beginPath(); c.moveTo(14, -30); c.lineTo(33, -13); c.moveTo(17, -14); c.lineTo(25, 1); c.lineTo(23, 18); c.stroke();
+      c.restore();
+    }
+    c.restore(); // end head
+
+    // --- 4. FRONT GLOVED HAND & FOLDED UNSIGNED PARCHMENT NOTE (#e8dcc0) HELD LOW ---
+    const shX = 11, shY = -50;
+    const walkArmSwing = walking ? Math.sin(walkPhase) * 8 : 0;
+    const handX = 20 + walkArmSwing;
+    const handY = -12; // held low near waist/thigh level
+
+    c.strokeStyle = ink; c.lineWidth = 11.0; c.lineCap = 'round';
+    c.beginPath(); c.moveTo(shX, shY); c.quadraticCurveTo((shX + handX) * 0.5 + 4, (shY + handY) * 0.5 + 8, handX, handY); c.stroke();
+    c.strokeStyle = cloakShade; c.lineWidth = 6.2;
+    c.beginPath(); c.moveTo(shX, shY); c.quadraticCurveTo((shX + handX) * 0.5 + 4, (shY + handY) * 0.5 + 8, handX, handY); c.stroke();
+
+    // Gloved hand
+    c.fillStyle = '#1b1d28'; c.strokeStyle = ink; c.lineWidth = 1.9;
+    c.beginPath(); c.arc(handX, handY, 4.8, 0, Math.PI * 2); c.fill(); c.stroke();
+
+    // Folded Unsigned Parchment Note (#e8dcc0)
+    c.save();
+    c.translate(handX + 4, handY - 1);
+    c.rotate(-0.18 + Math.sin(walkPhase) * 0.04);
+    c.fillStyle = silhouetteOnly ? '#c8bda4' : MOOD.parchment;
+    c.strokeStyle = ink; c.lineWidth = 1.8;
+    c.beginPath(); c.roundRect(-1, -16, 15, 19, 1.5); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(120, 102, 78, 0.36)'; c.lineWidth = 1.0;
+    c.beginPath(); c.moveTo(1, -7); c.lineTo(12, -7); c.stroke();
+    c.restore();
+
+    c.restore(); // end torso
+    c.restore(); // end actor
+  }
+
+  function drawActorRig(c, opts) {
+    return drawIllustratedActorRig(c, Object.assign({}, opts, { silhouetteOnly: !classicFaceMode }));
+  }
+
+  // =========================================================================
+  // 6. PLANE 3 (1.28x): INSET CAST-IRON VENETIAN BOLLARD BOTTOM-LEFT (x=70, y=540-640)
+  // =========================================================================
+  function drawLiveInsetBollard(c, flick) {
+    const bx = 70, topY = 540, botY = 640;
+    c.save();
+    c.fillStyle = 'rgba(2, 4, 9, 0.65)';
+    c.beginPath(); c.ellipse(bx, botY + 2, 28, 7, 0, 0, Math.PI * 2); c.fill();
+
+    // Fluted dark iron cylindrical gradient (inset cleanly away from x = 0, no black bars!)
+    const ironG = c.createLinearGradient(bx - 16, topY, bx + 16, topY);
+    ironG.addColorStop(0.00, '#090d16');
+    ironG.addColorStop(0.45, '#161f30');
+    ironG.addColorStop(0.85, '#253147');
+    ironG.addColorStop(1.00, '#101624');
+    c.fillStyle = ironG; c.strokeStyle = INK; c.lineWidth = 2.4;
+
+    c.beginPath();
+    c.moveTo(bx - 15, botY); c.lineTo(bx - 12, topY + 14);
+    c.lineTo(bx + 12, topY + 14); c.lineTo(bx + 15, botY);
+    c.closePath(); c.fill(); c.stroke();
+
+    // Subtle fluted iron ridges
+    c.strokeStyle = 'rgba(4, 6, 12, 0.50)'; c.lineWidth = 1.4;
+    [-5, 0, 5].forEach(dx => {
+      c.beginPath(); c.moveTo(bx + dx, topY + 22); c.lineTo(bx + dx * 1.15, botY - 12); c.stroke();
+    });
+
+    // Collar ring, grounded plinth & rounded dome top
+    c.fillStyle = '#182032'; c.strokeStyle = INK; c.lineWidth = 2.2;
+    c.beginPath(); c.roundRect(bx - 16, topY + 14, 32, 8, 3); c.fill(); c.stroke();
+    c.beginPath(); c.roundRect(bx - 19, botY - 12, 38, 12, 3); c.fill(); c.stroke();
+    c.beginPath(); c.arc(bx, topY + 14, 13, Math.PI, 0); c.closePath(); c.fill(); c.stroke();
+
+    // Grazing warm #fcd34d highlight along right contour facing the gas lamp
+    c.strokeStyle = `rgba(252, 211, 77, ${(0.64 * flick).toFixed(3)})`; c.lineWidth = 2.0;
+    c.beginPath(); c.moveTo(bx + 12, topY + 22); c.lineTo(bx + 15, botY - 12); c.stroke();
+    c.beginPath(); c.arc(bx, topY + 14, 13, -Math.PI * 0.40, 0); c.stroke();
+    c.restore();
+  }
+
+  // =========================================================================
+  // 7. PROCEDURAL WEB AUDIO ENGINE (Wind 200Hz + Lamp Hiss 4kHz + Wet Cobblestone Footsteps)
+  // =========================================================================
+  let audioCtx = null, masterGain = null, dryBus = null, reverbNode = null;
+  let triggered = new Set();
+
+  function initAudio() {
+    if (audioCtx) return;
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    audioCtx = new AC();
+
+    const comp = audioCtx.createDynamicsCompressor();
+    comp.threshold.value = -14; comp.ratio.value = 4;
+    masterGain = audioCtx.createGain(); masterGain.gain.value = 0;
+    masterGain.connect(comp); comp.connect(audioCtx.destination);
+    dryBus = audioCtx.createGain(); dryBus.gain.value = 1.0; dryBus.connect(masterGain);
+
+    const rate = audioCtx.sampleRate, irLen = Math.floor(rate * 1.5);
+    const ir = audioCtx.createBuffer(2, irLen, rate);
+    for (let ch = 0; ch < 2; ch++) {
+      const d = ir.getChannelData(ch);
+      for (let i = 0; i < irLen; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / irLen, 2.8);
+    }
+    reverbNode = audioCtx.createConvolver(); reverbNode.buffer = ir;
+    const wet = audioCtx.createGain(); wet.gain.value = 0.28;
+    reverbNode.connect(wet); wet.connect(masterGain);
+
+    // Bed 1: Low-passed Venetian night wind (200Hz Brownian noise)
+    const bedLen = rate * 2;
+    const wBuf = audioCtx.createBuffer(1, bedLen, rate);
+    const wd = wBuf.getChannelData(0);
+    let last = 0;
+    for (let i = 0; i < bedLen; i++) {
+      last = (last + 0.02 * (Math.random() * 2 - 1)) / 1.02;
+      wd[i] = last * 2.8;
+    }
+    const wSrc = audioCtx.createBufferSource(); wSrc.buffer = wBuf; wSrc.loop = true;
+    const wLP = audioCtx.createBiquadFilter(); wLP.type = 'lowpass'; wLP.frequency.value = 200;
+    const wGain = audioCtx.createGain(); wGain.gain.value = 0.28;
+    wSrc.connect(wLP); wLP.connect(wGain); wGain.connect(dryBus);
+    wSrc.start();
+
+    // Bed 2: Subtle gas lamp hiss (4kHz bandpass filtered soft noise)
+    const hBuf = audioCtx.createBuffer(1, bedLen, rate);
+    const hd = hBuf.getChannelData(0);
+    for (let i = 0; i < bedLen; i++) hd[i] = Math.random() * 2 - 1;
+    const hSrc = audioCtx.createBufferSource(); hSrc.buffer = hBuf; hSrc.loop = true;
+    const hBP = audioCtx.createBiquadFilter(); hBP.type = 'bandpass'; hBP.frequency.value = 4000; hBP.Q.value = 1.8;
+    const hGain = audioCtx.createGain(); hGain.gain.value = 0.026;
+    hSrc.connect(hBP); hBP.connect(hGain); hGain.connect(dryBus);
+    hSrc.start();
+  }
+
+  function playSFX(type) {
+    if (!soundEnabled || !audioCtx || audioCtx.state !== 'running') return;
+    const now = audioCtx.currentTime;
+
+    if (type === 'step') {
+      const jit = 0.90 + Math.random() * 0.20;
+
+      // Layer 1: Low heel thud (~105Hz decaying sine)
+      const thud = audioCtx.createOscillator(), tg = audioCtx.createGain();
+      thud.type = 'sine';
+      thud.frequency.setValueAtTime(105 * jit, now);
+      thud.frequency.exponentialRampToValueAtTime(40, now + 0.075);
+      tg.gain.setValueAtTime(0.22, now);
+      tg.gain.exponentialRampToValueAtTime(0.001, now + 0.085);
+      thud.connect(tg); tg.connect(dryBus); tg.connect(reverbNode);
+      thud.start(now); thud.stop(now + 0.095);
+
+      // Layer 2: Wet cobblestone grit crunch (~1100Hz bandpass noise burst)
+      const dur1 = 0.09;
+      const buf1 = audioCtx.createBuffer(1, Math.floor(audioCtx.sampleRate * dur1), audioCtx.sampleRate);
+      const d1 = buf1.getChannelData(0);
+      for (let i = 0; i < d1.length; i++) d1[i] = (Math.random() * 2 - 1) * Math.exp(-i / (audioCtx.sampleRate * 0.022));
+      const src1 = audioCtx.createBufferSource(); src1.buffer = buf1;
+      const bp1 = audioCtx.createBiquadFilter(); bp1.type = 'bandpass'; bp1.frequency.value = 1100 * jit; bp1.Q.value = 1.4;
+      const g1 = audioCtx.createGain(); g1.gain.setValueAtTime(0.20, now); g1.gain.exponentialRampToValueAtTime(0.001, now + dur1);
+      src1.connect(bp1); bp1.connect(g1); g1.connect(dryBus); g1.connect(reverbNode);
+      src1.start(now);
+
+      // Layer 3: Subtle wet splash (~2800Hz bandpass noise burst)
+      const dur2 = 0.065;
+      const buf2 = audioCtx.createBuffer(1, Math.floor(audioCtx.sampleRate * dur2), audioCtx.sampleRate);
+      const d2 = buf2.getChannelData(0);
+      for (let i = 0; i < d2.length; i++) d2[i] = (Math.random() * 2 - 1) * Math.exp(-i / (audioCtx.sampleRate * 0.016));
+      const src2 = audioCtx.createBufferSource(); src2.buffer = buf2;
+      const bp2 = audioCtx.createBiquadFilter(); bp2.type = 'bandpass'; bp2.frequency.value = 2800 * jit; bp2.Q.value = 1.8;
+      const g2 = audioCtx.createGain(); g2.gain.setValueAtTime(0.11, now + 0.008); g2.gain.exponentialRampToValueAtTime(0.001, now + dur2 + 0.008);
+      src2.connect(bp2); bp2.connect(g2); g2.connect(dryBus); g2.connect(reverbNode);
+      src2.start(now + 0.008);
+    }
+  }
+
+  // =========================================================================
+  // 8. PLAYER STATE, TRUE 2K BACKING CANVAS & MASTER RENDER LOOP
+  // =========================================================================
+  let playing = true, loopOn = true, soundEnabled = false, classicFaceMode = true, showCaptions = true;
+  let sharp2K = true; // True 2K (2560x1440) default, toggleable to HD 1080p (1920x1080)
+  let uiHidden = false, isRecordingMode = false, recTimer = null;
+  let sceneTime = 0, lastTs = 0, totalTime = 0;
+
+  const progressFill = document.getElementById('progressFill');
+  const progressBar = document.getElementById('progressBar');
+  const timeLabel = document.getElementById('timeLabel');
+  const sceneBadge = document.getElementById('sceneBadge');
+  const controlsDock = document.getElementById('controlsDock');
+  const uiToggleBtn = document.getElementById('uiToggleBtn');
+  const playBtn = document.getElementById('playBtn');
+  const restartBtn = document.getElementById('restartBtn');
+  const loopBtn = document.getElementById('loopBtn');
+  const soundBtn = document.getElementById('soundBtn');
+  const sharpBtn = document.getElementById('sharpBtn');
+  const faceBtn = document.getElementById('faceBtn');
+  const subBtn = document.getElementById('subBtn');
+  const recBtn = document.getElementById('recBtn');
+  const recCountdown = document.getElementById('recCountdown');
+  const recNum = document.getElementById('recNum');
+
+  function resizeCanvas() {
+    const winW = window.innerWidth, winH = window.innerHeight;
+    const aspect = CW / CH;
+    let cssW = winW, cssH = winW / aspect;
+    if (cssH > winH) { cssH = winH; cssW = winH * aspect; }
+    canvas.style.width = `${Math.floor(cssW)}px`;
+    canvas.style.height = `${Math.floor(cssH)}px`;
+
+    canvas.width = sharp2K ? 2560 : 1920;
+    canvas.height = sharp2K ? 1440 : 1080;
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+  }
+
+  function renderFrame(dt) {
+    const W = canvas.width, H = canvas.height;
+    const u = Math.min(1, sceneTime / EPISODE.duration);
+    const eu = smoothstep(u);
+
+    // Smooth slow push-in 1.00 -> 1.04 centered on (600, 400). Strictly NO tilt/rotation.
+    const camZoom = Math.max(1.0, 1.00 + eu * 0.04);
+    const camX = 600;
+    const camY = 400;
+    const flick = 0.92 + Math.sin(totalTime * 21) * 0.04 + Math.sin(totalTime * 9.3) * 0.03;
+
+    // --- PLANE 0: Screen-locked Pre-Dawn Venetian Sky Overscan ---
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    const bgG = ctx.createLinearGradient(0, 0, 0, H);
+    MOOD.sky.forEach((col, i) => bgG.addColorStop(i / (MOOD.sky.length - 1), col));
+    ctx.fillStyle = bgG;
+    ctx.fillRect(0, 0, W, H);
+
+    const sxScale = W / CW, syScale = H / CH;
+    ctx.fillStyle = 'rgba(191, 219, 254, 0.44)';
+    for (let i = 0; i < STARS.length; i++) {
+      const st = STARS[i];
+      const tw = 0.5 + 0.5 * Math.sin(totalTime * 1.8 + st.phase);
+      ctx.globalAlpha = 0.22 + tw * 0.35;
+      ctx.beginPath(); ctx.arc(st.x * sxScale, st.y * syScale, st.r * sxScale, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    // Luminous Moon at (1080, 100) with soft #60a5fa radial halo & subtle lunar craters
+    const mx = CONTINUITY_LOCK.moonX * sxScale;
+    const my = CONTINUITY_LOCK.moonY * syScale;
+    const mHalo = ctx.createRadialGradient(mx, my, 16 * sxScale, mx, my, 320 * sxScale);
+    mHalo.addColorStop(0.00, 'rgba(219, 234, 254, 0.80)');
+    mHalo.addColorStop(0.18, 'rgba(96, 165, 250, 0.32)');
+    mHalo.addColorStop(0.52, 'rgba(96, 165, 250, 0.09)');
+    mHalo.addColorStop(1.00, 'rgba(96, 165, 250, 0)');
+    ctx.fillStyle = mHalo; ctx.beginPath(); ctx.arc(mx, my, 320 * sxScale, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#e0f2fe'; ctx.beginPath(); ctx.arc(mx, my, 27 * sxScale, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = 'rgba(96, 165, 250, 0.22)';
+    ctx.beginPath(); ctx.arc(mx - 8 * sxScale, my - 5 * syScale, 6.5 * sxScale, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(mx + 9 * sxScale, my + 6 * syScale, 4.5 * sxScale, 0, Math.PI * 2); ctx.fill();
+
+    // --- PLANE 1 (0.42x): 2x Supersampled Venetian Skyline ---
+    applySafeCamera(ctx, W, H, CW, CH, WORLD_W, WORLD_H, camX, camY, camZoom, 0.42);
+    ctx.drawImage(plane1SkylineCache.canvas, -40, -40, WORLD_W + 80, WORLD_H + 80);
+
+    // --- PLANE 2 (1.00x): 2x Supersampled Alley + Live Vector Stone Lion + Bortolo + Gas Lamp & Mist ---
+    applySafeCamera(ctx, W, H, CW, CH, WORLD_W, WORLD_H, camX, camY, camZoom, 1.00);
+    ctx.drawImage(plane2AlleyCache.canvas, -40, -40, WORLD_W + 80, WORLD_H + 80);
+
+    // Live Crisp Vector Stone Lion Relief (Bocca di Leone) at (1010, 505)
+    drawLiveStoneLionRelief(ctx);
+
+    // Bortolo walks smoothly from x = 140 (0.0s) -> x = 420 (4.0s) along footY = 610
+    const bx = 140 + u * 280;
+    const distLamp = Math.abs(bx - CONTINUITY_LOCK.lampX);
+    const warmRimAlpha = Math.max(0.45, 1.0 - distLamp / 480) * flick;
+    const coolRimAlpha = 0.20 + u * 0.24;
+
+    drawActorRig(ctx, {
+      x: bx,
+      footY: CONTINUITY_LOCK.footY,
+      scale: 1.04,
+      facing: 1,
+      action: 'walk',
+      expr: 'neutral',
+      t: totalTime,
+      rimColor: MOOD.warmRim,
+      coolRim: MOOD.coolRim,
+      rimAlpha: warmRimAlpha,
+      coolAlpha: coolRimAlpha,
+      rimDir: -1
+    });
+
+    // Live Gas Lamp Flame Core + Layered #fcd34d Halo & Downward Volumetric Light Cone
+    const lx = CONTINUITY_LOCK.lampX, ly = CONTINUITY_LOCK.lampY;
+    ctx.save();
+    ctx.globalCompositeOperation = 'lighter';
+    const halo = ctx.createRadialGradient(lx, ly, 4, lx, ly, 215);
+    halo.addColorStop(0.00, `rgba(255, 251, 235, ${(0.88 * flick).toFixed(3)})`);
+    halo.addColorStop(0.22, `rgba(252, 211, 77, ${(0.40 * flick).toFixed(3)})`);
+    halo.addColorStop(0.58, `rgba(252, 211, 77, ${(0.10 * flick).toFixed(3)})`);
+    halo.addColorStop(1.00, 'rgba(252, 211, 77, 0)');
+    ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(lx, ly, 215, 0, Math.PI * 2); ctx.fill();
+
+    const cone = ctx.createLinearGradient(lx, ly, lx, 648);
+    cone.addColorStop(0.00, `rgba(252, 211, 77, ${(0.24 * flick).toFixed(3)})`);
+    cone.addColorStop(0.55, `rgba(252, 211, 77, ${(0.08 * flick).toFixed(3)})`);
+    cone.addColorStop(1.00, 'rgba(252, 211, 77, 0)');
+    ctx.fillStyle = cone;
+    ctx.beginPath();
+    ctx.moveTo(lx - 14, ly + 10); ctx.lineTo(lx + 14, ly + 10);
+    ctx.lineTo(lx + 175, 650); ctx.lineTo(lx - 155, 650);
+    ctx.closePath(); ctx.fill();
+    ctx.restore();
+
+    ctx.fillStyle = '#fffbeb';
+    ctx.beginPath(); ctx.ellipse(lx, ly + 2, 4.2, 7.6 * flick, 0, 0, Math.PI * 2); ctx.fill();
+
+    // Living Air: Pre-allocated Drifting Dust/Mist Motes & Translucent Canal-Mist Ribbons
+    ctx.save();
+    for (let i = 0; i < MOTES.length; i++) {
+      const p = MOTES[i];
+      if (playing) {
+        p.x += p.vx * dt;
+        p.y += (p.vy + Math.sin(totalTime * 1.8 + p.phase) * 2.5) * dt;
+        if (p.y < 180) p.y = 605;
+        if (p.x > WORLD_W + 20) p.x = 20;
+      }
+      const pulse = 0.45 + 0.55 * Math.sin(totalTime * 2.4 + p.phase);
+      ctx.fillStyle = p.warm && p.x < 560
+        ? `rgba(253, 230, 138, ${(0.34 * pulse).toFixed(3)})`
+        : `rgba(147, 197, 253, ${(0.24 * pulse).toFixed(3)})`;
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+    }
+    for (let f = 0; f < 4; f++) {
+      const mrx = ((totalTime * (14 + f * 4) + f * 380) % (WORLD_W + 460)) - 230;
+      const mry = 602 + (f % 2) * 26;
+      const mg = ctx.createRadialGradient(mrx, mry, 16, mrx, mry, 290);
+      mg.addColorStop(0.0, 'rgba(147, 197, 253, 0.085)');
+      mg.addColorStop(0.6, 'rgba(147, 197, 253, 0.028)');
+      mg.addColorStop(1.0, 'rgba(19, 27, 46, 0)');
+      ctx.fillStyle = mg; ctx.beginPath(); ctx.ellipse(mrx, mry, 290, 36, 0, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.restore();
+
+    // --- PLANE 3 (1.28x): Inset Cast-Iron Venetian Bollard Bottom-Left (x = 70, y = 540-640) ---
+    applySafeCamera(ctx, W, H, CW, CH, WORLD_W, WORLD_H, camX, camY, camZoom, 1.28);
+    drawLiveInsetBollard(ctx, flick);
+
+    // --- SCREEN-SPACE ULTRA-FINE FILM GRAIN, VIGNETTE, 0.18s FADE-IN & WRAPPED CAPTIONS ---
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    if (grainPattern) {
+      ctx.save();
+      ctx.translate(Math.floor(Math.random() * 48), Math.floor(Math.random() * 48));
+      ctx.fillStyle = grainPattern; ctx.fillRect(-48, -48, W + 96, H + 96);
+      ctx.restore();
+    }
+    const vig = ctx.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, Math.max(W, H) * 0.68);
+    vig.addColorStop(0, 'rgba(0,0,0,0)');
+    vig.addColorStop(1, MOOD.vignette);
+    ctx.fillStyle = vig; ctx.fillRect(0, 0, W, H);
+
+    if (sceneTime < 0.18) {
+      ctx.fillStyle = `rgba(4, 6, 12, ${(1 - sceneTime / 0.18).toFixed(3)})`;
+      ctx.fillRect(0, 0, W, H);
+    }
+
+    if (showCaptions) {
+      const cap = EPISODE.scene.captions.find(c => sceneTime >= c.start && sceneTime <= c.end);
+      if (cap) {
+        const fSize = Math.round(H * 0.036);
+        const cy = Math.round(H * 0.89);
+        drawWrappedCaption(ctx, cap.text, W / 2, cy, W * 0.84, fSize);
+      }
+    }
+  }
+
+  function loop(ts) {
+    if (!lastTs) lastTs = ts;
+    const dt = Math.min(0.05, (ts - lastTs) / 1000);
+    lastTs = ts;
+
+    if (playing) {
+      totalTime += dt;
+      sceneTime += dt;
+      if (sceneTime >= EPISODE.duration) {
+        if (loopOn) {
+          sceneTime = sceneTime % EPISODE.duration;
+          triggered.clear();
+        } else {
+          sceneTime = EPISODE.duration;
+          playing = false;
+          playBtn.textContent = '▶ Play';
+          playBtn.classList.remove('active');
+        }
+      }
+      if (soundEnabled) {
+        EPISODE.scene.sfx.forEach((cue, idx) => {
+          const k = `sfx_${idx}`;
+          if (sceneTime >= cue.at && sceneTime < cue.at + 0.16 && !triggered.has(k)) {
+            triggered.add(k);
+            playSFX(cue.type);
+          }
+        });
+      }
+    }
+
+    renderFrame(dt);
+    progressFill.style.width = `${Math.min(100, (sceneTime / EPISODE.duration) * 100)}%`;
+    timeLabel.textContent = `${sceneTime.toFixed(1)}s / ${EPISODE.duration.toFixed(1)}s`;
+    requestAnimationFrame(loop);
+  }
+
+  // Mobile Battery & Thermal Auto-Pause Guard
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      playing = false; playBtn.textContent = '▶ Play'; playBtn.classList.remove('active');
+      if (audioCtx && audioCtx.state === 'running') audioCtx.suspend().catch(() => {});
+    } else {
+      lastTs = 0;
+    }
+  });
+
+  function setUIHidden(hide) {
+    uiHidden = hide;
+    controlsDock.classList.toggle('hidden', uiHidden);
+    sceneBadge.classList.toggle('hidden', uiHidden);
+    uiToggleBtn.classList.toggle('hidden', isRecordingMode && uiHidden);
+    uiToggleBtn.textContent = uiHidden ? 'Show UI' : 'Hide UI';
+  }
+
+  progressBar.addEventListener('click', (e) => {
+    const rect = progressBar.getBoundingClientRect();
+    const r = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+    sceneTime = r * EPISODE.duration;
+    triggered.clear();
+  });
+  playBtn.addEventListener('click', () => {
+    if (sceneTime >= EPISODE.duration) { sceneTime = 0; triggered.clear(); }
+    playing = !playing;
+    playBtn.textContent = playing ? '⏸ Pause' : '▶ Play';
+    playBtn.classList.toggle('active', playing);
+  });
+  restartBtn.addEventListener('click', () => {
+    sceneTime = 0; triggered.clear(); playing = true;
+    playBtn.textContent = '⏸ Pause'; playBtn.classList.add('active');
+  });
+  loopBtn.addEventListener('click', () => {
+    loopOn = !loopOn;
+    loopBtn.textContent = loopOn ? '🔁 Loop On' : '🔁 Single';
+    loopBtn.classList.toggle('active', loopOn);
+  });
+  soundBtn.addEventListener('click', () => {
+    initAudio();
+    if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+    soundEnabled = !soundEnabled;
+    if (masterGain && audioCtx) masterGain.gain.setTargetAtTime(soundEnabled ? 0.92 : 0.0, audioCtx.currentTime, 0.06);
+    soundBtn.textContent = soundEnabled ? '🔊 Sound On' : '🔇 Sound';
+    soundBtn.classList.toggle('active', soundEnabled);
+  });
+  sharpBtn.addEventListener('click', () => {
+    sharp2K = !sharp2K;
+    sharpBtn.textContent = sharp2K ? '✨ 2K Sharp' : '📺 HD 1080p';
+    sharpBtn.classList.toggle('active', sharp2K);
+    resizeCanvas();
+  });
+  faceBtn.addEventListener('click', () => {
+    classicFaceMode = !classicFaceMode;
+    faceBtn.textContent = classicFaceMode ? '🎭 Style: Illustrated' : '🎭 Style: Silhouette';
+    faceBtn.classList.toggle('active', classicFaceMode);
+  });
+  subBtn.addEventListener('click', () => {
+    showCaptions = !showCaptions;
+    subBtn.classList.toggle('active', showCaptions);
+  });
+  uiToggleBtn.addEventListener('click', () => setUIHidden(!uiHidden));
+
+  recBtn.addEventListener('click', () => {
+    if (recTimer) { clearInterval(recTimer); recTimer = null; }
+    isRecordingMode = true; sceneTime = 0; triggered.clear(); playing = false; setUIHidden(true);
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {});
+    let count = 3; recNum.textContent = String(count); recCountdown.classList.add('show');
+    recTimer = setInterval(() => {
+      count -= 1;
+      if (count > 0) recNum.textContent = String(count);
+      else {
+        clearInterval(recTimer); recTimer = null; recCountdown.classList.remove('show');
+        playing = true; playBtn.textContent = '⏸ Pause'; playBtn.classList.add('active');
+      }
+    }, 1000);
+  });
+
+  canvas.addEventListener('click', () => {
+    if (isRecordingMode || uiHidden) {
+      if (recTimer) { clearInterval(recTimer); recTimer = null; recCountdown.classList.remove('show'); }
+      isRecordingMode = false; setUIHidden(false);
+    }
+  });
+
+  initGrain();
+  buildVeniceCaches();
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
+```
